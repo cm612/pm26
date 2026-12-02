@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="&#x27;Latin Modern Roman&#x27;,&#x27;CMU Serif&#x27;,&#x27;STIX Two Text&#x27;,&#x27;Cambria&#x27;,&#x27;Times New Roman&#x27;,serif" width="700" height="420">
+<text x="106.00" y="55.00" font-size="17.0" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">x</tspan></text>
+<text x="106.00" y="117.00" font-size="17.0" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">θx</tspan></text>
+<rect x="122.00" y="34.00" width="44.00" height="30.00" fill="white" stroke="#b9b9c0" stroke-width="1.00" rx="3.0" stroke-dasharray="3,3"/>
+<text x="144.00" y="55.00" font-size="16.0" fill="#9a9aa2" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">1</tspan></text>
+<rect x="122.00" y="96.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="144.00" y="117.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">2</tspan></text>
+<rect x="172.00" y="34.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="194.00" y="55.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">2</tspan></text>
+<rect x="172.00" y="96.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="194.00" y="117.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">3</tspan></text>
+<rect x="222.00" y="34.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="244.00" y="55.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">3</tspan></text>
+<rect x="222.00" y="96.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="244.00" y="117.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">4</tspan></text>
+<rect x="272.00" y="34.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="294.00" y="55.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">4</tspan></text>
+<rect x="272.00" y="96.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="294.00" y="117.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">5</tspan></text>
+<rect x="322.00" y="34.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="344.00" y="55.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">5</tspan></text>
+<rect x="322.00" y="96.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="344.00" y="117.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">6</tspan></text>
+<rect x="372.00" y="34.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="394.00" y="55.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">6</tspan></text>
+<rect x="372.00" y="96.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="394.00" y="117.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">7</tspan></text>
+<rect x="422.00" y="34.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="444.00" y="55.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">7</tspan></text>
+<rect x="422.00" y="96.00" width="44.00" height="30.00" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.20" rx="3.0"/>
+<text x="444.00" y="117.00" font-size="16.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">8</tspan></text>
+<text x="480.00" y="55.00" font-size="18.0" fill="#6b6b6b">⋯</text>
+<text x="480.00" y="117.00" font-size="18.0" fill="#6b6b6b">⋯</text>
+<line x1="190.00" y1="67.00" x2="152.76" y2="90.05" stroke="#6b6b6b" stroke-width="1.20"/>
+<path d="M148.00,93.00 L152.27,86.59 L155.64,92.04 Z" fill="#6b6b6b"/>
+<line x1="240.00" y1="67.00" x2="202.76" y2="90.05" stroke="#6b6b6b" stroke-width="1.20"/>
+<path d="M198.00,93.00 L202.27,86.59 L205.64,92.04 Z" fill="#6b6b6b"/>
+<line x1="290.00" y1="67.00" x2="252.76" y2="90.05" stroke="#6b6b6b" stroke-width="1.20"/>
+<path d="M248.00,93.00 L252.27,86.59 L255.64,92.04 Z" fill="#6b6b6b"/>
+<line x1="340.00" y1="67.00" x2="302.76" y2="90.05" stroke="#6b6b6b" stroke-width="1.20"/>
+<path d="M298.00,93.00 L302.27,86.59 L305.64,92.04 Z" fill="#6b6b6b"/>
+<line x1="390.00" y1="67.00" x2="352.76" y2="90.05" stroke="#6b6b6b" stroke-width="1.20"/>
+<path d="M348.00,93.00 L352.27,86.59 L355.64,92.04 Z" fill="#6b6b6b"/>
+<line x1="440.00" y1="67.00" x2="402.76" y2="90.05" stroke="#6b6b6b" stroke-width="1.20"/>
+<path d="M398.00,93.00 L402.27,86.59 L405.64,92.04 Z" fill="#6b6b6b"/>
+<text x="144.00" y="84.00" font-size="13.0" fill="#9a9aa2" text-anchor="middle">lost</text>
+<text x="520.00" y="56.00" font-size="16.0" fill="#1d1d1f"><tspan font-style="italic">θ</tspan>(<tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">1</tspan><tspan dy="-4.80">, </tspan><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">2</tspan><tspan dy="-4.80">, </tspan><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">3</tspan><tspan dy="-4.80">, …)</tspan></text>
+<text x="520.00" y="82.00" font-size="16.0" fill="#1d1d1f">= (<tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">2</tspan><tspan dy="-4.80">, </tspan><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">3</tspan><tspan dy="-4.80">, </tspan><tspan font-style="italic">x</tspan><tspan dy="4.80" font-size="11.2">4</tspan><tspan dy="-4.80">, …)</tspan></text>
+<line x1="20.00" y1="146.00" x2="680.00" y2="146.00" stroke="#e9e9ee" stroke-width="1.00"/>
+<rect x="316.00" y="248.00" width="190.00" height="42.00" fill="#eddcf2" rx="4.0"/>
+<text x="106.00" y="191.00" font-size="16.0" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">A</tspan></text>
+<rect x="122.00" y="170.00" width="44.00" height="30.00" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.40" rx="3.0"/>
+<text x="144.00" y="191.00" font-size="16.0" fill="#c4610f" text-anchor="middle"><tspan font-style="italic">A</tspan><tspan dy="4.80" font-size="11.2">1</tspan></text>
+<rect x="172.00" y="170.00" width="44.00" height="30.00" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.40" rx="3.0"/>
+<text x="194.00" y="191.00" font-size="16.0" fill="#c4610f" text-anchor="middle"><tspan font-style="italic">A</tspan><tspan dy="4.80" font-size="11.2">2</tspan></text>
+<rect x="222.00" y="170.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="244.00" y="191.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="272.00" y="170.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="294.00" y="191.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="322.00" y="170.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="344.00" y="191.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="372.00" y="170.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="394.00" y="191.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="422.00" y="170.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="444.00" y="191.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<text x="480.00" y="191.00" font-size="18.0" fill="#6b6b6b">⋯</text>
+<text x="106.00" y="233.00" font-size="16.0" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">θ</tspan><tspan dy="-6.40" font-size="11.2">−1</tspan><tspan dy="6.40">(</tspan><tspan font-style="italic">A</tspan>)</text>
+<rect x="122.00" y="212.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="144.00" y="233.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="172.00" y="212.00" width="44.00" height="30.00" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.40" rx="3.0"/>
+<text x="194.00" y="233.00" font-size="16.0" fill="#c4610f" text-anchor="middle"><tspan font-style="italic">A</tspan><tspan dy="4.80" font-size="11.2">1</tspan></text>
+<rect x="222.00" y="212.00" width="44.00" height="30.00" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.40" rx="3.0"/>
+<text x="244.00" y="233.00" font-size="16.0" fill="#c4610f" text-anchor="middle"><tspan font-style="italic">A</tspan><tspan dy="4.80" font-size="11.2">2</tspan></text>
+<rect x="272.00" y="212.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="294.00" y="233.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="322.00" y="212.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="344.00" y="233.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="372.00" y="212.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="394.00" y="233.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="422.00" y="212.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="444.00" y="233.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<text x="480.00" y="233.00" font-size="18.0" fill="#6b6b6b">⋯</text>
+<text x="106.00" y="275.00" font-size="16.0" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">θ</tspan><tspan dy="-6.40" font-size="11.2">−4</tspan><tspan dy="6.40">(</tspan><tspan font-style="italic">A</tspan>)</text>
+<rect x="122.00" y="254.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="144.00" y="275.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="172.00" y="254.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="194.00" y="275.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="222.00" y="254.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="244.00" y="275.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="272.00" y="254.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="294.00" y="275.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<rect x="322.00" y="254.00" width="44.00" height="30.00" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.40" rx="3.0"/>
+<text x="344.00" y="275.00" font-size="16.0" fill="#c4610f" text-anchor="middle"><tspan font-style="italic">A</tspan><tspan dy="4.80" font-size="11.2">1</tspan></text>
+<rect x="372.00" y="254.00" width="44.00" height="30.00" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.40" rx="3.0"/>
+<text x="394.00" y="275.00" font-size="16.0" fill="#c4610f" text-anchor="middle"><tspan font-style="italic">A</tspan><tspan dy="4.80" font-size="11.2">2</tspan></text>
+<rect x="422.00" y="254.00" width="44.00" height="30.00" fill="#f7f7f9" stroke="#c9c9cf" stroke-width="1.00" rx="3.0"/>
+<text x="444.00" y="275.00" font-size="16.0" fill="#6b6b6b" text-anchor="middle">ℝ</text>
+<text x="480.00" y="275.00" font-size="18.0" fill="#6b6b6b">⋯</text>
+<text x="520.00" y="191.00" font-size="16.0" fill="#1d1d1f"><tspan font-style="italic" fill="#c4610f">μ</tspan><tspan fill="#c4610f">(</tspan><tspan font-style="italic" fill="#c4610f">A</tspan><tspan fill="#c4610f">) = </tspan><tspan font-style="italic" fill="#c4610f">m</tspan><tspan fill="#c4610f">(</tspan><tspan font-style="italic" fill="#c4610f">A</tspan><tspan dy="4.80" font-size="11.2" fill="#c4610f">1</tspan><tspan dy="-4.80" fill="#c4610f">) </tspan><tspan font-style="italic" fill="#c4610f">m</tspan><tspan fill="#c4610f">(</tspan><tspan font-style="italic" fill="#c4610f">A</tspan><tspan dy="4.80" font-size="11.2" fill="#c4610f">2</tspan><tspan dy="-4.80" fill="#c4610f">)</tspan></text>
+<text x="520.00" y="233.00" font-size="16.0" fill="#1d1d1f"><tspan fill="#c4610f">= </tspan><tspan font-style="italic" fill="#c4610f">m</tspan><tspan fill="#c4610f">(</tspan><tspan font-style="italic" fill="#c4610f">A</tspan><tspan dy="4.80" font-size="11.2" fill="#c4610f">1</tspan><tspan dy="-4.80" fill="#c4610f">) </tspan><tspan font-style="italic" fill="#c4610f">m</tspan><tspan fill="#c4610f">(</tspan><tspan font-style="italic" fill="#c4610f">A</tspan><tspan dy="4.80" font-size="11.2" fill="#c4610f">2</tspan><tspan dy="-4.80" fill="#c4610f">)</tspan></text>
+<text x="520.00" y="275.00" font-size="16.0" fill="#1d1d1f"><tspan fill="#c4610f">= </tspan><tspan font-style="italic" fill="#c4610f">m</tspan><tspan fill="#c4610f">(</tspan><tspan font-style="italic" fill="#c4610f">A</tspan><tspan dy="4.80" font-size="11.2" fill="#c4610f">1</tspan><tspan dy="-4.80" fill="#c4610f">) </tspan><tspan font-style="italic" fill="#c4610f">m</tspan><tspan fill="#c4610f">(</tspan><tspan font-style="italic" fill="#c4610f">A</tspan><tspan dy="4.80" font-size="11.2" fill="#c4610f">2</tspan><tspan dy="-4.80" fill="#c4610f">)</tspan></text>
+<text x="316.00" y="312.00" font-size="15.0" fill="#1d1d1f"><tspan fill="#7b2d8e">only </tspan><tspan font-style="italic" fill="#7b2d8e">x</tspan><tspan dy="4.50" font-size="10.5" fill="#7b2d8e">5</tspan><tspan dy="-4.50" fill="#7b2d8e">, </tspan><tspan font-style="italic" fill="#7b2d8e">x</tspan><tspan dy="4.50" font-size="10.5" fill="#7b2d8e">6</tspan><tspan dy="-4.50" fill="#7b2d8e">, … matter: an event of </tspan><tspan fill="#7b2d8e">𝒯</tspan><tspan dy="4.50" font-size="10.5" fill="#7b2d8e">4</tspan></text>
+<rect x="20.00" y="332.00" width="660.00" height="74.00" fill="#f7f7f9" stroke="#d6d6dc" stroke-width="1.00" rx="6.0"/>
+<text x="36.00" y="360.00" font-size="16.0" fill="#1d1d1f"><tspan font-style="italic">A</tspan> invariant  ⇒  <tspan font-style="italic">A</tspan> = <tspan font-style="italic">θ</tspan><tspan dy="-6.40" font-size="11.2">−</tspan><tspan font-size="11.2" font-style="italic">n</tspan><tspan dy="6.40">(</tspan><tspan font-style="italic">A</tspan>) ∈ 𝒯<tspan dy="4.80" font-size="11.2" font-style="italic">n</tspan><tspan dy="-4.80"> for every </tspan><tspan font-style="italic">n</tspan>  ⇒  <tspan font-style="italic">A</tspan> ∈ 𝒯 = ⋂<tspan dy="4.80" font-size="11.2" font-style="italic">n</tspan><tspan dy="-4.80"> 𝒯</tspan><tspan dy="4.80" font-size="11.2" font-style="italic">n</tspan><tspan dy="-4.80"> (tail)</tspan></text>
+<text x="36.00" y="390.00" font-size="16.0" fill="#1d1d1f"><tspan fill="#1d1d1f">Kolmogorov’s 0–1 law  ⇒  </tspan><tspan font-style="italic" fill="#7b2d8e">μ</tspan><tspan fill="#7b2d8e">(</tspan><tspan font-style="italic" fill="#7b2d8e">A</tspan><tspan fill="#7b2d8e">) ∈ {0, 1}</tspan><tspan fill="#1d1d1f">: the shift is ergodic</tspan></text>
+</svg>

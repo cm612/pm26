@@ -383,6 +383,15 @@ for nd in out_nodes:
         owner_of[pid] = nd['id']
 for pid in prose_ids:
     prose_html[pid] = link_people(C['prose'][pid], owner_of.get(pid))
+# drop blocks that are empty once converted (e.g. whitespace left by commented-out material)
+empty = set(pid for pid, h in prose_html.items()
+            if not BeautifulSoup(h, 'html.parser').get_text().strip() and 'figchip' not in h)
+for nd in out_nodes:
+    nd['lead'] = [p for p in nd['lead'] if p not in empty]
+    nd['after'] = [p for p in nd['after'] if p not in empty]
+for ch in chapters:
+    ch['intro'] = [p for p in ch['intro'] if p not in empty]
+print('empty prose blocks dropped:', sorted(empty))
 
 # intro node
 intro_node = dict(id='intro', num='', env='intro', label='Introduction', kind='intro', name='',
@@ -487,7 +496,7 @@ print('definitions without picture:', len(defs_without), defs_without)
 print('index terms:', len(index), '| people:', len(people), '| citations:', sum(len(v) for v in citations.values()))
 # coverage check: every prose block and every proof is used exactly once
 used = [pid for nd in out_nodes for pid in nd['lead'] + nd['after']] + [pid for ch in chapters for pid in ch['intro']]
-missing = set(prose_ids) - set(used)
+missing = set(prose_ids) - set(used) - empty
 dup = set(p for p in used if used.count(p) > 1)
 print('prose blocks:', len(prose_ids), 'missing:', sorted(missing), 'duplicated:', sorted(dup))
 print('proofs attached:', sum(len(nd['proofs']) for nd in out_nodes))

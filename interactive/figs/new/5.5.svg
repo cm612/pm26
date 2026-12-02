@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" fill="#1d1d1f" width="700" height="440">
+<title>Plancherel: energy ratio 2 pi</title>
+<rect x="0" y="0" width="700" height="440" fill="#ffffff"/>
+<path d="M106.4 178L106.4 178L106.4 83.1L217.6 83.1L217.6 178L217.6 178Z" fill="#dde6fb" stroke="none"/>
+<path d="M62 178L106.4 178L106.4 83.1L217.6 83.1L217.6 178L262 178" fill="none" stroke="#1f4fbf" stroke-width="2.2" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="62" y1="178" x2="264.4" y2="178" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M270 178L263 180.9L263 175.1Z" fill="#6b6b6b" stroke="none"/>
+<text x="274" y="183" font-size="15" font-style="italic">x</text>
+<line x1="106.44" y1="174" x2="106.44" y2="182" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="98.14" y="195" font-size="13">−1</text>
+<line x1="217.56" y1="174" x2="217.56" y2="182" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="214.31" y="195" font-size="13">1</text>
+<text x="141.98" y="141.93" font-size="15" fill="#1f4fbf">area</text>
+<text x="174.52" y="141.93" font-size="15" fill="#1f4fbf">2</text>
+<path d="M382 178L387.5 178L399.5 177.5L414.3 178L428.1 177.1L442.3 178L446.2 177.7L453.8 176.5L457 176.3L460.7 176.6L467.8 177.9L470.7 178L472.6 177.8L474.5 177.3L482.6 173.8L484.5 173.3L486.3 173.1L488 173.3L489.9 173.9L495.5 177.1L497.3 177.8L499.2 177.9L500.8 177.3L502.5 175.5L504.2 172.3L506 167.7L507.6 162.2L509.3 154.7L511.2 145.1L518.2 103.8L520.9 89.6L522.5 83.2L524.1 78.5L525.5 75.9L526.3 75.2L527 75L527.7 75.2L528.5 75.9L529.9 78.5L531.5 83.2L533.1 89.6L535.8 103.8L542.8 145.1L544.7 154.7L546.4 162.2L548 167.7L549.8 172.3L551.5 175.5L553.2 177.3L554.8 177.9L556.7 177.8L558.5 177.1L564.1 173.9L566 173.3L567.7 173.1L569.5 173.3L571.4 173.8L579.5 177.3L581.4 177.8L583.3 178L586.2 177.9L593.3 176.6L597 176.3L600.2 176.5L607.8 177.7L611.7 178L625.9 177.1L639.7 178L654.5 177.5L666.5 178L672 178Z" fill="#eddcf2" stroke="none"/>
+<path d="M382 178L387.4 178L399.5 177.5L414.2 178L428.3 177.1L431.9 177.3L439.1 177.9L442.3 178L446.2 177.7L453.8 176.5L457 176.3L460.7 176.6L467.8 177.9L470.7 178L472.6 177.8L474.5 177.3L482.6 173.8L484.5 173.3L486.3 173.1L488 173.3L489.9 173.9L495.5 177.1L497.3 177.8L499.2 177.9L500.8 177.3L502.5 175.5L504.2 172.3L506 167.7L507.6 162.2L509.3 154.7L511.2 145.1L518.2 103.8L520.9 89.6L522.5 83.2L524.1 78.5L525.5 75.9L526.3 75.2L527 75L527.7 75.2L528.5 75.9L529.9 78.5L531.5 83.2L533.1 89.6L535.8 103.8L542.8 145.1L544.7 154.7L546.4 162.2L548 167.7L549.8 172.3L551.5 175.5L553.2 177.3L554.8 177.9L556.7 177.8L558.5 177.1L564.1 173.9L566 173.3L567.7 173.1L569.5 173.3L571.4 173.8L579.5 177.3L581.4 177.8L583.3 178L586.2 177.9L593.3 176.6L597 176.3L600.2 176.5L607.8 177.7L611.7 178L614.9 177.9L622.1 177.3L625.7 177.1L639.8 178L654.5 177.5L666.6 178L672 178" fill="none" stroke="#7b2d8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="382" y1="178" x2="674.4" y2="178" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M680 178L673 180.9L673 175.1Z" fill="#6b6b6b" stroke="none"/>
+<text x="684" y="183" font-size="15" font-style="italic">u</text>
+<line x1="555.47" y1="174" x2="555.47" y2="182" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="551.77" y="195" font-size="13" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜋</text>
+<line x1="498.53" y1="174" x2="498.53" y2="182" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="489.77" y="195" font-size="13">−</text>
+<text x="499.88" y="195" font-size="13" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜋</text>
+<text x="453.56" y="80.01" font-size="13" fill="#6b6b6b">peak</text>
+<text x="484.25" y="80.01" font-size="13" fill="#6b6b6b">4</text>
+<text x="14" y="72" font-size="16" font-style="italic">a</text>
+<text x="27.5" y="72" font-size="16">=</text>
+<text x="45.28" y="72" font-size="16">1</text>
+<line x1="292" y1="130.54" x2="368.4" y2="130.54" stroke="#6b6b6b" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M374 130.5L367 133.5L367 127.6Z" fill="#6b6b6b" stroke="none"/>
+<text x="305.3" y="122.54" font-size="13" fill="#6b6b6b">transform</text>
+<text x="134.74" y="224" font-size="16" fill="#1f4fbf">‖</text>
+<text x="141.11" y="224" font-size="16" font-style="italic" fill="#1f4fbf">f</text>
+<text x="146.02" y="224" font-size="16" fill="#1f4fbf">‖</text>
+<text x="152.39" y="218.24" font-size="11.52" fill="#1f4fbf">2</text>
+<text x="152.39" y="227.52" font-size="11.52" fill="#1f4fbf">2</text>
+<text x="163.48" y="224" font-size="16" fill="#1f4fbf">=</text>
+<text x="181.26" y="224" font-size="16" fill="#1f4fbf">2</text>
+<text x="495.18" y="224" font-size="16" fill="#7b2d8e">‖</text>
+<text x="501.55" y="224" font-size="16" font-style="italic" fill="#7b2d8e">f</text>
+<path d="M502.73 211.6 L505.93 209.52 L509.13 211.6" fill="none" stroke="#7b2d8e" stroke-width="1.2" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="506.46" y="224" font-size="16" fill="#7b2d8e">‖</text>
+<text x="512.83" y="218.24" font-size="11.52" fill="#7b2d8e">2</text>
+<text x="512.83" y="227.52" font-size="11.52" fill="#7b2d8e">2</text>
+<text x="523.92" y="224" font-size="16" fill="#7b2d8e">=</text>
+<text x="541.7" y="224" font-size="16" fill="#7b2d8e">4</text>
+<text x="549.7" y="224" font-size="16" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#7b2d8e">𝜋</text>
+<line x1="212" y1="219" x2="471.4" y2="219" stroke="#1d1d1f" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M477 219L470 221.9L470 216.1Z" fill="#1d1d1f" stroke="none"/>
+<text x="328.14" y="212" font-size="15">×</text>
+<text x="344.81" y="212" font-size="15">2</text>
+<text x="352.31" y="212" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜋</text>
+<path d="M134.2 374L134.2 374L134.2 279.1L189.8 279.1L189.8 374L189.8 374Z" fill="#dde6fb" stroke="none"/>
+<path d="M62 374L134.2 374L134.2 279.1L189.8 279.1L189.8 374L262 374" fill="none" stroke="#1f4fbf" stroke-width="2.2" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="62" y1="374" x2="264.4" y2="374" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M270 374L263 376.9L263 371.1Z" fill="#6b6b6b" stroke="none"/>
+<text x="274" y="379" font-size="15" font-style="italic">x</text>
+<line x1="134.22" y1="370" x2="134.22" y2="378" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="123.8" y="391" font-size="13">−½</text>
+<line x1="189.78" y1="370" x2="189.78" y2="378" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="184.42" y="391" font-size="13">½</text>
+<text x="141.98" y="337.93" font-size="15" fill="#1f4fbf">area</text>
+<text x="174.52" y="337.93" font-size="15" fill="#1f4fbf">1</text>
+<path d="M382 374L382 373.6L386.5 373.6L417.7 374L444.6 372.8L452.3 373L469 374L473.8 373.9L478.1 373.3L481.5 372.6L484.8 371.5L488.1 370L491.5 368.3L497.4 364.4L510.3 354.7L516.1 351.2L518.9 349.9L521.6 349L524.4 348.4L527 348.3L529.6 348.4L532.4 349L535.1 349.9L537.9 351.2L543.7 354.7L556.6 364.4L562.5 368.3L565.9 370L569.2 371.5L572.5 372.6L575.9 373.3L580.2 373.9L585 374L601.7 373L609.4 372.8L636.3 374L667.5 373.6L672 373.6L672 374Z" fill="#eddcf2" stroke="none"/>
+<path d="M382 373.6L416.2 374L445.2 372.8L452.5 373L468.9 374L473.6 373.9L478 373.4L481.5 372.6L484.8 371.5L488.1 370L491.5 368.3L497.4 364.4L510.3 354.7L516.3 351.1L519 349.9L521.8 349L524.4 348.4L527 348.3L529.6 348.4L532.2 349L535 349.9L537.7 351.1L543.7 354.7L556.6 364.4L562.5 368.3L565.9 370L569.2 371.5L572.5 372.6L576 373.4L580.4 373.9L585.1 374L601.5 373L608.8 372.8L637.8 374L672 373.6" fill="none" stroke="#7b2d8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="382" y1="374" x2="674.4" y2="374" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M680 374L673 376.9L673 371.1Z" fill="#6b6b6b" stroke="none"/>
+<text x="684" y="379" font-size="15" font-style="italic">u</text>
+<line x1="583.94" y1="370" x2="583.94" y2="378" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="576.99" y="391" font-size="13">2</text>
+<text x="583.49" y="391" font-size="13" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜋</text>
+<line x1="470.06" y1="370" x2="470.06" y2="378" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="458.05" y="391" font-size="13">−2</text>
+<text x="474.66" y="391" font-size="13" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜋</text>
+<text x="453.56" y="353.25" font-size="13" fill="#6b6b6b">peak</text>
+<text x="484.25" y="353.25" font-size="13" fill="#6b6b6b">1</text>
+<text x="14" y="268" font-size="16" font-style="italic">a</text>
+<text x="27.5" y="268" font-size="16">=</text>
+<text x="45.28" y="268" font-size="16">½</text>
+<line x1="292" y1="326.54" x2="368.4" y2="326.54" stroke="#6b6b6b" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M374 326.5L367 329.5L367 323.6Z" fill="#6b6b6b" stroke="none"/>
+<text x="305.3" y="318.54" font-size="13" fill="#6b6b6b">transform</text>
+<text x="134.74" y="420" font-size="16" fill="#1f4fbf">‖</text>
+<text x="141.11" y="420" font-size="16" font-style="italic" fill="#1f4fbf">f</text>
+<text x="146.02" y="420" font-size="16" fill="#1f4fbf">‖</text>
+<text x="152.39" y="414.24" font-size="11.52" fill="#1f4fbf">2</text>
+<text x="152.39" y="423.52" font-size="11.52" fill="#1f4fbf">2</text>
+<text x="163.48" y="420" font-size="16" fill="#1f4fbf">=</text>
+<text x="181.26" y="420" font-size="16" fill="#1f4fbf">1</text>
+<text x="495.18" y="420" font-size="16" fill="#7b2d8e">‖</text>
+<text x="501.55" y="420" font-size="16" font-style="italic" fill="#7b2d8e">f</text>
+<path d="M502.73 407.6 L505.93 405.52 L509.13 407.6" fill="none" stroke="#7b2d8e" stroke-width="1.2" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="506.46" y="420" font-size="16" fill="#7b2d8e">‖</text>
+<text x="512.83" y="414.24" font-size="11.52" fill="#7b2d8e">2</text>
+<text x="512.83" y="423.52" font-size="11.52" fill="#7b2d8e">2</text>
+<text x="523.92" y="420" font-size="16" fill="#7b2d8e">=</text>
+<text x="541.7" y="420" font-size="16" fill="#7b2d8e">2</text>
+<text x="549.7" y="420" font-size="16" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#7b2d8e">𝜋</text>
+<line x1="212" y1="415" x2="471.4" y2="415" stroke="#1d1d1f" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M477 415L470 417.9L470 412.1Z" fill="#1d1d1f" stroke="none"/>
+<text x="328.14" y="408" font-size="15">×</text>
+<text x="344.81" y="408" font-size="15">2</text>
+<text x="352.31" y="408" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜋</text>
+<text x="100.95" y="30" font-size="16">|</text>
+<text x="105.4" y="30" font-size="16" font-style="italic">f</text>
+<text x="110.31" y="30" font-size="16">(</text>
+<text x="116.53" y="30" font-size="16" font-style="italic">x</text>
+<text x="123.96" y="30" font-size="16">)|</text>
+<text x="134.63" y="24.24" font-size="11.52">2</text>
+<text x="140.39" y="30" font-size="16">,</text>
+<text x="155.49" y="30" font-size="16" font-style="italic">f</text>
+<text x="165.73" y="30" font-size="16">=</text>
+<text x="183.51" y="30" font-size="16" font-weight="bold">1</text>
+<text x="192.71" y="33.52" font-size="11.52">[−</text>
+<text x="204.87" y="33.52" font-size="11.52" font-style="italic">a</text>
+<text x="210.76" y="33.52" font-size="11.52">,</text>
+<text x="213.96" y="33.52" font-size="11.52" font-style="italic">a</text>
+<text x="219.85" y="33.52" font-size="11.52">]</text>
+<text x="449.99" y="30" font-size="16">|</text>
+<text x="454.44" y="30" font-size="16" font-style="italic">f</text>
+<path d="M455.62 17.6 L458.82 15.52 L462.02 17.6" fill="none" stroke="#1d1d1f" stroke-width="1.2" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="459.35" y="30" font-size="16">(</text>
+<text x="465.58" y="30" font-size="16" font-style="italic">u</text>
+<text x="474.17" y="30" font-size="16">)|</text>
+<text x="484.84" y="24.24" font-size="11.52">2</text>
+<text x="495.93" y="30" font-size="16">=</text>
+<text x="513.7" y="30" font-size="16">4</text>
+<text x="527.03" y="30" font-size="16">sin</text>
+<text x="546.68" y="24.24" font-size="11.52">2</text>
+<text x="552.44" y="30" font-size="16">(</text>
+<text x="558.66" y="30" font-size="16" font-style="italic">au</text>
+<text x="575.43" y="30" font-size="16">)/</text>
+<text x="589.66" y="30" font-size="16" font-style="italic">u</text>
+<text x="598.25" y="24.24" font-size="11.52">2</text>
+</svg>

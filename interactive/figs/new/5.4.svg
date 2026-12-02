@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" fill="#1d1d1f" width="700" height="290">
+<title>Inversion picks the continuous representative</title>
+<rect x="0" y="0" width="700" height="290" fill="#ffffff"/>
+<line x1="22" y1="187.36" x2="200.4" y2="187.36" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M206 187.4L199 190.3L199 184.4Z" fill="#6b6b6b" stroke="none"/>
+<path d="M22 187.4L58.2 187.4L110 71.3L161.8 187.4L198 187.4" fill="none" stroke="#1d1d1f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.12" cy="129.32" r="3.6" fill="#ffffff" stroke="#1d1d1f" stroke-width="1.4"/>
+<circle cx="84.12" cy="77.09" r="4" fill="#c4610f" stroke="none"/>
+<circle cx="125.53" cy="106.11" r="3.6" fill="#ffffff" stroke="#1d1d1f" stroke-width="1.4"/>
+<circle cx="125.53" cy="173.43" r="4" fill="#c4610f" stroke="none"/>
+<circle cx="179.88" cy="187.36" r="3.6" fill="#ffffff" stroke="#1d1d1f" stroke-width="1.4"/>
+<circle cx="179.88" cy="115.39" r="4" fill="#c4610f" stroke="none"/>
+<text x="33.07" y="36" font-size="15" font-style="italic">f</text>
+<path d="M34.17 23.78 C36.27 21.15 38.07 25.25 40.17 22.42" fill="none" stroke="#1d1d1f" stroke-width="1.12" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42.67" y="36" font-size="15">=</text>
+<text x="59.34" y="36" font-size="15" font-style="italic">f</text>
+<text x="68.94" y="36" font-size="15">except</text>
+<text x="116.01" y="36" font-size="15">at</text>
+<text x="134.34" y="36" font-size="15">3</text>
+<text x="146.83" y="36" font-size="15">points</text>
+<text x="52.62" y="218" font-size="14" fill="#6b6b6b">same</text>
+<text x="87.68" y="218" font-size="14" fill="#6b6b6b">class</text>
+<text x="120.48" y="218" font-size="14" fill="#6b6b6b">[</text>
+<text x="124.37" y="218" font-size="14" font-style="italic" fill="#6b6b6b">f</text>
+<text x="128.67" y="218" font-size="14" fill="#6b6b6b">]</text>
+<text x="137.22" y="218" font-size="14" fill="#6b6b6b">in</text>
+<text x="153.56" y="218" font-size="14" font-style="italic" fill="#6b6b6b">L</text>
+<text x="162.34" y="212.96" font-size="10.08" fill="#6b6b6b">1</text>
+<line x1="262" y1="187.36" x2="440.4" y2="187.36" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M446 187.4L439 190.3L439 184.4Z" fill="#6b6b6b" stroke="none"/>
+<path d="M262 185.5L273.4 187.2L276.1 187.4L278.6 187.2L280.9 186.9L283.4 186.2L293.2 182.5L295.6 182L297.8 181.9L299.7 182.1L301.7 182.7L303.9 183.6L310 186.6L311.7 187.2L313.3 187.4L314.8 187.1L316.1 186.5L317.4 185.4L318.6 184.1L320.8 180.4L322.9 175.6L324.9 169.3L327.1 161L330.9 143.5L339.1 100.8L341.2 91.5L343 84.6L344.9 78.5L346.6 74.4L347.5 73L348.4 72L349.3 71.4L350 71.3L350.7 71.4L351.6 72L352.5 73L353.4 74.4L355.1 78.5L357 84.6L358.8 91.5L360.9 100.8L369.1 143.5L372.9 161L375.1 169.3L377.1 175.6L379.2 180.4L381.4 184.1L382.6 185.4L383.9 186.5L385.2 187.1L386.7 187.4L388.3 187.2L390 186.6L396.1 183.6L398.3 182.7L400.3 182.1L402.2 181.9L404.4 182L406.8 182.5L416.6 186.2L419.1 186.9L421.4 187.2L423.9 187.4L426.6 187.2L438 185.5" fill="none" stroke="#7b2d8e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273.64" y="36" font-size="15" fill="#7b2d8e">transform</text>
+<text x="342.57" y="36" font-size="15" fill="#7b2d8e">unchanged:</text>
+<text x="421.75" y="36" font-size="15" font-style="italic" fill="#7b2d8e">f</text>
+<path d="M422.85 24.38 L425.85 22.43 L428.85 24.38" fill="none" stroke="#7b2d8e" stroke-width="1.12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="275.18" y="218" font-size="14" fill="#6b6b6b">integrals</text>
+<text x="332.07" y="218" font-size="14" fill="#6b6b6b">ignore</text>
+<text x="374.12" y="218" font-size="14" fill="#6b6b6b">null</text>
+<text x="402.13" y="218" font-size="14" fill="#6b6b6b">sets</text>
+<line x1="502" y1="187.36" x2="680.4" y2="187.36" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M686 187.4L679 190.3L679 184.4Z" fill="#6b6b6b" stroke="none"/>
+<path d="M502 187.4L538.2 187.4L590 71.3L641.8 187.4L678 187.4" fill="none" stroke="#1f4fbf" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="519.18" y="36" font-size="15" fill="#1f4fbf">(2</text>
+<text x="532.52" y="36" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#1f4fbf">𝜋</text>
+<text x="541.07" y="36" font-size="15" fill="#1f4fbf">)</text>
+<text x="546.9" y="30.6" font-size="10.8" fill="#1f4fbf">−1</text>
+<text x="565.7" y="36" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#1f4fbf">∫</text>
+<text x="580.67" y="36" font-size="15" font-style="italic" fill="#1f4fbf">f</text>
+<path d="M581.77 24.38 L584.77 22.43 L587.77 24.38" fill="none" stroke="#1f4fbf" stroke-width="1.12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="585.28" y="36" font-size="15" fill="#1f4fbf">(</text>
+<text x="591.11" y="36" font-size="15" font-style="italic" fill="#1f4fbf">u</text>
+<text x="599.17" y="36" font-size="15" fill="#1f4fbf">)</text>
+<text x="610" y="36" font-size="15" font-style="italic" fill="#1f4fbf">e</text>
+<text x="616.9" y="30.6" font-size="10.8" fill="#1f4fbf">−</text>
+<text x="625.3" y="30.6" font-size="10.8" font-style="italic" fill="#1f4fbf">iux</text>
+<text x="644.42" y="36" font-size="15" fill="#1f4fbf">d</text>
+<text x="652.76" y="36" font-size="15" font-style="italic" fill="#1f4fbf">u</text>
+<text x="511.52" y="218" font-size="14" fill="#6b6b6b">continuous</text>
+<text x="582.38" y="218" font-size="14" fill="#6b6b6b">representative</text>
+<line x1="210" y1="129.32" x2="243.6" y2="129.32" stroke="#1d1d1f" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M250 129.3L242 132.7L242 126Z" fill="#1d1d1f" stroke="none"/>
+<text x="202.3" y="120.32" font-size="13">transform</text>
+<line x1="450" y1="129.32" x2="483.6" y2="129.32" stroke="#1d1d1f" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M490 129.3L482 132.7L482 126Z" fill="#1d1d1f" stroke="none"/>
+<text x="453.18" y="120.32" font-size="13">invert</text>
+<rect x="150" y="248" width="400" height="30" fill="#e9e9ee" stroke="none" rx="6"/>
+<text x="184.21" y="269" font-size="15">in</text>
+<text x="201.72" y="269" font-size="15">particular</text>
+<text x="275.98" y="269" font-size="15" font-style="italic">f</text>
+<path d="M277.08 257.38 L280.08 255.43 L283.08 257.38" fill="none" stroke="#1d1d1f" stroke-width="1.12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="285.58" y="269" font-size="15">=</text>
+<text x="302.25" y="269" font-size="15">0</text>
+<text x="319.74" y="269" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">⇒</text>
+<text x="344.73" y="269" font-size="15" font-style="italic">f</text>
+<text x="354.33" y="269" font-size="15">=</text>
+<text x="370.99" y="269" font-size="15">0</text>
+<text x="383.49" y="269" font-size="15">a.e.:</text>
+<text x="420.15" y="269" font-size="15">injective</text>
+<text x="480.15" y="269" font-size="15">on</text>
+<text x="500.98" y="269" font-size="15" font-style="italic">L</text>
+<text x="510.39" y="263.6" font-size="10.8">1</text>
+</svg>

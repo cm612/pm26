@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" fill="#1d1d1f" width="700" height="350">
+<title>Gaussian approximation in Lp</title>
+<rect x="0" y="0" width="700" height="350" fill="#ffffff"/>
+<path d="M30 243.1L44.3 243.1L53 242.8L59.7 242.3L65.2 241.3L70.3 239.8L74.8 237.7L79 234.8L82.8 231.2L86.7 226.5L90.5 220.6L94.3 213.4L98.2 205L101.7 196.2L105.5 185.7L119.3 144.2L125.2 127.9L128.5 119.6L131.7 112.5L134.8 106.3L138 101L141.8 95.7L145.7 91.5L149.8 88.2L154.3 85.6L159.2 83.8L164.8 82.6L171.7 81.9L180 81.7L188.3 81.9L195.2 82.6L200.8 83.8L205.7 85.6L210.2 88.2L214.3 91.5L218.2 95.7L222 101L225.2 106.3L228.3 112.5L231.5 119.6L234.8 127.9L240.7 144.2L254.5 185.7L258.3 196.2L261.8 205L265.7 213.4L269.5 220.6L273.3 226.5L277.2 231.2L281 234.8L285.2 237.7L289.7 239.8L294.8 241.3L300.3 242.3L307 242.8L315.7 243.1L330 243.1L246.8 243.1L246.7 81.4L113.3 81.4L113.2 243.1L30 243.1Z" fill="#eddcf2" stroke="none"/>
+<line x1="30" y1="243.15" x2="332.4" y2="243.15" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M338 243.1L331 246.1L331 240.2Z" fill="#6b6b6b" stroke="none"/>
+<text x="342" y="248.15" font-size="15" font-style="italic">x</text>
+<path d="M30 243.1L113.3 243.1L113.3 81.4L246.7 81.4L246.7 243.1L330 243.1" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M30 243.1L91.5 243.1L94.3 242.8L96.5 242.2L98.2 241.3L99.7 239.9L101.7 236.7L103.5 231.8L105.2 225.3L106.8 216.5L108.3 206.5L110 193.2L115.8 138.6L118.5 116.9L120 107.1L121.5 99.2L123 93.3L124.7 88.6L126.2 85.8L127.8 83.8L129.8 82.5L132.3 81.8L138.2 81.4L168.7 81.4L219.7 81.4L226 81.6L228.8 82L231 82.9L232.8 84.5L234.3 86.6L236.2 90.7L237.8 96.4L239.5 104.2L241.2 114.5L244 137.1L250.2 194.7L251.8 207.7L253.3 217.5L255 226.1L256.8 232.9L258.7 237.3L259.7 239L260.8 240.4L262.3 241.6L264 242.4L266 242.8L268.8 243.1L330 243.1" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
+<path d="M30 243.1L44.3 243.1L53 242.8L59.7 242.3L65.2 241.3L70.3 239.8L74.8 237.7L79 234.8L82.8 231.2L86.7 226.5L90.5 220.6L94.3 213.4L98.2 205L101.7 196.2L105.5 185.7L119.3 144.2L125.2 127.9L128.5 119.6L131.7 112.5L134.8 106.3L138 101L141.8 95.7L145.7 91.5L149.8 88.2L154.3 85.6L159.2 83.8L164.8 82.6L171.7 81.9L180 81.7L188.3 81.9L195.2 82.6L200.8 83.8L205.7 85.6L210.2 88.2L214.3 91.5L218.2 95.7L222 101L225.2 106.3L228.3 112.5L231.5 119.6L234.8 127.9L240.7 144.2L254.5 185.7L258.3 196.2L261.8 205L265.7 213.4L269.5 220.6L273.3 226.5L277.2 231.2L281 234.8L285.2 237.7L289.7 239.8L294.8 241.3L300.3 242.3L307 242.8L315.7 243.1L330 243.1" fill="none" stroke="#1f4fbf" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="113.33" y1="239.15" x2="113.33" y2="247.15" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="105.03" y="260.15" font-size="13">−1</text>
+<line x1="246.67" y1="239.15" x2="246.67" y2="247.15" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="243.42" y="260.15" font-size="13">1</text>
+<text x="254.67" y="92.73" font-size="15" font-style="italic">f</text>
+<text x="264.27" y="92.73" font-size="15">=</text>
+<text x="280.93" y="92.73" font-size="15" font-weight="bold">1</text>
+<text x="289.56" y="96.03" font-size="10.8">[−1,1]</text>
+<text x="67.9" y="126.7" font-size="16" font-style="italic" fill="#1f4fbf">f</text>
+<text x="72.82" y="126.7" font-size="16" fill="#1f4fbf">∗</text>
+<text x="80.82" y="126.7" font-size="16" font-style="italic" fill="#1f4fbf">g</text>
+<text x="88.18" y="130.22" font-size="11.52" font-style="italic" fill="#1f4fbf">t</text>
+<text x="74.64" y="34" font-size="15" fill="#7b2d8e">error</text>
+<text x="111.43" y="34" font-size="15" fill="#7b2d8e">|</text>
+<text x="115.6" y="34" font-size="15" font-style="italic" fill="#7b2d8e">f</text>
+<text x="120.21" y="34" font-size="15" fill="#7b2d8e">∗</text>
+<text x="127.71" y="34" font-size="15" font-style="italic" fill="#7b2d8e">g</text>
+<text x="134.61" y="37.3" font-size="10.8" font-style="italic" fill="#7b2d8e">t</text>
+<text x="143.19" y="34" font-size="15" fill="#7b2d8e">−</text>
+<text x="159.86" y="34" font-size="15" font-style="italic" fill="#7b2d8e">f</text>
+<text x="164.46" y="34" font-size="15" fill="#7b2d8e">|</text>
+<text x="173.63" y="34" font-size="15" fill="#7b2d8e">(shaded,</text>
+<text x="233.72" y="34" font-size="15" font-style="italic" fill="#7b2d8e">t</text>
+<text x="243.69" y="34" font-size="15" fill="#7b2d8e">=</text>
+<text x="260.36" y="34" font-size="15" fill="#7b2d8e">0.1)</text>
+<text x="36.13" y="294" font-size="15">‖</text>
+<text x="42.1" y="294" font-size="15" font-style="italic">f</text>
+<text x="46.71" y="294" font-size="15">∗</text>
+<text x="54.21" y="294" font-size="15" font-style="italic">g</text>
+<text x="61.11" y="297.3" font-size="10.8" font-style="italic">t</text>
+<text x="69.69" y="294" font-size="15">−</text>
+<text x="86.36" y="294" font-size="15" font-style="italic">f</text>
+<text x="90.96" y="294" font-size="15">‖</text>
+<text x="96.93" y="297.3" font-size="10.8">1</text>
+<text x="107.33" y="294" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">≈</text>
+<text x="123.92" y="294" font-size="15">0.50</text>
+<text x="155.58" y="294" font-size="15">(</text>
+<text x="161.42" y="294" font-size="15" font-style="italic">t</text>
+<text x="171.39" y="294" font-size="15">=</text>
+<text x="188.06" y="294" font-size="15">0.1),</text>
+<text x="227.22" y="294" font-size="15">0.16</text>
+<text x="258.89" y="294" font-size="15">(</text>
+<text x="264.72" y="294" font-size="15" font-style="italic">t</text>
+<text x="274.7" y="294" font-size="15">=</text>
+<text x="291.36" y="294" font-size="15">0.01)</text>
+<text x="54.82" y="316" font-size="13" fill="#6b6b6b">it</text>
+<text x="67.82" y="316" font-size="13" fill="#6b6b6b">shrinks</text>
+<text x="112.42" y="316" font-size="13" fill="#6b6b6b">like</text>
+<text x="136.61" y="316" font-size="13" fill="#6b6b6b">√</text>
+<text x="142.75" y="316" font-size="13" font-style="italic" fill="#6b6b6b">t</text>
+<text x="147.06" y="316" font-size="13" fill="#6b6b6b">:</text>
+<text x="155.01" y="316" font-size="13" fill="#6b6b6b">the</text>
+<text x="177.39" y="316" font-size="13" fill="#6b6b6b">error</text>
+<text x="209.28" y="316" font-size="13" fill="#6b6b6b">sits</text>
+<text x="232.53" y="316" font-size="13" fill="#6b6b6b">at</text>
+<text x="248.41" y="316" font-size="13" fill="#6b6b6b">the</text>
+<text x="270.8" y="316" font-size="13" fill="#6b6b6b">jumps</text>
+<path d="M402 248L460.5 248L474.1 247.8L479.7 247.5L484.4 246.9L488.4 246L492 244.8L495.4 243.2L498.5 241.1L501.6 238.3L504.5 235.2L507.6 231.1L511 226L522.2 206.4L526.6 199.5L529.1 196.6L531.5 194.4L533.8 193.2L536 192.8L538.2 193.2L540.5 194.4L542.9 196.6L545.4 199.5L549.8 206.4L561 226L564.4 231.1L567.5 235.2L570.4 238.3L573.5 241.1L576.6 243.2L580 244.8L583.6 246L587.6 246.9L592.3 247.5L597.9 247.8L611.5 248L670 248Z" fill="#dde6fb" stroke="none" fill-opacity="0.8"/>
+<path d="M402 248L460.5 248L474.1 247.8L479.7 247.5L484.4 246.9L488.4 246L492 244.8L495.4 243.2L498.5 241.1L501.6 238.3L504.5 235.2L507.6 231.1L511 226L522.2 206.4L526.6 199.5L529.1 196.6L531.5 194.4L533.8 193.2L536 192.8L538.2 193.2L540.5 194.4L542.9 196.6L545.4 199.5L549.8 206.4L561 226L564.4 231.1L567.5 235.2L570.4 238.3L573.5 241.1L576.6 243.2L580 244.8L583.6 246L587.6 246.9L592.3 247.5L597.9 247.8L611.5 248L670 248" fill="none" stroke="#1f4fbf" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<path d="M402 248L511.7 248L514.6 247.8L516.3 247.4L517.9 246.6L519 245.5L520.1 243.7L521 241.5L522.6 235.6L523.9 227.5L525.3 215.9L526.4 203.1L527.7 184.1L531.8 114.1L533.1 93.8L534 83.5L534.7 78L535.3 74.6L535.8 73.5L536 73.4L536.2 73.5L536.7 74.6L537.3 78L538 83.5L538.9 93.8L540.2 114.1L544.3 184.1L545.6 203.1L546.7 215.9L548.1 227.5L549.4 235.6L551 241.5L551.9 243.7L553 245.5L554.1 246.6L555.7 247.4L557.4 247.8L560.3 248L670 248Z" fill="#dde6fb" stroke="none" fill-opacity="0.5"/>
+<path d="M402 248L511.7 248L514.6 247.8L516.3 247.4L517.9 246.6L519 245.5L520.1 243.7L521 241.5L522.6 235.6L523.9 227.5L525.3 215.9L526.4 203.1L527.7 184.1L531.8 114.1L533.1 93.8L534 83.5L534.7 78L535.3 74.6L535.8 73.5L536 73.4L536.2 73.5L536.7 74.6L537.3 78L538 83.5L538.9 93.8L540.2 114.1L544.3 184.1L545.6 203.1L546.7 215.9L548.1 227.5L549.4 235.6L551 241.5L551.9 243.7L553 245.5L554.1 246.6L555.7 247.4L557.4 247.8L560.3 248L670 248" fill="none" stroke="#1f4fbf" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
+<path d="M402 72.9L419.4 72.9L419.6 73.2L536 248L652.4 73.2L652.6 72.9L670 72.9" fill="none" stroke="#1d1d1f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="402" y1="248" x2="672.4" y2="248" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M678 248L671 250.9L671 245.1Z" fill="#6b6b6b" stroke="none"/>
+<text x="682" y="253" font-size="15" font-style="italic">y</text>
+<line x1="419.48" y1="244" x2="419.48" y2="252" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="411.17" y="265" font-size="13">−2</text>
+<line x1="477.74" y1="244" x2="477.74" y2="252" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="469.43" y="265" font-size="13">−1</text>
+<line x1="594.26" y1="244" x2="594.26" y2="252" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="591.01" y="265" font-size="13">1</text>
+<line x1="652.52" y1="244" x2="652.52" y2="252" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="649.27" y="265" font-size="13">2</text>
+<text x="444.33" y="107.95" font-size="16" font-style="italic">e</text>
+<text x="451.69" y="107.95" font-size="16">(</text>
+<text x="457.91" y="107.95" font-size="16" font-style="italic">y</text>
+<text x="465.69" y="107.95" font-size="16">)</text>
+<text x="553.48" y="83.88" font-size="14" font-style="italic" fill="#1f4fbf" fill-opacity="0.75">g</text>
+<text x="559.92" y="86.96" font-size="10.08" fill="#1f4fbf" fill-opacity="0.75">0.01</text>
+<text x="574.45" y="226.12" font-size="14" font-style="italic" fill="#1f4fbf">g</text>
+<text x="580.89" y="229.2" font-size="10.08" fill="#1f4fbf">0.1</text>
+<text x="400.56" y="34" font-size="15" font-style="italic">e</text>
+<text x="407.46" y="34" font-size="15">(</text>
+<text x="413.3" y="34" font-size="15" font-style="italic">y</text>
+<text x="420.59" y="34" font-size="15">)</text>
+<text x="431.42" y="34" font-size="15">=</text>
+<text x="448.08" y="34" font-size="15">‖</text>
+<text x="454.05" y="34" font-size="15" font-style="italic">f</text>
+<text x="458.66" y="34" font-size="15">(·</text>
+<text x="481.16" y="34" font-size="15">−</text>
+<text x="497.82" y="34" font-size="15" font-style="italic">y</text>
+<text x="505.11" y="34" font-size="15">)</text>
+<text x="515.94" y="34" font-size="15">−</text>
+<text x="532.61" y="34" font-size="15" font-style="italic">f</text>
+<text x="537.21" y="34" font-size="15">‖</text>
+<text x="543.18" y="37.3" font-size="10.8">1</text>
+<text x="558.57" y="34" font-size="15">and</text>
+<text x="587.75" y="34" font-size="15">weights</text>
+<text x="641.99" y="34" font-size="15" font-style="italic">g</text>
+<text x="648.89" y="37.3" font-size="10.8" font-style="italic">t</text>
+<text x="652.48" y="34" font-size="15">(</text>
+<text x="658.31" y="34" font-size="15" font-style="italic">y</text>
+<text x="665.6" y="34" font-size="15">)</text>
+<text x="427.88" y="294" font-size="15">‖</text>
+<text x="433.85" y="294" font-size="15" font-style="italic">f</text>
+<text x="438.45" y="294" font-size="15">∗</text>
+<text x="445.95" y="294" font-size="15" font-style="italic">g</text>
+<text x="452.85" y="297.3" font-size="10.8" font-style="italic">t</text>
+<text x="461.43" y="294" font-size="15">−</text>
+<text x="478.1" y="294" font-size="15" font-style="italic">f</text>
+<text x="482.7" y="294" font-size="15">‖</text>
+<text x="488.67" y="297.3" font-size="10.8">1</text>
+<text x="499.07" y="294" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">≤</text>
+<text x="515.74" y="294" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">∫</text>
+<text x="530.7" y="294" font-size="15" font-style="italic">e</text>
+<text x="537.61" y="294" font-size="15">(</text>
+<text x="543.44" y="294" font-size="15" font-style="italic">y</text>
+<text x="550.73" y="294" font-size="15">)</text>
+<text x="561.56" y="294" font-size="15" font-style="italic">g</text>
+<text x="568.46" y="297.3" font-size="10.8" font-style="italic">t</text>
+<text x="572.05" y="294" font-size="15">(</text>
+<text x="577.88" y="294" font-size="15" font-style="italic">y</text>
+<text x="585.17" y="294" font-size="15">)</text>
+<text x="596" y="294" font-size="15">d</text>
+<text x="604.34" y="294" font-size="15" font-style="italic">y</text>
+<text x="616.63" y="294" font-size="15">→</text>
+<text x="636.62" y="294" font-size="15">0</text>
+<text x="438.16" y="316" font-size="13" font-style="italic" fill="#6b6b6b">g</text>
+<text x="444.14" y="318.86" font-size="9.36" font-style="italic" fill="#6b6b6b">t</text>
+<text x="451.57" y="316" font-size="13" fill="#6b6b6b">concentrates</text>
+<text x="526.78" y="316" font-size="13" fill="#6b6b6b">where</text>
+<text x="564.36" y="316" font-size="13" font-style="italic" fill="#6b6b6b">e</text>
+<text x="570.34" y="316" font-size="13" fill="#6b6b6b">(</text>
+<text x="575.4" y="316" font-size="13" font-style="italic" fill="#6b6b6b">y</text>
+<text x="581.71" y="316" font-size="13" fill="#6b6b6b">)</text>
+<text x="591.1" y="316" font-size="13" fill="#6b6b6b">is</text>
+<text x="604.17" y="316" font-size="13" fill="#6b6b6b">small</text>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" fill="#1d1d1f" width="700" height="350">
+<title>Convolution of measures: two dice</title>
+<rect x="0" y="0" width="700" height="350" fill="#ffffff"/>
+<line x1="64" y1="320" x2="362.4" y2="320" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M368 320L361 322.9L361 317.1Z" fill="#6b6b6b" stroke="none"/>
+<line x1="74" y1="330" x2="74" y2="31.6" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M74 26L76.9 33L71.1 33Z" fill="#6b6b6b" stroke="none"/>
+<text x="376" y="325" font-size="15" font-style="italic">x</text>
+<text x="60.71" y="22" font-size="15" font-style="italic">y</text>
+<text x="112.75" y="339" font-size="13" fill="#6b6b6b">1</text>
+<text x="57.5" y="282" font-size="13" fill="#6b6b6b">1</text>
+<text x="154.75" y="339" font-size="13" fill="#6b6b6b">2</text>
+<text x="57.5" y="240" font-size="13" fill="#6b6b6b">2</text>
+<text x="196.75" y="339" font-size="13" fill="#6b6b6b">3</text>
+<text x="57.5" y="198" font-size="13" fill="#6b6b6b">3</text>
+<text x="238.75" y="339" font-size="13" fill="#6b6b6b">4</text>
+<text x="57.5" y="156" font-size="13" fill="#6b6b6b">4</text>
+<text x="280.75" y="339" font-size="13" fill="#6b6b6b">5</text>
+<text x="57.5" y="114" font-size="13" fill="#6b6b6b">5</text>
+<text x="322.75" y="339" font-size="13" fill="#6b6b6b">6</text>
+<text x="57.5" y="72" font-size="13" fill="#6b6b6b">6</text>
+<line x1="101.3" y1="263.3" x2="130.7" y2="292.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="101.3" y1="221.3" x2="172.7" y2="292.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="101.3" y1="179.3" x2="214.7" y2="292.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="101.3" y1="137.3" x2="256.7" y2="292.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="101.3" y1="95.3" x2="298.7" y2="292.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="101.3" y1="53.3" x2="340.7" y2="292.7" stroke="#c4610f" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="143.3" y1="53.3" x2="340.7" y2="250.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="185.3" y1="53.3" x2="340.7" y2="208.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="227.3" y1="53.3" x2="340.7" y2="166.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="269.3" y1="53.3" x2="340.7" y2="124.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="311.3" y1="53.3" x2="340.7" y2="82.7" stroke="#e9e9ee" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="116" cy="278" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="116" cy="236" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="116" cy="194" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="116" cy="152" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="116" cy="110" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="116" cy="68" r="6" fill="#c4610f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="158" cy="278" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="158" cy="236" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="158" cy="194" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="158" cy="152" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="158" cy="110" r="6" fill="#c4610f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="158" cy="68" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="200" cy="278" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="200" cy="236" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="200" cy="194" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="200" cy="152" r="6" fill="#c4610f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="200" cy="110" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="200" cy="68" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="242" cy="278" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="242" cy="236" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="242" cy="194" r="6" fill="#c4610f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="242" cy="152" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="242" cy="110" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="242" cy="68" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="284" cy="278" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="284" cy="236" r="6" fill="#c4610f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="284" cy="194" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="284" cy="152" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="284" cy="110" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="284" cy="68" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="326" cy="278" r="6" fill="#c4610f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="326" cy="236" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="326" cy="194" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="326" cy="152" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="326" cy="110" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="326" cy="68" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.2"/>
+<text x="348.7" y="307.2" font-size="15" font-style="italic" fill="#c4610f">x</text>
+<text x="360.65" y="307.2" font-size="15" fill="#c4610f">+</text>
+<text x="377.32" y="307.2" font-size="15" font-style="italic" fill="#c4610f">y</text>
+<text x="389.61" y="307.2" font-size="15" fill="#c4610f">=</text>
+<text x="406.27" y="307.2" font-size="15" fill="#c4610f">7</text>
+<text x="111.26" y="26" font-size="16" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜇</text>
+<text x="126.24" y="26" font-size="16" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">⊗</text>
+<text x="144.02" y="26" font-size="16" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜈</text>
+<text x="151.92" y="26" font-size="16">:</text>
+<text x="161.7" y="26" font-size="16">mass</text>
+<text x="200.96" y="26" font-size="16">1/36</text>
+<text x="238.29" y="26" font-size="16">at</text>
+<text x="257.84" y="26" font-size="16">each</text>
+<text x="294.27" y="26" font-size="16">point</text>
+<rect x="436.26" y="285.45" width="16.7" height="34.55" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<text x="441.36" y="338" font-size="13" fill="#6b6b6b">2</text>
+<rect x="457.13" y="250.91" width="16.7" height="69.09" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<rect x="478" y="216.36" width="16.7" height="103.64" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<text x="483.1" y="338" font-size="13" fill="#6b6b6b">4</text>
+<rect x="498.87" y="181.82" width="16.7" height="138.18" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<rect x="519.74" y="147.27" width="16.7" height="172.73" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<text x="524.84" y="338" font-size="13" fill="#6b6b6b">6</text>
+<rect x="540.61" y="112.73" width="16.7" height="207.27" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.3"/>
+<text x="545.71" y="338" font-size="13" fill="#c4610f">7</text>
+<rect x="561.48" y="147.27" width="16.7" height="172.73" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<text x="566.58" y="338" font-size="13" fill="#6b6b6b">8</text>
+<rect x="582.35" y="181.82" width="16.7" height="138.18" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<rect x="603.22" y="216.36" width="16.7" height="103.64" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<text x="605.07" y="338" font-size="13" fill="#6b6b6b">10</text>
+<rect x="624.09" y="250.91" width="16.7" height="69.09" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<rect x="644.96" y="285.45" width="16.7" height="34.55" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.3"/>
+<text x="646.8" y="338" font-size="13" fill="#6b6b6b">12</text>
+<line x1="430" y1="320" x2="670" y2="320" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<text x="533.96" y="103.73" font-size="15" fill="#c4610f">6/36</text>
+<text x="428.61" y="276.45" font-size="14" fill="#1f4fbf">1/36</text>
+<text x="676" y="325" font-size="15" font-style="italic">s</text>
+<text x="479.79" y="26" font-size="16" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜇</text>
+<text x="494.77" y="26" font-size="16">∗</text>
+<text x="508.1" y="26" font-size="16" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">𝜈</text>
+<text x="516" y="26" font-size="16">:</text>
+<text x="525.78" y="26" font-size="16">law</text>
+<text x="555.1" y="26" font-size="16">of</text>
+<text x="573.33" y="26" font-size="16" font-style="italic">X</text>
+<text x="590.54" y="26" font-size="16">+</text>
+<text x="608.32" y="26" font-size="16" font-style="italic">Y</text>
+<text x="503.5" y="50" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#6b6b6b">ℙ</text>
+<text x="513.09" y="50" font-size="15" fill="#6b6b6b">(</text>
+<text x="518.92" y="50" font-size="15" font-style="italic" fill="#6b6b6b">X</text>
+<text x="535.06" y="50" font-size="15" fill="#6b6b6b">+</text>
+<text x="551.73" y="50" font-size="15" font-style="italic" fill="#6b6b6b">Y</text>
+<text x="567.87" y="50" font-size="15" fill="#6b6b6b">=</text>
+<text x="584.53" y="50" font-size="15" font-style="italic" fill="#6b6b6b">s</text>
+<text x="590.66" y="50" font-size="15" fill="#6b6b6b">)</text>
+</svg>

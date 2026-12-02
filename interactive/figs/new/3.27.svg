@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+<rect x="0" y="0" width="660" height="300" fill="#ffffff"/>
+<rect x="75.0" y="45.0" width="210.0" height="210.0" fill="none" stroke="#6b6b6b" stroke-width="1" />
+<line x1="75.0" y1="255.0" x2="299.7" y2="255.0" stroke="#1d1d1f" stroke-width="1.3" />
+<path d="M303.9,255.0 L297.5,257.9 L297.5,252.1 Z" fill="#1d1d1f"/>
+<line x1="75.0" y1="255.0" x2="75.0" y2="30.3" stroke="#1d1d1f" stroke-width="1.3" />
+<path d="M75.0,26.1 L77.9,32.5 L72.1,32.5 Z" fill="#1d1d1f"/>
+<text x="308.9" y="260.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="16" text-anchor="start" fill="#1d1d1f"><tspan font-style="italic">x</tspan><tspan dy="5.1" font-size="11.5">1</tspan></text>
+<text x="69.0" y="30.1" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="16" text-anchor="end" fill="#1d1d1f"><tspan font-style="italic">x</tspan><tspan dy="5.1" font-size="11.5">2</tspan></text>
+<line x1="75.0" y1="255.0" x2="285.0" y2="45.0" stroke="#b3261e" stroke-width="2.4" />
+<line x1="142.2" y1="255.0" x2="142.2" y2="45.0" stroke="#c4610f" stroke-width="1.3" stroke-dasharray="4,3" />
+<line x1="75.0" y1="108.0" x2="285.0" y2="108.0" stroke="#7b2d8e" stroke-width="1.3" stroke-dasharray="4,3" />
+<circle cx="142.2" cy="187.8" r="4.5" fill="#c4610f" stroke="none" stroke-width="1.2" />
+<circle cx="222.0" cy="108.0" r="4.5" fill="#7b2d8e" stroke="none" stroke-width="1.2" />
+<text x="142.2" y="274.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" text-anchor="middle" fill="#c4610f"><tspan font-style="italic">x</tspan><tspan dy="4.8" font-size="10.8">1</tspan></text>
+<text x="69.0" y="113.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" text-anchor="end" fill="#7b2d8e"><tspan font-style="italic">x</tspan><tspan dy="4.8" font-size="10.8">2</tspan></text>
+<text x="247.2" y="61.8" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="18" text-anchor="middle" fill="#b3261e">Δ</text>
+<text x="325.0" y="62.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" text-anchor="start" fill="#6b6b6b"><tspan font-style="italic">x</tspan><tspan dy="4.8" font-size="10.8">1</tspan><tspan dy="-4.8">: Lebesgue measure </tspan><tspan font-style="italic">λ</tspan>,  <tspan font-style="italic">x</tspan><tspan dy="4.8" font-size="10.8">2</tspan><tspan dy="-4.8">: counting </tspan><tspan font-style="italic">N</tspan></text>
+<text x="325.0" y="106.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" text-anchor="start" fill="#c4610f">vertical section: one point,</text>
+<text x="325.0" y="128.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="16" text-anchor="start" fill="#c4610f"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math',serif">∫</tspan> <tspan font-style="italic">N</tspan>({<tspan font-style="italic">x</tspan><tspan dy="5.1" font-size="11.5">1</tspan><tspan dy="-5.1">}) </tspan><tspan font-style="italic">λ</tspan>(d<tspan font-style="italic">x</tspan><tspan dy="5.1" font-size="11.5">1</tspan><tspan dy="-5.1">) = <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math',serif">∫</tspan> 1 d</tspan><tspan font-style="italic">x</tspan><tspan dy="5.1" font-size="11.5">1</tspan><tspan dy="-5.1"> = 1</tspan></text>
+<text x="325.0" y="172.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" text-anchor="start" fill="#7b2d8e">horizontal section: one point,</text>
+<text x="325.0" y="194.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="16" text-anchor="start" fill="#7b2d8e">Σ<tspan dy="5.1" font-size="11.5" font-style="italic">x</tspan><tspan dy="0" font-size="11.5">₂</tspan><tspan dy="-5.1"> </tspan><tspan font-style="italic">λ</tspan>({<tspan font-style="italic">x</tspan><tspan dy="5.1" font-size="11.5">2</tspan><tspan dy="-5.1">}) = Σ 0 = 0</tspan></text>
+<text x="325.0" y="236.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="16" text-anchor="start" fill="#b3261e">1 <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math',serif">≠</tspan> 0: counting measure on [0, 1]</text>
+<text x="325.0" y="258.0" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="16" text-anchor="start" fill="#b3261e">is not σ-finite</text>
+</svg>

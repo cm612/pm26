@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="640" height="300">
+<rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+<path d="M40,240 L220,240 L310,120 L130,120 Z" fill="#eddcf2" stroke="none" fill-opacity="0.5"/>
+<line x1="220" y1="240" x2="310" y2="120" stroke="#6b6b6b" stroke-width="1.1" stroke-dasharray="5 4"/>
+<line x1="130" y1="120" x2="310" y2="120" stroke="#6b6b6b" stroke-width="1.1" stroke-dasharray="5 4"/>
+<line x1="130" y1="120" x2="130" y2="240" stroke="#6b6b6b" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M120.4,240 L120.4,230.4 L130,230.4" fill="none" stroke="#6b6b6b" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="40" y1="248" x2="130" y2="248" stroke="#c4610f" stroke-width="4" stroke-linecap="butt"/>
+<line x1="130" y1="243" x2="130" y2="253" stroke="#c4610f" stroke-width="1.4"/>
+<line x1="40" y1="240" x2="212" y2="240" stroke="#1f4fbf" stroke-width="2.2"/>
+<path d="M220,240 L210,244.2 L210,235.8 Z" fill="#1f4fbf"/>
+<line x1="40" y1="240" x2="125.2" y2="126.4" stroke="#1f4fbf" stroke-width="2.2"/>
+<path d="M130,120 L127.4,130.5 L120.6,125.5 Z" fill="#1f4fbf"/>
+<line x1="40" y1="240" x2="302.7" y2="123.2" stroke="#7b2d8e" stroke-width="2.2"/>
+<path d="M310,120 L302.6,127.9 L299.2,120.2 Z" fill="#7b2d8e"/>
+<path d="M73,240 L73,239 L72.9,238 L72.9,236.9 L72.7,235.9 L72.6,234.9 L72.4,233.9 L72.2,232.9 L72,231.9 L71.7,230.9 L71.4,230 L71.1,229 L70.8,228 L70.4,227.1 L70,226.2 L69.5,225.2 L69,224.3 L68.5,223.4 L68,222.6 L67.5,221.7 L66.9,220.9 L66.3,220.1 L65.7,219.2 L65,218.5 L64.3,217.7 L63.6,217 L62.9,216.2 L62.2,215.5 L61.4,214.9 L60.6,214.2 L59.8,213.6" fill="none" stroke="#1d1d1f" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="76.3" y="227" font-size="15" fill="#1d1d1f"><tspan font-style="italic">θ</tspan></text>
+<text x="220" y="240" font-size="1" fill="#1d1d1f"></text>
+<text x="218" y="260" font-size="18" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">v</tspan></text>
+<text x="118" y="122" font-size="18" fill="#1f4fbf" text-anchor="end"><tspan font-style="italic">w</tspan></text>
+<text x="306" y="108" font-size="17" fill="#7b2d8e" text-anchor="middle"><tspan font-style="italic">v</tspan> + <tspan font-style="italic">w</tspan></text>
+<text x="85" y="268" font-size="14" fill="#c4610f" text-anchor="middle">shadow</text>
+<text x="70" y="165" font-size="15" fill="#1f4fbf" text-anchor="end">‖<tspan font-style="italic">w</tspan>‖ = 2.5</text>
+<text x="364" y="40" font-size="16" fill="#1d1d1f"><tspan font-style="italic">v</tspan> = (3, 0),  <tspan font-style="italic">w</tspan> = (1.5, 2) in ℝ<tspan dy="-6.1" font-size="11.5">2</tspan></text>
+<text x="364" y="64" font-size="15" fill="#1d1d1f">⟨<tspan font-style="italic">v</tspan>, <tspan font-style="italic">w</tspan>⟩ = ‖<tspan font-style="italic">v</tspan>‖ ‖<tspan font-style="italic">w</tspan>‖ cos <tspan font-style="italic">θ</tspan> = 4.5</text>
+<text x="364" y="100" font-size="15" fill="#c4610f">shadow of <tspan font-style="italic">w</tspan> on the line of <tspan font-style="italic">v</tspan>:</text>
+<text x="374" y="122" font-size="15" fill="#c4610f">⟨<tspan font-style="italic">v</tspan>, <tspan font-style="italic">w</tspan>⟩ / ‖<tspan font-style="italic">v</tspan>‖ = 1.5 ≤ ‖<tspan font-style="italic">w</tspan>‖ = 2.5</text>
+<text x="364" y="150" font-size="15" fill="#1d1d1f">Cauchy–Schwarz: |⟨<tspan font-style="italic">v</tspan>, <tspan font-style="italic">w</tspan>⟩| ≤ ‖<tspan font-style="italic">v</tspan>‖ ‖<tspan font-style="italic">w</tspan>‖</text>
+<text x="364" y="190" font-size="15" fill="#7b2d8e">diagonal of the parallelogram:</text>
+<text x="374" y="212" font-size="15" fill="#7b2d8e">‖<tspan font-style="italic">v</tspan> + <tspan font-style="italic">w</tspan>‖<tspan dy="-5.7" font-size="10.8">2</tspan><tspan dy="5.7"> = ‖</tspan><tspan font-style="italic">v</tspan>‖<tspan dy="-5.7" font-size="10.8">2</tspan><tspan dy="5.7"> + 2⟨</tspan><tspan font-style="italic">v</tspan>, <tspan font-style="italic">w</tspan>⟩ + ‖<tspan font-style="italic">w</tspan>‖<tspan dy="-5.7" font-size="10.8">2</tspan></text>
+<text x="374" y="236" font-size="15" fill="#7b2d8e">≤ (‖<tspan font-style="italic">v</tspan>‖ + ‖<tspan font-style="italic">w</tspan>‖)<tspan dy="-5.7" font-size="10.8">2</tspan></text>
+<text x="374" y="262" font-size="15" fill="#7b2d8e">‖<tspan font-style="italic">v</tspan> + <tspan font-style="italic">w</tspan>‖ ≈ 4.92 ≤ 3 + 2.5</text>
+</svg>

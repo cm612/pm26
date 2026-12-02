@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="640" height="350">
+<rect x="0" y="0" width="640" height="350" fill="#ffffff"/>
+<line x1="58" y1="316" x2="612.6" y2="316" stroke="#1d1d1f" stroke-width="1.2"/>
+<path d="M619,316 L611,319.4 L611,312.6 Z" fill="#1d1d1f"/>
+<line x1="58" y1="316" x2="58" y2="22.2" stroke="#1d1d1f" stroke-width="1.2"/>
+<path d="M58,15.8 L61.4,23.8 L54.6,23.8 Z" fill="#1d1d1f"/>
+<path d="M110.8,282.9 L190,268.9 L546.4,56.7 Z" fill="#eddcf2" stroke="#7b2d8e" stroke-width="1.0" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M64.6,285.6 L67.1,285.5 L69.6,285.5 L72.1,285.4 L74.6,285.3 L77.1,285.2 L79.6,285.2 L82.2,285 L84.7,284.9 L87.2,284.8 L89.7,284.6 L92.2,284.5 L94.7,284.3 L97.2,284.1 L99.7,283.9 L102.2,283.7 L104.7,283.5 L107.2,283.3 L109.7,283 L112.3,282.8 L114.8,282.5 L117.3,282.2 L119.8,281.9 L122.3,281.6 L124.8,281.3 L127.3,281 L129.8,280.7 L132.3,280.3 L134.8,279.9 L137.3,279.6 L139.8,279.2 L142.3,278.8 L144.9,278.4 L147.4,277.9 L149.9,277.5 L152.4,277.1 L154.9,276.6 L157.4,276.1 L159.9,275.6 L162.4,275.1 L164.9,274.6 L167.4,274.1 L169.9,273.6 L172.4,273 L175,272.5 L177.5,271.9 L180,271.3 L182.5,270.7 L185,270.1 L187.5,269.5 L190,268.9 L192.5,268.2 L195,267.6 L197.5,266.9 L200,266.2 L202.5,265.6 L205,264.9 L207.6,264.1 L210.1,263.4 L212.6,262.7 L215.1,261.9 L217.6,261.2 L220.1,260.4 L222.6,259.6 L225.1,258.8 L227.6,258 L230.1,257.2 L232.6,256.3 L235.1,255.5 L237.7,254.6 L240.2,253.8 L242.7,252.9 L245.2,252 L247.7,251.1 L250.2,250.2 L252.7,249.2 L255.2,248.3 L257.7,247.3 L260.2,246.4 L262.7,245.4 L265.2,244.4 L267.7,243.4 L270.3,242.4 L272.8,241.3 L275.3,240.3 L277.8,239.2 L280.3,238.2 L282.8,237.1 L285.3,236 L287.8,234.9 L290.3,233.8 L292.8,232.7 L295.3,231.5 L297.8,230.4 L300.4,229.2 L302.9,228.1 L305.4,226.9 L307.9,225.7 L310.4,224.5 L312.9,223.3 L315.4,222 L317.9,220.8 L320.4,219.5 L322.9,218.3 L325.4,217 L327.9,215.7 L330.4,214.4 L333,213.1 L335.5,211.7 L338,210.4 L340.5,209 L343,207.7 L345.5,206.3 L348,204.9 L350.5,203.5 L353,202.1 L355.5,200.7 L358,199.2 L360.5,197.8 L363.1,196.3 L365.6,194.8 L368.1,193.3 L370.6,191.8 L373.1,190.3 L375.6,188.8 L378.1,187.3 L380.6,185.7 L383.1,184.2 L385.6,182.6 L388.1,181 L390.6,179.4 L393.1,177.8 L395.7,176.2 L398.2,174.6 L400.7,172.9 L403.2,171.3 L405.7,169.6 L408.2,167.9 L410.7,166.2 L413.2,164.5 L415.7,162.8 L418.2,161.1 L420.7,159.3 L423.2,157.6 L425.8,155.8 L428.3,154 L430.8,152.3 L433.3,150.5 L435.8,148.6 L438.3,146.8 L440.8,145 L443.3,143.1 L445.8,141.3 L448.3,139.4 L450.8,137.5 L453.3,135.6 L455.8,133.7 L458.4,131.8 L460.9,129.9 L463.4,127.9 L465.9,126 L468.4,124 L470.9,122 L473.4,120 L475.9,118 L478.4,116 L480.9,114 L483.4,111.9 L485.9,109.9 L488.5,107.8 L491,105.7 L493.5,103.6 L496,101.5 L498.5,99.4 L501,97.3 L503.5,95.1 L506,93 L508.5,90.8 L511,88.7 L513.5,86.5 L516,84.3 L518.5,82.1 L521.1,79.8 L523.6,77.6 L526.1,75.4 L528.6,73.1 L531.1,70.8 L533.6,68.5 L536.1,66.3 L538.6,63.9 L541.1,61.6 L543.6,59.3 L546.1,57 L548.6,54.6 L551.2,52.2 L553.7,49.8 L556.2,47.5 L558.7,45.1 L561.2,42.6 L563.7,40.2 L566.2,37.8" fill="none" stroke="#1d1d1f" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="558.2" y="41.8" font-size="18" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">c</tspan></text>
+<line x1="100.2" y1="312.6" x2="599.2" y2="106.5" stroke="#2e7d32" stroke-width="2.0"/>
+<text x="454" y="192.5" font-size="16" fill="#2e7d32" text-anchor="middle">ℓ(<tspan font-style="italic">x</tspan>) = <tspan font-style="italic">ax</tspan> + <tspan font-style="italic">b</tspan></text>
+<line x1="110.8" y1="316" x2="110.8" y2="282.9" stroke="#6b6b6b" stroke-width="1.0" stroke-dasharray="2 3"/>
+<text x="110.8" y="336" font-size="16" fill="#1d1d1f" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.5" font-size="11.5">1</tspan></text>
+<line x1="190" y1="316" x2="190" y2="268.9" stroke="#6b6b6b" stroke-width="1.0" stroke-dasharray="2 3"/>
+<text x="190" y="336" font-size="16" fill="#1d1d1f" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.5" font-size="11.5">2</tspan></text>
+<line x1="546.4" y1="316" x2="546.4" y2="56.7" stroke="#6b6b6b" stroke-width="1.0" stroke-dasharray="2 3"/>
+<text x="546.4" y="336" font-size="16" fill="#1d1d1f" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan dy="4.5" font-size="11.5">3</tspan></text>
+<line x1="273.2" y1="316" x2="273.2" y2="209.4" stroke="#6b6b6b" stroke-width="1.0" stroke-dasharray="2 3"/>
+<text x="273.2" y="336" font-size="16" fill="#2e7d32" text-anchor="middle">E<tspan font-style="italic">X</tspan></text>
+<circle cx="110.8" cy="282.9" r="6.7" fill="#7b2d8e"/>
+<circle cx="190" cy="268.9" r="7.6" fill="#7b2d8e"/>
+<circle cx="546.4" cy="56.7" r="6.7" fill="#7b2d8e"/>
+<text x="99.8" y="273.9" font-size="14" fill="#7b2d8e" text-anchor="end">P = 0.3</text>
+<text x="197" y="292.9" font-size="14" fill="#7b2d8e">P = 0.4</text>
+<text x="532.4" y="61.7" font-size="14" fill="#7b2d8e" text-anchor="end">P = 0.3</text>
+<circle cx="273.2" cy="241.2" r="5" fill="#2e7d32"/>
+<circle cx="273.2" cy="209.4" r="5.5" fill="#ffffff" stroke="#7b2d8e" stroke-width="2.2"/>
+<text x="263.2" y="195.4" font-size="16" fill="#7b2d8e" text-anchor="end">E <tspan font-style="italic">c</tspan>(<tspan font-style="italic">X</tspan>) ≈ 1.40</text>
+<text x="283.2" y="263.2" font-size="16" fill="#2e7d32"><tspan font-style="italic">c</tspan>(E<tspan font-style="italic">X</tspan>) = ℓ(E<tspan font-style="italic">X</tspan>) ≈ 0.98</text>
+<text x="72" y="34" font-size="15" fill="#1d1d1f">all points (<tspan font-style="italic">x</tspan><tspan dy="4.2" font-style="italic" font-size="10.8">i</tspan><tspan dy="-4.2">, </tspan><tspan font-style="italic">c</tspan>(<tspan font-style="italic">x</tspan><tspan dy="4.2" font-style="italic" font-size="10.8">i</tspan><tspan dy="-4.2">)) lie above the line ℓ,</tspan></text>
+<text x="72" y="55" font-size="15" fill="#7b2d8e">so does their average (E<tspan font-style="italic">X</tspan>, E <tspan font-style="italic">c</tspan>(<tspan font-style="italic">X</tspan>))</text>
+</svg>

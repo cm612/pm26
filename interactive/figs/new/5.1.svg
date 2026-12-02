@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 345" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" fill="#1d1d1f" width="700" height="345">
+<title>Fourier transform as signed areas</title>
+<rect x="0" y="0" width="700" height="345" fill="#ffffff"/>
+<line x1="132.9" y1="156" x2="132.9" y2="52" stroke="#e9e9ee" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="227.1" y1="156" x2="227.1" y2="52" stroke="#e9e9ee" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M132.9 104L132.9 123.3L143 104Z" fill="#fbe5cf" stroke="none"/>
+<path d="M143 104L149.9 90.6L154.9 81.6L159.3 74.3L163.6 68.4L167.8 63.6L171.9 60.3L174 59.1L175.9 58.3L178 57.7L179.9 57.6L181.8 57.7L183.9 58.2L185.8 59L187.9 60.2L191.9 63.4L196.2 68.1L200.4 74L205.1 81.6L210.1 90.6L217 104Z" fill="#dde6fb" stroke="none"/>
+<path d="M217 104L227.1 123.3L227.1 104Z" fill="#fbe5cf" stroke="none"/>
+<path d="M34 57.7L35.9 58.2L38.4 59.2L40.3 60.4L42.8 62.3L47.2 66.8L52 73.3L55.9 79.5L60.3 87.2L74.9 115.5L79.8 124.5L84.7 132.7L89.1 138.9L93.5 144L95.9 146.2L97.9 147.7L100.3 149.1L102.2 149.8L104.2 150.3L106.1 150.4L108.1 150.2L110 149.8L112 148.9L113.9 147.8L117.8 144.7L122.2 139.9L127.1 133L132 125L137.3 115.1L152 86.8L156.4 79.1L160.7 72.2L165.6 66L168.1 63.4L170.5 61.3L172.9 59.6L175.4 58.5L177.8 57.8L179.8 57.6L181.7 57.7L184.1 58.3L186.6 59.4L189 60.9L191.5 63L193.9 65.4L198.8 71.6L203.2 78.3L208 86.8L223.1 116L228.5 125.8L233.9 134.5L236.8 138.6L239.2 141.6L242.2 144.7L244.6 146.8L247 148.4L249.5 149.6L251.9 150.2L254.3 150.4L256.8 150.1L259.2 149.3L261.2 148.3L263.1 147L267 143.5L270.9 138.9L275.3 132.7L279.2 126.2L283.1 119.2L296.3 93.6L301.1 84.6L305.5 77.1L309.9 70.5L314.3 65.2L318.2 61.5L320.2 60.1L322.1 59L324.1 58.2L326 57.7" fill="none" stroke="#6b6b6b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="34" y1="104" x2="328.4" y2="104" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M334 104L327 106.9L327 101.1Z" fill="#6b6b6b" stroke="none"/>
+<text x="338" y="109" font-size="15" font-style="italic">x</text>
+<path d="M34 104L132.9 104L132.9 57.6L227.1 57.6L227.1 104L326 104" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M132.9 123.3L152.3 86.2L157 78L161.5 71.2L166.2 65.3L168.6 63L170.9 61L173.3 59.5L175.4 58.5L177.8 57.8L179.9 57.6L182 57.7L184.4 58.4L186.5 59.3L188.9 60.8L191.2 62.7L193.6 65.1L195.9 67.8L198.5 71.2L203 78L207.7 86.2L227.1 123.3" fill="none" stroke="#1d1d1f" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="124.6" y="171" font-size="13" fill="#6b6b6b">−1</text>
+<text x="223.85" y="171" font-size="13" fill="#6b6b6b">1</text>
+<text x="36" y="44" font-size="16" font-style="italic">u</text>
+<text x="49.92" y="44" font-size="16">=</text>
+<text x="67.7" y="44" font-size="16">2</text>
+<text x="204.29" y="44" font-size="15" fill="#1f4fbf">signed</text>
+<text x="250.2" y="44" font-size="15" fill="#1f4fbf">area</text>
+<text x="282.74" y="44" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#1f4fbf">≈</text>
+<text x="299.33" y="44" font-size="15" fill="#1f4fbf">0.91</text>
+<line x1="132.9" y1="318" x2="132.9" y2="214" stroke="#e9e9ee" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="227.1" y1="318" x2="227.1" y2="214" stroke="#e9e9ee" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M132.9 266L132.9 252.8L135.6 266Z" fill="#dde6fb" stroke="none"/>
+<path d="M135.6 266L140.5 288.8L142.3 296.4L144 302.1L145.7 306.6L147.3 309.9L149 311.9L149.7 312.3L150.4 312.4L151.1 312.3L152 311.7L153.7 309.7L155.3 306.2L157 301.6L158.6 295.8L160.5 288.1L165.2 266Z" fill="#fbe5cf" stroke="none"/>
+<path d="M165.2 266L170 243.5L171.9 235.9L173.5 230.2L175.2 225.6L176.8 222.2L178.5 220.2L179.9 219.6L180.6 219.7L181.5 220.2L183.2 222.2L184.8 225.6L186.5 230.2L188.1 235.9L190 243.5L194.8 266Z" fill="#dde6fb" stroke="none"/>
+<path d="M194.8 266L199.5 288.1L201.4 295.8L203 301.6L204.7 306.2L206.3 309.7L208 311.7L208.9 312.3L209.6 312.4L210.3 312.3L211 311.9L212.7 309.9L214.3 306.6L216 302.1L217.7 296.4L219.5 288.8L224.4 266Z" fill="#fbe5cf" stroke="none"/>
+<path d="M224.4 266L227.1 252.8L227.1 266Z" fill="#dde6fb" stroke="none"/>
+<path d="M34 311.4L35.5 309.4L36.9 306.3L38.4 302.3L40.3 295.6L43.7 280.9L50.6 248.1L54 234L55.4 229.2L56.9 225.3L58.4 222.3L59.8 220.4L60.8 219.7L61.8 219.6L62.8 219.9L63.7 220.7L64.7 222L65.7 223.8L67.6 228.7L69.6 235.2L71.5 243L80.3 284.6L83.7 298.5L85.7 304.6L87.6 309.1L88.6 310.6L89.6 311.7L91 312.4L92.5 312L93.5 311.1L94.4 309.7L95.9 306.8L97.9 301.4L99.8 294.4L101.8 286.3L109.6 249L113 234.8L114.9 228.4L116.9 223.6L117.8 221.9L118.8 220.6L119.8 219.8L120.8 219.6L122.2 220.1L123.2 221.1L124.2 222.5L125.6 225.5L127.6 231.1L129.5 238.1L131.5 246.3L138.8 281.5L142.2 296L144.2 302.6L146.1 307.7L148.1 311L149.5 312.2L150.5 312.4L151 312.3L152 311.8L152.9 310.8L154.9 307.3L156.8 302L158.8 295.2L160.7 287.2L169 247.6L172.4 233.7L174.4 227.6L176.3 223L177.3 221.4L178.3 220.3L179.8 219.6L180.2 219.6L181.2 220L182.2 220.8L183.2 222.2L184.6 225.1L186.6 230.4L188.5 237.3L190.5 245.5L198.3 282.8L200.2 291.3L202.2 298.8L204.1 304.8L206.1 309.2L207.1 310.8L208 311.8L209.5 312.4L211 311.9L211.9 311L212.9 309.6L214.4 306.6L216.3 301.1L218.3 294.1L220.2 285.9L227.5 250.8L230.9 236.2L232.9 229.6L234.4 225.5L235.8 222.5L237.3 220.5L238.3 219.8L239.2 219.6L240.2 219.8L241.2 220.6L242.2 221.9L243.1 223.6L245.1 228.4L247 234.8L249.5 244.6L257.8 284.1L261.2 298.1L263.1 304.3L265.1 308.9L266 310.5L267 311.6L268 312.3L269 312.4L270.4 311.7L271.4 310.6L272.4 309.1L274.3 304.6L276.3 298.5L279.7 284.6L288.5 243L290.4 235.2L292.4 228.7L294.3 223.8L295.3 222L296.3 220.7L297.2 219.9L298.2 219.6L299.7 220L301.1 221.6L302.6 224.2L304.1 227.8L305.5 232.3L308.9 245.9L316.3 280.9L319.7 295.6L321.6 302.3L323.1 306.3L324.5 309.4L326 311.4" fill="none" stroke="#6b6b6b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="34" y1="266" x2="328.4" y2="266" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M334 266L327 268.9L327 263.1Z" fill="#6b6b6b" stroke="none"/>
+<text x="338" y="271" font-size="15" font-style="italic">x</text>
+<path d="M34 266L132.9 266L132.9 219.6L227.1 219.6L227.1 266L326 266" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M132.9 252.8L139.5 284.7L141.4 292.8L143.3 299.8L145.2 305.5L146.8 309.1L147.8 310.6L148.7 311.7L149.7 312.3L150.4 312.4L151.1 312.3L152 311.7L153.7 309.7L155.3 306.2L157.2 300.8L159.1 294L161 286.1L168.6 249.9L171.6 236.8L173.5 230.2L175.2 225.6L176.8 222.2L178.5 220.2L179.4 219.7L180.4 219.6L181.3 220L182.2 220.9L184.1 224L186.3 229.4L188.1 235.9L190.3 244.5L198.1 281.8L201.4 295.8L203.3 302.3L204.9 306.8L206.6 310L208.2 311.9L209.2 312.4L210.1 312.4L211 311.9L212 310.9L213.9 307.7L216 302.1L218.1 294.6L220.3 285.7L227.1 252.8" fill="none" stroke="#1d1d1f" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="124.6" y="333" font-size="13" fill="#6b6b6b">−1</text>
+<text x="223.85" y="333" font-size="13" fill="#6b6b6b">1</text>
+<text x="36" y="206" font-size="16" font-style="italic">u</text>
+<text x="49.92" y="206" font-size="16">=</text>
+<text x="67.7" y="206" font-size="16">5</text>
+<text x="192.62" y="206" font-size="15" fill="#c4610f">signed</text>
+<text x="238.53" y="206" font-size="15" fill="#c4610f">area</text>
+<text x="271.07" y="206" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#c4610f">≈</text>
+<text x="287.66" y="206" font-size="15" fill="#c4610f">−0.38</text>
+<text x="98.8" y="22" font-size="16" font-style="italic">f</text>
+<text x="103.71" y="22" font-size="16">(</text>
+<text x="109.94" y="22" font-size="16" font-style="italic">x</text>
+<text x="117.36" y="22" font-size="16">)</text>
+<text x="128.91" y="22" font-size="16">cos(</text>
+<text x="156.55" y="22" font-size="16" font-style="italic">ux</text>
+<text x="172.56" y="22" font-size="16">),</text>
+<text x="193.89" y="22" font-size="16" font-style="italic">f</text>
+<text x="204.13" y="22" font-size="16">=</text>
+<text x="221.91" y="22" font-size="16" font-weight="bold">1</text>
+<text x="231.11" y="25.52" font-size="11.52">[−1,1]</text>
+<line x1="410" y1="261.52" x2="680.4" y2="261.52" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M686 261.5L679 264.5L679 258.6Z" fill="#6b6b6b" stroke="none"/>
+<text x="690" y="266.52" font-size="15" font-style="italic">u</text>
+<line x1="544" y1="318" x2="544" y2="49.6" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M544 44L546.9 51L541.1 51Z" fill="#6b6b6b" stroke="none"/>
+<line x1="410" y1="79.33" x2="678" y2="79.33" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="630.3" y="72.33" font-size="14" fill="#6b6b6b">‖</text>
+<text x="635.87" y="72.33" font-size="14" font-style="italic" fill="#6b6b6b">f</text>
+<text x="640.17" y="72.33" font-size="14" fill="#6b6b6b">‖</text>
+<text x="645.74" y="75.41" font-size="10.08" fill="#6b6b6b">1</text>
+<text x="655.45" y="72.33" font-size="14" fill="#6b6b6b">=</text>
+<text x="671" y="72.33" font-size="14" fill="#6b6b6b">2</text>
+<path d="M410 250.7L412.7 253L415.4 256.1L425 269.8L428.8 274.4L431 276.3L433 277.5L435 278.1L437 278L439.1 277.2L441.1 275.8L443.1 273.6L445.1 270.9L448.9 264.5L457.4 248.1L459.4 244.8L461.4 242L463.6 239.7L465.7 238.5L467.7 238.1L469.5 238.7L471.5 240.2L473.5 242.7L475.5 246.2L477.5 250.5L481.3 260.6L489.8 286L492 291.7L494 295.9L496.3 299.2L497.4 300.3L498.3 300.9L499.4 301.1L500.3 300.9L501.4 300.3L502.3 299.3L503.7 297.3L505 294.4L506.3 290.7L507.7 286.2L510.4 274.7L513.3 258.9L515.7 243L518.4 223.8L529.4 138.6L532 120.3L534.5 105.9L537 94.2L539.2 86.4L540.5 83L541.7 81L542.8 79.8L543.9 79.3L545 79.6L546.1 80.7L547.2 82.5L548.6 85.7L550.8 93.3L553.3 104.7L555.7 118.9L558.6 138.6L569.6 223.8L572.3 243L574.7 258.9L577.6 274.7L580.3 286.2L581.7 290.7L583 294.4L584.3 297.3L585.7 299.3L586.6 300.3L587.7 300.9L588.6 301.1L589.7 300.9L590.6 300.3L591.7 299.2L594 295.9L596 291.7L598.2 286L606.7 260.6L610.5 250.5L612.5 246.2L614.5 242.7L616.5 240.2L618.5 238.7L620.3 238.1L622.3 238.5L624.4 239.7L626.6 242L628.6 244.8L630.6 248.1L639.1 264.5L642.9 270.9L644.9 273.6L646.9 275.8L648.9 277.2L651 278L653 278.1L655 277.5L657 276.3L659.2 274.4L663 269.8L672.6 256.1L675.3 253L678 250.7" fill="none" stroke="#7b2d8e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565.84" y="129.43" font-size="16" font-style="italic" fill="#7b2d8e">f</text>
+<path d="M567.01 117.03 L570.21 114.95 L573.41 117.03" fill="none" stroke="#7b2d8e" stroke-width="1.2" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="570.75" y="129.43" font-size="16" fill="#7b2d8e">(</text>
+<text x="576.97" y="129.43" font-size="16" font-style="italic" fill="#7b2d8e">u</text>
+<text x="585.57" y="129.43" font-size="16" fill="#7b2d8e">)</text>
+<text x="597.12" y="129.43" font-size="16" fill="#7b2d8e">=</text>
+<text x="614.89" y="129.43" font-size="16" fill="#7b2d8e">2</text>
+<text x="628.22" y="129.43" font-size="16" fill="#7b2d8e">sin</text>
+<text x="653.2" y="129.43" font-size="16" font-style="italic" fill="#7b2d8e">u</text>
+<text x="667.12" y="129.43" font-size="16" fill="#7b2d8e">/</text>
+<text x="680.45" y="129.43" font-size="16" font-style="italic" fill="#7b2d8e">u</text>
+<line x1="563.85" y1="261.52" x2="563.85" y2="178.69" stroke="#1f4fbf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="563.85" y1="257.52" x2="563.85" y2="265.52" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="560.6" y="277.52" font-size="13">2</text>
+<circle cx="563.85" cy="178.69" r="5" fill="#1f4fbf" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="593.63" y1="261.52" x2="593.63" y2="296.46" stroke="#c4610f" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="593.63" y1="257.52" x2="593.63" y2="265.52" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="590.38" y="253.52" font-size="13">5</text>
+<circle cx="593.63" cy="296.46" r="5" fill="#c4610f" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M332 40 Q420 40 552.86 170.76" fill="none" stroke="#1f4fbf" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556.9 174.7L549.8 171.9L553.9 167.7Z" fill="#1f4fbf" stroke="none"/>
+<path d="M332 202 Q400 300 582.03 299.48" fill="none" stroke="#c4610f" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M587.6 299.5L580.6 302.4L580.6 296.5Z" fill="#c4610f" stroke="none"/>
+</svg>

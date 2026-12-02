@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="640" height="420">
+<rect x="0" y="0" width="640" height="420" fill="#ffffff"/>
+<text x="78" y="26" font-size="16" fill="#1d1d1f">the indicators <tspan font-style="italic">f</tspan><tspan dy="4.5" font-style="italic" font-size="11.5">n</tspan><tspan dy="-4.5"> = </tspan><tspan font-weight="bold">1</tspan><tspan dy="4.5" font-size="11.5">[</tspan><tspan font-style="italic" font-size="11.5">a</tspan><tspan dy="3.2" font-style="italic" font-size="8.3">n</tspan><tspan dy="-3.2" font-size="11.5">, </tspan><tspan font-style="italic" font-size="11.5">b</tspan><tspan dy="3.2" font-style="italic" font-size="8.3">n</tspan><tspan dy="-3.2" font-size="11.5">]</tspan><tspan dy="-4.5">: dyadic intervals sweeping [0, 1]</tspan></text>
+<line x1="78" y1="59" x2="462" y2="59" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="78" y="52" width="192" height="14" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.4"/>
+<text x="68" y="64" font-size="15" fill="#1f4fbf" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">1</tspan></text>
+<text x="478" y="64" font-size="14" fill="#6b6b6b">1/2</text>
+<line x1="78" y1="80" x2="462" y2="80" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="270" y="73" width="192" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="85" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">2</tspan></text>
+<text x="478" y="85" font-size="14" fill="#6b6b6b">1/2</text>
+<circle cx="308.4" cy="80" r="4.2" fill="#b3261e"/>
+<line x1="78" y1="109" x2="462" y2="109" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="78" y="102" width="96" height="14" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.4"/>
+<text x="68" y="114" font-size="15" fill="#1f4fbf" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">3</tspan></text>
+<text x="478" y="114" font-size="14" fill="#6b6b6b">1/4</text>
+<line x1="78" y1="130" x2="462" y2="130" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="174" y="123" width="96" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="135" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">4</tspan></text>
+<text x="478" y="135" font-size="14" fill="#6b6b6b">1/4</text>
+<line x1="78" y1="151" x2="462" y2="151" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="270" y="144" width="96" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="156" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">5</tspan></text>
+<text x="478" y="156" font-size="14" fill="#6b6b6b">1/4</text>
+<circle cx="308.4" cy="151" r="4.2" fill="#b3261e"/>
+<line x1="78" y1="172" x2="462" y2="172" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="366" y="165" width="96" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="177" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">6</tspan></text>
+<text x="478" y="177" font-size="14" fill="#6b6b6b">1/4</text>
+<line x1="78" y1="201" x2="462" y2="201" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="78" y="194" width="48" height="14" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.4"/>
+<text x="68" y="206" font-size="15" fill="#1f4fbf" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">7</tspan></text>
+<text x="478" y="206" font-size="14" fill="#6b6b6b">1/8</text>
+<line x1="78" y1="222" x2="462" y2="222" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="126" y="215" width="48" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="227" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">8</tspan></text>
+<text x="478" y="227" font-size="14" fill="#6b6b6b">1/8</text>
+<line x1="78" y1="243" x2="462" y2="243" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="174" y="236" width="48" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="248" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">9</tspan></text>
+<text x="478" y="248" font-size="14" fill="#6b6b6b">1/8</text>
+<line x1="78" y1="264" x2="462" y2="264" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="222" y="257" width="48" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="269" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">10</tspan></text>
+<text x="478" y="269" font-size="14" fill="#6b6b6b">1/8</text>
+<line x1="78" y1="285" x2="462" y2="285" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="270" y="278" width="48" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="290" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">11</tspan></text>
+<text x="478" y="290" font-size="14" fill="#6b6b6b">1/8</text>
+<circle cx="308.4" cy="285" r="4.2" fill="#b3261e"/>
+<line x1="78" y1="306" x2="462" y2="306" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="318" y="299" width="48" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="311" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">12</tspan></text>
+<text x="478" y="311" font-size="14" fill="#6b6b6b">1/8</text>
+<line x1="78" y1="327" x2="462" y2="327" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="366" y="320" width="48" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="332" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">13</tspan></text>
+<text x="478" y="332" font-size="14" fill="#6b6b6b">1/8</text>
+<line x1="78" y1="348" x2="462" y2="348" stroke="#e9e9ee" stroke-width="1.0"/>
+<rect x="414" y="341" width="48" height="14" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.0"/>
+<text x="68" y="353" font-size="15" fill="#1d1d1f" text-anchor="end"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="10.8">14</tspan></text>
+<text x="478" y="353" font-size="14" fill="#6b6b6b">1/8</text>
+<text x="468" y="42" font-size="14" fill="#6b6b6b">‖<tspan font-style="italic">f</tspan><tspan dy="3.9" font-style="italic" font-size="10.1">n</tspan><tspan dy="-3.9">‖</tspan><tspan dy="3.9" font-size="10.1">1</tspan></text>
+<line x1="308.4" y1="44" x2="308.4" y2="364" stroke="#b3261e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="78" y1="364" x2="78" y2="370" stroke="#1d1d1f" stroke-width="1.1"/>
+<text x="78" y="386" font-size="15" fill="#1d1d1f" text-anchor="middle">0</text>
+<line x1="270" y1="364" x2="270" y2="370" stroke="#1d1d1f" stroke-width="1.1"/>
+<text x="270" y="386" font-size="15" fill="#1d1d1f" text-anchor="middle">½</text>
+<line x1="462" y1="364" x2="462" y2="370" stroke="#1d1d1f" stroke-width="1.1"/>
+<text x="462" y="386" font-size="15" fill="#1d1d1f" text-anchor="middle">1</text>
+<line x1="78" y1="367" x2="462" y2="367" stroke="#1d1d1f" stroke-width="1.1"/>
+<text x="308.4" y="386" font-size="15" fill="#b3261e" text-anchor="middle"><tspan font-style="italic">x</tspan> = 0.6</text>
+<text x="515" y="90" font-size="14" fill="#6b6b6b">blocks of</text>
+<text x="515" y="108" font-size="14" fill="#6b6b6b">lengths</text>
+<text x="515" y="126" font-size="14" fill="#6b6b6b">½, ¼, ⅛, …</text>
+<text x="515" y="170" font-size="15" fill="#1d1d1f">‖<tspan font-style="italic">f</tspan><tspan dy="4.2" font-style="italic" font-size="10.8">n</tspan><tspan dy="-4.2">‖</tspan><tspan dy="4.2" font-size="10.8">1</tspan><tspan dy="-4.2"> → 0:</tspan></text>
+<text x="515" y="190" font-size="15" fill="#1d1d1f">Cauchy in <tspan font-style="italic">L</tspan><tspan dy="-5.7" font-size="10.8">1</tspan><tspan dy="5.7">,</tspan></text>
+<text x="515" y="210" font-size="15" fill="#1d1d1f">limit 0</text>
+<text x="515" y="250" font-size="15" fill="#b3261e">red: <tspan font-style="italic">f</tspan><tspan dy="4.2" font-style="italic" font-size="10.8">n</tspan><tspan dy="-4.2">(0.6) = 1</tspan></text>
+<text x="515" y="270" font-size="15" fill="#b3261e">infinitely often</text>
+<text x="515" y="310" font-size="15" fill="#1f4fbf">blue: <tspan font-style="italic">n</tspan><tspan dy="4.2" font-style="italic" font-size="10.8">k</tspan><tspan dy="-4.2"> = 2</tspan><tspan dy="-5.7" font-style="italic" font-size="10.8">k</tspan><tspan dy="5.7"> − 1,</tspan></text>
+<text x="515" y="330" font-size="15" fill="#1f4fbf"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-style="italic" font-size="10.8">n</tspan><tspan dy="3.0" font-style="italic" font-size="7.8">k</tspan><tspan dy="-7.2"> → 0 a.e.</tspan></text>
+<text x="320" y="410" font-size="14" fill="#1d1d1f" text-anchor="middle">the fast subsequence converges a.e. although the whole sequence converges nowhere</text>
+</svg>

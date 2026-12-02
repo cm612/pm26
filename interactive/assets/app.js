@@ -193,9 +193,8 @@
     if (!figs.length && !n.widget) return '';
     const parts = [];
     figs.forEach((f, i) => {
-      parts.push(`<div class="fig-src">${f.source === 'notes' ? 'Figure from the lecture notes' : 'Added illustration'}</div>
-        <div class="fig-card" data-fig="${esc(f.id)}"><img src="${esc(f.src)}" alt="${esc(plain(f.caption) || 'Illustration for ' + nodeTitle(n))}" loading="lazy">
-        <button class="fig-expand" type="button" data-expand="${i}" title="Fill the screen and zoom">⤢ Expand</button></div>
+      parts.push(`<div class="fig-src"><span>${f.source === 'notes' ? 'Figure from the lecture notes' : 'Added illustration'}</span><button class="fig-expand" type="button" data-expand="${i}" title="Fill the screen and zoom">⤢ Full screen</button></div>
+        <div class="fig-card" data-fig="${esc(f.id)}" data-expand="${i}" title="Click to view full screen"><img src="${esc(f.src)}" alt="${esc(plain(f.caption) || 'Illustration for ' + nodeTitle(n))}" loading="lazy"></div>
         ${f.caption ? `<div class="fig-caption">${f.caption}</div>` : ''}`);
     });
     if (n.widget) parts.push(`<div class="fig-src">Interactive</div><div class="widget-card" data-widget="${esc(n.widget)}" data-wid="${esc(n.id)}"></div>`);

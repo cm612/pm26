@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" font-family="&#x27;Latin Modern Roman&#x27;,&#x27;CMU Serif&#x27;,&#x27;STIX Two Text&#x27;,&#x27;Cambria&#x27;,&#x27;Times New Roman&#x27;,serif" width="660" height="360">
+<rect x="70.00" y="74.50" width="270.00" height="81.00" fill="#fbe5cf" fill-opacity="0.75"/>
+<rect x="144.25" y="74.50" width="40.50" height="229.50" fill="#dde6fb" fill-opacity="0.85"/>
+<rect x="279.25" y="74.50" width="40.50" height="229.50" fill="#dde6fb" fill-opacity="0.85"/>
+<rect x="144.25" y="74.50" width="40.50" height="81.00" fill="#eddcf2" fill-opacity="0.90"/>
+<rect x="279.25" y="74.50" width="40.50" height="81.00" fill="#eddcf2" fill-opacity="0.90"/>
+<rect x="70.00" y="34.00" width="270.00" height="270.00" fill="none" stroke="#9a9aa2" stroke-width="1.00"/>
+<line x1="70.00" y1="304.00" x2="205.00" y2="34.00" stroke="#1d1d1f" stroke-width="2.00"/>
+<line x1="205.00" y1="304.00" x2="340.00" y2="34.00" stroke="#1d1d1f" stroke-width="2.00"/>
+<line x1="144.25" y1="155.50" x2="184.75" y2="74.50" stroke="#1f4fbf" stroke-width="3.40" stroke-linecap="round"/>
+<line x1="279.25" y1="155.50" x2="319.75" y2="74.50" stroke="#1f4fbf" stroke-width="3.40" stroke-linecap="round"/>
+<circle cx="70.00" cy="304.00" r="3.20" fill="white" stroke="#1d1d1f" stroke-width="1.30"/>
+<circle cx="205.00" cy="34.00" r="3.20" fill="#1d1d1f" stroke="#1d1d1f" stroke-width="1.30"/>
+<circle cx="205.00" cy="304.00" r="3.20" fill="white" stroke="#1d1d1f" stroke-width="1.30"/>
+<circle cx="340.00" cy="34.00" r="3.20" fill="#1d1d1f" stroke="#1d1d1f" stroke-width="1.30"/>
+<line x1="61.00" y1="155.50" x2="61.00" y2="74.50" stroke="#c4610f" stroke-width="5.00"/>
+<text x="52.00" y="121.00" font-size="18.0" fill="#c4610f" text-anchor="end"><tspan font-style="italic">A</tspan></text>
+<line x1="144.25" y1="313.00" x2="184.75" y2="313.00" stroke="#1f4fbf" stroke-width="5.00"/>
+<line x1="279.25" y1="313.00" x2="319.75" y2="313.00" stroke="#1f4fbf" stroke-width="5.00"/>
+<text x="232.00" y="350.00" font-size="17.0" fill="#1f4fbf" text-anchor="middle"><tspan font-style="italic">θ</tspan><tspan dy="-6.80" font-size="11.9">−1</tspan><tspan dy="6.80">(</tspan><tspan font-style="italic">A</tspan>)</text>
+<line x1="144.25" y1="155.50" x2="144.25" y2="304.00" stroke="#1f4fbf" stroke-width="0.90" stroke-dasharray="3,3"/>
+<line x1="70.00" y1="155.50" x2="144.25" y2="155.50" stroke="#c4610f" stroke-width="0.90" stroke-dasharray="3,3"/>
+<line x1="184.75" y1="74.50" x2="184.75" y2="304.00" stroke="#1f4fbf" stroke-width="0.90" stroke-dasharray="3,3"/>
+<line x1="70.00" y1="74.50" x2="184.75" y2="74.50" stroke="#c4610f" stroke-width="0.90" stroke-dasharray="3,3"/>
+<line x1="279.25" y1="155.50" x2="279.25" y2="304.00" stroke="#1f4fbf" stroke-width="0.90" stroke-dasharray="3,3"/>
+<line x1="70.00" y1="155.50" x2="279.25" y2="155.50" stroke="#c4610f" stroke-width="0.90" stroke-dasharray="3,3"/>
+<line x1="319.75" y1="74.50" x2="319.75" y2="304.00" stroke="#1f4fbf" stroke-width="0.90" stroke-dasharray="3,3"/>
+<line x1="70.00" y1="74.50" x2="319.75" y2="74.50" stroke="#c4610f" stroke-width="0.90" stroke-dasharray="3,3"/>
+<text x="66.00" y="324.00" font-size="14.0" fill="#6b6b6b" text-anchor="end">0</text>
+<text x="340.00" y="326.00" font-size="14.0" fill="#6b6b6b" text-anchor="middle">1</text>
+<text x="205.00" y="326.00" font-size="14.0" fill="#6b6b6b" text-anchor="middle">½</text>
+<text x="64.00" y="39.00" font-size="14.0" fill="#6b6b6b" text-anchor="end">1</text>
+<text x="64.00" y="174.00" font-size="14.0" fill="#6b6b6b" text-anchor="end">½</text>
+<text x="378.00" y="62.00" font-size="17.0" fill="#1d1d1f"><tspan font-style="italic">θ</tspan>(<tspan font-style="italic">x</tspan>) = 2<tspan font-style="italic">x</tspan> mod 1 on (0, 1]</text>
+<text x="378.00" y="112.00" font-size="16.0" fill="#1d1d1f"><tspan font-style="italic" fill="#1d1d1f">μ</tspan><tspan fill="#1d1d1f">(</tspan><tspan font-style="italic" fill="#1d1d1f">A</tspan><tspan fill="#1d1d1f">) = 0.85 − 0.55 = </tspan><tspan fill="#c4610f">0.30</tspan></text>
+<text x="378.00" y="146.00" font-size="16.0" fill="#1d1d1f"><tspan font-style="italic" fill="#1d1d1f">μ</tspan><tspan fill="#1d1d1f">(</tspan><tspan font-style="italic" fill="#1d1d1f">θ</tspan><tspan dy="-6.40" font-size="11.2" fill="#1d1d1f">−1</tspan><tspan dy="6.40" fill="#1d1d1f">(</tspan><tspan font-style="italic" fill="#1d1d1f">A</tspan><tspan fill="#1d1d1f">)) = 0.15 + 0.15 = </tspan><tspan fill="#1f4fbf">0.30</tspan></text>
+<text x="378.00" y="186.00" font-size="15.0" fill="#6b6b6b">each preimage piece is half as long,</text>
+<text x="378.00" y="206.00" font-size="15.0" fill="#6b6b6b">and there are two of them</text>
+<line x1="378.00" y1="236.00" x2="640.00" y2="236.00" stroke="#e9e9ee" stroke-width="1.00"/>
+<text x="378.00" y="266.00" font-size="16.0" fill="#1d1d1f"><tspan fill="#1d1d1f">Images are </tspan><tspan fill="#b3261e">not</tspan><tspan fill="#1d1d1f"> preserved:</tspan></text>
+<text x="378.00" y="294.00" font-size="16.0" fill="#1d1d1f"><tspan font-style="italic">θ</tspan>((0, ½]) = (0, 1] has twice the length</text>
+<text x="378.00" y="322.00" font-size="15.0" fill="#6b6b6b">Preimages are what the definition uses.</text>
+</svg>

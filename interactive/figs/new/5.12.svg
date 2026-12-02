@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" font-size="15" fill="#1d1d1f" width="700" height="320">
+<title>Fourier transform on L2: truncated inversion</title>
+<rect x="0" y="0" width="700" height="320" fill="#ffffff"/>
+<rect x="133.12" y="66" width="93.75" height="186" fill="#dde6fb" stroke="none" fill-opacity="0.6"/>
+<path d="M175.7 69.3L174.8 96.5L173.3 122.5L172.3 134.3L171.4 143.5L169.4 156.7L168.4 161.7L167 167.7L165.5 172.5L163.6 177.6L161.6 181.6L159.7 184.9L157.2 188.1L154.8 190.8L151.9 193.3L148.4 195.7L144.5 197.9L140.6 199.6L136.3 201.2L130.9 202.8L125 204.1L118.7 205.3L103.1 207.4L84.1 209L60.2 210.3L30 211.3" fill="none" stroke="#6b6b6b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M162.3 250.7L159.7 246.1L157 242.5L153.9 239.3L149.9 236.2L145.5 233.5L140.6 231.3L134.9 229.3L128.7 227.6L121.2 226L112.7 224.7L103.5 223.6L92.4 222.6L65.4 220.9L30 219.6" fill="none" stroke="#6b6b6b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M184.3 69.3L185.2 96.5L186.7 122.5L187.7 134.3L188.6 143.5L190.6 156.7L191.6 161.7L193 167.7L194.5 172.5L196.4 177.6L198.4 181.6L200.3 184.9L202.8 188.1L205.2 190.8L208.1 193.3L211.6 195.7L215.5 197.9L219.4 199.6L223.7 201.2L229.1 202.8L235 204.1L241.3 205.3L256.9 207.4L275.9 209L299.8 210.3L330 211.3" fill="none" stroke="#6b6b6b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M197.7 250.7L200.3 246.1L203 242.5L206.1 239.3L210.1 236.2L214.5 233.5L219.4 231.3L225.1 229.3L231.3 227.6L238.8 226L247.3 224.7L256.5 223.6L267.6 222.6L294.6 220.9L330 219.6" fill="none" stroke="#6b6b6b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="30" y1="215.46" x2="332.4" y2="215.46" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M338 215.5L331 218.4L331 212.5Z" fill="#6b6b6b" stroke="none"/>
+<text x="342" y="220.46" font-size="15" font-style="italic">u</text>
+<path d="M30 213.2L35.1 217.5L36.8 218.8L38.9 219.7L40.8 219.9L42.5 219.4L44.3 218.3L50.1 212.9L52 211.4L54 210.6L55.9 210.6L57.5 211.2L59.3 212.4L64.6 218.1L66.5 219.8L68.3 220.8L70 221.1L71.8 220.6L73.8 219.1L75.6 217.1L79.5 212.2L81.5 210.2L83.3 209.2L85 209L86.7 209.7L88.6 211.4L90.4 213.6L94.3 219.4L96.2 221.6L97.9 222.8L99.5 223.2L100.4 222.9L101.4 222.4L103.3 220.4L105.1 217.7L109.2 210.4L111.1 207.8L112.8 206.4L113.7 206.1L114.4 206.1L115.3 206.4L116.3 207.1L118.2 209.7L120 213.1L124.1 222L125.8 225.2L127.5 227.1L128.4 227.5L129.1 227.6L130.1 227.2L131.1 226.2L132.1 224.7L133.2 222.6L135 217.8L139.1 205.8L140.9 201.3L141.8 199.9L142.6 198.9L143.4 198.5L144.1 198.5L145.2 199.2L146.2 200.7L147.2 203.1L148.3 206.2L150.2 214L154.4 233.5L156.3 240.3L157.2 242.4L158 243.8L158.9 244.3L159.6 244L160.3 243.1L160.8 241.9L161.9 237.9L163.2 231.5L164.4 223L167.1 197.1L172.6 130.9L175 106.6L176.3 96L177.5 88.7L178.7 84.2L179.4 83L180 82.6L180.5 82.9L181.2 84L182.4 88.3L183.7 96L185 106.6L187.4 130.9L192.9 197.1L195.6 223L196.8 231.5L198.1 237.9L199.2 241.9L199.7 243.1L200.4 244L201.1 244.3L202 243.8L202.8 242.4L203.7 240.3L205.6 233.5L209.8 214L211.7 206.2L212.8 203.1L213.8 200.7L214.8 199.2L215.9 198.5L216.6 198.5L217.4 198.9L218.2 199.9L219.1 201.3L220.9 205.8L225 217.8L226.8 222.6L227.9 224.7L228.9 226.2L229.9 227.2L230.9 227.6L231.6 227.5L232.5 227.1L234.2 225.2L235.9 222L240 213.1L241.8 209.7L243.7 207.1L244.7 206.4L245.6 206.1L246.3 206.1L247.2 206.4L248.9 207.8L250.8 210.4L254.9 217.7L256.7 220.4L258.6 222.4L259.6 222.9L260.5 223.2L262.1 222.8L263.8 221.6L265.7 219.4L269.6 213.6L271.4 211.4L273.3 209.7L275 209L276.7 209.2L278.5 210.2L280.5 212.2L284.4 217.1L286.2 219.1L288.2 220.6L290 221.1L291.7 220.8L293.5 219.8L295.4 218.1L300.7 212.4L302.5 211.2L304.1 210.6L306 210.6L308 211.4L309.9 212.9L315.7 218.3L317.5 219.4L319.2 219.9L321.1 219.7L323.2 218.8L324.9 217.5L330 213.2" fill="none" stroke="#7b2d8e" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="133.12" y1="66" x2="133.12" y2="252" stroke="#1f4fbf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="226.88" y1="66" x2="226.88" y2="252" stroke="#1f4fbf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="122.48" y="268" font-size="14" fill="#1f4fbf">−</text>
+<text x="133.37" y="268" font-size="14" font-style="italic" fill="#1f4fbf">U</text>
+<text x="221.67" y="268" font-size="14" font-style="italic" fill="#1f4fbf">U</text>
+<text x="245.62" y="132.43" font-size="14" fill="#6b6b6b">±2/|</text>
+<text x="274.41" y="132.43" font-size="14" font-style="italic" fill="#6b6b6b">u</text>
+<text x="281.93" y="132.43" font-size="14" fill="#6b6b6b">|</text>
+<text x="58.74" y="34" font-size="15" fill="#7b2d8e">transform</text>
+<text x="127.67" y="34" font-size="15" fill="#7b2d8e">of</text>
+<text x="144.75" y="34" font-size="15" font-weight="bold" fill="#7b2d8e">1</text>
+<text x="153.38" y="37.3" font-size="10.8" fill="#7b2d8e">[−1,1]</text>
+<text x="181.59" y="34" font-size="15" fill="#7b2d8e">:</text>
+<text x="195.75" y="34" font-size="15" font-style="italic" fill="#7b2d8e">f</text>
+<path d="M196.85 22.38 L199.85 20.43 L202.85 22.38" fill="none" stroke="#7b2d8e" stroke-width="1.12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="200.35" y="34" font-size="15" fill="#7b2d8e">(</text>
+<text x="206.19" y="34" font-size="15" font-style="italic" fill="#7b2d8e">u</text>
+<text x="214.24" y="34" font-size="15" fill="#7b2d8e">)</text>
+<text x="225.07" y="34" font-size="15" fill="#7b2d8e">=</text>
+<text x="241.74" y="34" font-size="15" fill="#7b2d8e">2</text>
+<text x="254.23" y="34" font-size="15" fill="#7b2d8e">sin</text>
+<text x="277.65" y="34" font-size="15" font-style="italic" fill="#7b2d8e">u</text>
+<text x="285.7" y="34" font-size="15" fill="#7b2d8e">/</text>
+<text x="293.2" y="34" font-size="15" font-style="italic" fill="#7b2d8e">u</text>
+<text x="58.91" y="300" font-size="15" font-style="italic">f</text>
+<path d="M60.01 288.38 L63.01 286.43 L66.01 288.38" fill="none" stroke="#1d1d1f" stroke-width="1.12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="68.51" y="300" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">∈</text>
+<text x="83.51" y="300" font-size="15" font-style="italic">L</text>
+<text x="92.92" y="294.6" font-size="10.8">2</text>
+<text x="103.31" y="300" font-size="15">but</text>
+<text x="130.82" y="300" font-size="15" font-style="italic">f</text>
+<path d="M131.92 288.38 L134.92 286.43 L137.92 288.38" fill="none" stroke="#1d1d1f" stroke-width="1.12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="140.42" y="300" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">∉</text>
+<text x="155.42" y="300" font-size="15" font-style="italic">L</text>
+<text x="164.83" y="294.6" font-size="10.8">1</text>
+<text x="170.23" y="300" font-size="15">:</text>
+<text x="184.39" y="300" font-size="15">keep</text>
+<text x="218.96" y="300" font-size="15">only</text>
+<text x="251.89" y="300" font-size="15">|</text>
+<text x="256.06" y="300" font-size="15" font-style="italic">u</text>
+<text x="264.11" y="300" font-size="15">|</text>
+<text x="273.28" y="300" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif">≤</text>
+<text x="289.94" y="300" font-size="15" font-style="italic">U</text>
+<line x1="404" y1="232.57" x2="672.4" y2="232.57" stroke="#6b6b6b" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M678 232.6L671 235.5L671 229.6Z" fill="#6b6b6b" stroke="none"/>
+<text x="682" y="237.57" font-size="15" font-style="italic">x</text>
+<path d="M404 232.6L476.5 232.6L476.5 93.8L597.5 93.8L597.5 232.6L670 232.6" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round" stroke-dasharray="5 3"/>
+<path d="M404 230.8L411.1 234.8L413.4 235.9L416.2 236.6L418.8 236.7L421.2 236L423.6 234.7L431 229L433.4 227.4L435.8 226.5L438.1 226.5L439.3 226.8L440.6 227.5L443.3 229.7L445.8 232.7L451.5 240.6L453.1 242.3L454.5 243.5L456.2 244.2L457.8 244.1L459.4 243L460.8 241.1L462.9 236.7L464.9 230.4L467 222.2L469.2 211.4L473 188.1L482 127.4L484.4 113.2L486.7 101.6L489.1 92L491.5 85.3L492.7 82.9L494 81.3L495.2 80.3L496.5 79.9L497.6 80.1L498.7 80.7L501 83.1L503.1 86.3L508.6 95.6L511.5 99.5L512.8 100.9L514.1 101.8L515.4 102.3L516.7 102.5L517.9 102.4L519.1 101.9L521.8 100L524.2 97.4L529.6 90.7L532.4 88L534.7 86.5L535.9 86.1L537 86L538.2 86.2L539.5 86.6L540.9 87.4L542.3 88.6L544.9 91.2L550.7 98.4L553.6 101.1L555 102L556.3 102.4L557.7 102.5L558.9 102.3L560 101.7L561.2 100.9L563.7 98.1L566.1 94.4L571.5 85.4L574.2 81.7L575.7 80.5L577 80L578.4 80.1L579.6 80.8L580.6 82L581.6 83.6L583.7 88.3L585.7 95.1L587.9 104.5L590 115.2L592.3 128.9L601 188.1L604.8 211.4L607 222.2L609.1 230.4L611.1 236.7L613.2 241.1L614.6 243L616.2 244.1L617.8 244.2L619.5 243.5L620.9 242.3L622.5 240.6L628.2 232.7L630.7 229.7L633.4 227.5L634.7 226.8L635.9 226.5L638.2 226.5L640.6 227.4L643 229L650.4 234.7L652.8 236L655.2 236.7L657.8 236.6L660.6 235.9L662.9 234.8L670 230.8" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
+<path d="M404 232.9L405.2 233.5L406.3 233.6L407.3 233.2L409.4 231.8L410.6 231.5L411.9 231.9L414.3 233.5L415.5 233.7L416.6 233.3L419 231.6L420.1 231.3L421.3 231.7L423.7 233.6L424.9 233.9L426 233.5L428.4 231.4L429.5 231.1L430.7 231.6L433.1 233.8L434.2 234.2L435.4 233.7L437.9 231.1L438.9 230.7L439.5 230.9L440.2 231.3L442.6 234.2L443.7 234.7L444.3 234.5L444.9 234L447.4 230.6L448.4 230.1L449 230.4L449.6 231L452.1 234.9L452.6 235.3L453.1 235.4L453.7 235.2L454.3 234.5L456.8 229.6L457.3 229.1L457.8 229L458.4 229.4L459 230.3L461.6 236.4L462 237.1L462.5 237.2L463 236.9L463.6 235.8L466.1 227.2L466.8 226L467.2 225.8L467.8 226.5L468.6 229L471.1 243.5L471.7 245L472 245L472.2 244.7L472.8 241.9L473.4 236.1L474.5 217.9L477.9 125.4L479 101.2L480.1 86.4L480.7 82.5L480.9 81.8L481.3 81.4L481.7 82.2L482.2 84L484.6 97.8L485.3 99.7L485.9 100.5L486.3 100.2L486.9 99L489.5 90.5L490.1 89.5L490.6 89.2L491.1 89.4L491.7 90.3L494.2 96.3L494.8 97L495.3 97.2L495.8 97L496.4 96.3L498.8 91.8L499.4 91.2L499.9 91L500.5 91.2L501.1 91.8L503.5 95.5L504.1 96L504.6 96.1L505.2 95.9L505.8 95.4L508.1 92.3L509.2 91.7L509.8 91.9L510.4 92.3L512.8 95.1L513.9 95.6L515 95.1L517.4 92.5L518.5 92.1L519.5 92.4L521.9 94.8L523.1 95.3L524.3 94.9L526.7 92.6L527.8 92.3L529 92.8L531.3 94.8L532.4 95.2L533.5 94.8L535.7 92.9L536.6 92.4L537.2 92.3L538 92.6L540.4 94.7L541.6 95.2L542.8 94.8L545.3 92.5L546.4 92.3L547.5 92.8L549.8 94.9L551 95.3L552.1 94.8L554.5 92.4L555.6 92.1L556.7 92.6L559.1 95.2L560.2 95.6L560.8 95.4L561.4 94.9L563.7 92.2L564.8 91.7L565.4 91.9L566 92.4L568.4 95.6L569 96L569.5 96.1L570.1 95.8L570.7 95.2L573.2 91.5L573.6 91.1L574.1 91L574.7 91.2L575.3 91.9L577.7 96.5L578.4 97.1L578.8 97.2L579.4 96.8L580 95.9L582.5 90.1L582.9 89.4L583.4 89.2L583.9 89.5L584.5 90.5L587.1 99L587.7 100.2L588.1 100.5L588.7 99.7L589.4 97.8L591.8 84L592.4 81.9L592.6 81.5L592.9 81.4L593.5 83.1L593.9 86.4L595 101.2L596.1 125.4L599.5 217.9L600.6 236.1L601.2 241.9L601.8 244.7L602 245L602.3 245L602.9 243.5L605.4 229L606.2 226.5L606.8 225.8L607.2 226L607.9 227.2L610.4 235.8L611 236.9L611.5 237.2L612 237.1L612.4 236.4L615 230.3L615.6 229.4L616.2 229L616.7 229.1L617.2 229.6L619.7 234.5L620.3 235.2L620.9 235.4L621.4 235.3L621.9 234.9L624.4 231L625 230.4L625.6 230.1L626.6 230.6L629.1 234L629.7 234.5L630.3 234.7L631.4 234.2L633.8 231.3L634.5 230.9L635.1 230.7L636.1 231.1L638.6 233.7L639.8 234.2L640.9 233.8L643.3 231.6L644.5 231.1L645.6 231.4L648 233.5L649.1 233.9L650.3 233.6L652.7 231.7L653.9 231.3L655 231.6L657.4 233.3L658.5 233.7L659.7 233.5L662.1 231.9L663.3 231.5L664.6 231.8L666.7 233.2L667.7 233.6L668.8 233.5L670 232.9" fill="none" stroke="#1f4fbf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="476.55" y1="228.57" x2="476.55" y2="236.57" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="468.24" y="267" font-size="13">−1</text>
+<line x1="597.45" y1="228.57" x2="597.45" y2="236.57" stroke="#6b6b6b" stroke-width="1.1" stroke-linecap="round"/>
+<text x="594.2" y="267" font-size="13">1</text>
+<line x1="595.71" y1="83.41" x2="610.75" y2="124.3" stroke="#6b6b6b" stroke-width="1" stroke-linecap="round"/>
+<text x="611.96" y="129.85" font-size="13" fill="#6b6b6b">overshoot</text>
+<text x="611.96" y="145.85" font-size="13" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#6b6b6b">≈</text>
+<text x="626.34" y="145.85" font-size="13" fill="#6b6b6b">9%</text>
+<text x="648" y="145.85" font-size="13" fill="#6b6b6b">(Gibbs)</text>
+<text x="419.11" y="146.51" font-size="13" font-style="italic" fill="#1f4fbf" fill-opacity="0.75">U</text>
+<text x="433.1" y="146.51" font-size="13" fill="#1f4fbf" fill-opacity="0.75">=</text>
+<text x="447.54" y="146.51" font-size="13" fill="#1f4fbf" fill-opacity="0.75">10</text>
+<text x="516.28" y="118.75" font-size="13" font-style="italic" fill="#1f4fbf">U</text>
+<text x="530.27" y="118.75" font-size="13" fill="#1f4fbf">=</text>
+<text x="544.72" y="118.75" font-size="13" fill="#1f4fbf">40</text>
+<text x="432.1" y="34" font-size="15" font-style="italic" fill="#1f4fbf">S</text>
+<text x="440.53" y="37.3" font-size="10.8" font-style="italic" fill="#1f4fbf">U</text>
+<text x="448.55" y="34" font-size="15" fill="#1f4fbf">(</text>
+<text x="454.39" y="34" font-size="15" font-style="italic" fill="#1f4fbf">x</text>
+<text x="461.35" y="34" font-size="15" fill="#1f4fbf">)</text>
+<text x="472.18" y="34" font-size="15" fill="#1f4fbf">=</text>
+<text x="488.84" y="34" font-size="15" fill="#1f4fbf">(2</text>
+<text x="502.18" y="34" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#1f4fbf">𝜋</text>
+<text x="510.73" y="34" font-size="15" fill="#1f4fbf">)</text>
+<text x="516.56" y="28.6" font-size="10.8" fill="#1f4fbf">−1</text>
+<text x="530.36" y="34" font-size="15" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','STIX Two Text','Cambria','Times New Roman',serif" fill="#1f4fbf">∫</text>
+<text x="540.34" y="28.6" font-size="10.8" font-style="italic" fill="#1f4fbf">U</text>
+<text x="540.34" y="37.3" font-size="10.8" fill="#1f4fbf">−</text>
+<text x="548.74" y="37.3" font-size="10.8" font-style="italic" fill="#1f4fbf">U</text>
+<text x="561.76" y="34" font-size="15" font-style="italic" fill="#1f4fbf">f</text>
+<path d="M562.86 22.38 L565.86 20.43 L568.86 22.38" fill="none" stroke="#1f4fbf" stroke-width="1.12" stroke-linejoin="miter" stroke-linecap="butt"/>
+<text x="566.36" y="34" font-size="15" fill="#1f4fbf">(</text>
+<text x="572.2" y="34" font-size="15" font-style="italic" fill="#1f4fbf">u</text>
+<text x="580.25" y="34" font-size="15" fill="#1f4fbf">)</text>
+<text x="591.08" y="34" font-size="15" font-style="italic" fill="#1f4fbf">e</text>
+<text x="597.98" y="28.6" font-size="10.8" fill="#1f4fbf">−</text>
+<text x="606.39" y="28.6" font-size="10.8" font-style="italic" fill="#1f4fbf">iux</text>
+<text x="625.51" y="34" font-size="15" fill="#1f4fbf">d</text>
+<text x="633.85" y="34" font-size="15" font-style="italic" fill="#1f4fbf">u</text>
+<text x="429.59" y="300" font-size="15" font-style="italic">S</text>
+<text x="438.02" y="303.3" font-size="10.8" font-style="italic">U</text>
+<text x="451.04" y="300" font-size="15">→</text>
+<text x="471.03" y="300" font-size="15" font-weight="bold">1</text>
+<text x="479.66" y="303.3" font-size="10.8">[−1,1]</text>
+<text x="512.86" y="300" font-size="15">in</text>
+<text x="530.37" y="300" font-size="15" font-style="italic">L</text>
+<text x="539.77" y="294.6" font-size="10.8">2</text>
+<text x="545.17" y="300" font-size="15">,</text>
+<text x="554.34" y="300" font-size="15">not</text>
+<text x="581.01" y="300" font-size="15">uniformly</text>
+</svg>
