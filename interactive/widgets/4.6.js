@@ -57,6 +57,10 @@
     sv('line', { x1: X(0) - 4, y1: Y(v), x2: X(0) + 4, y2: Y(v), stroke: C.grey });
   });
   var t1 = sv('text', { x: X(1) + 4, y: Y(0) + 16, fill: C.grey, 'font-size': 13 }); t1.textContent = '1';
+  var a1 = sv('text', { x: X(R) - 4, y: Y(0) - 6, fill: C.grey, 'font-size': 14, 'text-anchor': 'end', 'font-style': 'italic' });
+  a1.textContent = 'x₁';
+  var a2 = sv('text', { x: X(0) + 6, y: Y(R) + 14, fill: C.grey, 'font-size': 14, 'font-style': 'italic' });
+  a2.textContent = 'x₂';
   var pathP = sv('path', { fill: C.blueF, 'fill-opacity': 0.55, stroke: C.blue, 'stroke-width': 2.2 });
   var pathQ = sv('path', { fill: 'none', stroke: C.orange, 'stroke-width': 2.2 });
   var lineG = sv('line', { stroke: C.green, 'stroke-width': 2.2 });
