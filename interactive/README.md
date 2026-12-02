@@ -14,7 +14,7 @@ In numbers: 163 numbered items of the notes (48 definitions, 61 results, 54 rema
 - The **top bar** tracks where the reader is (chapter, section, item, PDF page, progress through the 75 pages; ← / → walk through the notes in order) and links to the notes on Moodle.
 - **Graph of prerequisites**: Part IA/IB courses → the specific notions and results from their schedules → the chapters that use them.
 - **Index** of every named object, linking to its first appearance.
-- **Mathematicians**: timeline of the 51 people cited, with Wikimedia Commons portraits linked to their year of birth.
+- **Mathematicians**: timeline of the 49 people cited in the compiled notes, with Wikimedia Commons portraits (where one exists) linked to their year of birth.
 - **Revisions**: per chapter, the example-sheet questions and the 2017–2026 Tripos questions (with links to the papers), followed by statistics on what has been examined.
 
 Everything (all items, proofs, prose, footnotes and figures of the notes) is reachable from the graph: prose between items is shown with the item it introduces or follows, chapter openings on the chapter cards.
