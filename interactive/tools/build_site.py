@@ -271,7 +271,7 @@ for ch in chapters:
         plain = s.get_text()
         m = re.search(r'\.\s', plain)
         # first sentence (split outside tags)
-        cut = re.search(r'\.(\s)(?![^<]*>)', text_html)
+        cut = re.search(r'(?<!i\.e)(?<!e\.g)\.(\s)(?![^<]*>)', text_html)
         ch['blurb'] = text_html[:cut.start() + 1] if cut else text_html
 
 # ------------------------------------------------------------------ nodes

@@ -7,6 +7,8 @@ Without Pages, the same files can be previewed at <https://raw.githack.com/cm612
 
 ## What is in it
 
+In numbers: 163 numbered items of the notes (48 definitions, 61 results, 54 remarks/examples/exercises) linked by 639 curated dependency edges; all 58 proofs, 92 prose blocks and 31 TikZ figures of the notes; 124 added illustrations (every definition and result has at least one picture) and 14 interactive widgets; an index of 356 named objects; 49 mathematicians; 16 earlier courses with 73 prerequisite notions; 53 example-sheet questions and 40 Tripos questions (2017–2026) mapped to chapters, sections and items.
+
 - **Dependency graph** of every definition, theorem, lemma, proposition and corollary of the notes (pan, zoom, search, two layouts: chapter map or layered by dependency). Colours: definitions (green), major results (dark blue), smaller propositions/lemmas/corollaries (light blue); remarks, examples and exercises are small satellite nodes attached to the item they elaborate.
 - Clicking a node opens the **content column**: chapter and section recalled, PDF page, the statement, the proof in a folded block, a folded **Visual intuition** block (the notes' TikZ figures plus added illustrations and a few interactive widgets; every picture expands to full screen with zoom), the text of the notes around the item, its prerequisites and the later items that use it, and the example-sheet/Tripos questions that practise it. Mathematicians' names link to Wikipedia (new tab).
 - The **top bar** tracks where the reader is (chapter, section, item, PDF page, progress through the 75 pages; ← / → walk through the notes in order) and links to the notes on Moodle.

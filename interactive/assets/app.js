@@ -552,7 +552,7 @@
     return top;
   }
   $('#search').addEventListener('input', e => doSearch(e.target.value));
-  $('#search').addEventListener('keydown', e => { if (e.key === 'Enter') { const top = doSearch(e.target.value); if (top[0]) { openItem(top[0], { center: true }); $('#searchResults').hidden = true; } } });
+  $('#search').addEventListener('keydown', e => { if (e.key === 'Enter') { const top = doSearch(e.target.value); if (top[0]) { openItem(top[0], { center: true }); $('#searchResults').hidden = true; e.target.blur(); } } });
   $('#searchResults').addEventListener('click', e => { const b = e.target.closest('[data-search]'); if (b) { openItem(b.dataset.search, { center: true }); $('#searchResults').hidden = true; } });
   document.addEventListener('click', e => { if (!e.target.closest('.search')) $('#searchResults').hidden = true; });
 
@@ -894,8 +894,8 @@
   function boot() {
     if (!window.cytoscape) { setTimeout(boot, 50); return; }
     if (window.cytoscapeDagre) { try { cytoscape.use(window.cytoscapeDagre); } catch (e) { /* already registered */ } }
-    buildGraph();
     updateWhere(null);
+    buildGraph();
     window.PMApp = { openItem, showTab, state, setLayout };
   }
   boot();
