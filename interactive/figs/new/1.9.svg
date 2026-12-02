@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="680" height="330">
+<rect x="0" y="0" width="680" height="330" fill="#ffffff"/>
+<text x="340" y="26" font-size="16" text-anchor="middle" fill="#1d1d1f">A ring: finite unions of intervals (<tspan font-style="italic">a</tspan>,<tspan font-style="italic">b</tspan>], closed under <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∪</tspan> and <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∖</tspan> (hence <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∩</tspan>)</text>
+<line x1="204" y1="50" x2="204" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="258" y1="50" x2="258" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="312" y1="50" x2="312" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="366" y1="50" x2="366" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="420" y1="50" x2="420" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="447" y1="50" x2="447" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="474" y1="50" x2="474" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="582" y1="50" x2="582" y2="262" stroke="#e9e9ee" stroke-width="1"/>
+<text x="118" y="71" font-size="17" text-anchor="end" fill="#1f4fbf"><tspan font-style="italic">A</tspan></text>
+<rect x="204" y="60" width="108" height="12" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.4"/>
+<circle cx="204" cy="66" r="4.2" fill="#ffffff" stroke="#1f4fbf" stroke-width="1.6"/>
+<circle cx="312" cy="66" r="4.2" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.2"/>
+<rect x="420" y="60" width="54" height="12" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.4"/>
+<circle cx="420" cy="66" r="4.2" fill="#ffffff" stroke="#1f4fbf" stroke-width="1.6"/>
+<circle cx="474" cy="66" r="4.2" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.2"/>
+<text x="118" y="115" font-size="17" text-anchor="end" fill="#c4610f"><tspan font-style="italic">B</tspan></text>
+<rect x="258" y="104" width="108" height="12" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.4"/>
+<circle cx="258" cy="110" r="4.2" fill="#ffffff" stroke="#c4610f" stroke-width="1.6"/>
+<circle cx="366" cy="110" r="4.2" fill="#c4610f" stroke="#c4610f" stroke-width="1.2"/>
+<rect x="447" y="104" width="135" height="12" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.4"/>
+<circle cx="447" cy="110" r="4.2" fill="#ffffff" stroke="#c4610f" stroke-width="1.6"/>
+<circle cx="582" cy="110" r="4.2" fill="#c4610f" stroke="#c4610f" stroke-width="1.2"/>
+<text x="118" y="159" font-size="17" text-anchor="end" fill="#7b2d8e"><tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∪</tspan> <tspan font-style="italic">B</tspan></text>
+<rect x="204" y="148" width="162" height="12" fill="#eddcf2" stroke="#7b2d8e" stroke-width="1.4"/>
+<circle cx="204" cy="154" r="4.2" fill="#ffffff" stroke="#7b2d8e" stroke-width="1.6"/>
+<circle cx="366" cy="154" r="4.2" fill="#7b2d8e" stroke="#7b2d8e" stroke-width="1.2"/>
+<rect x="420" y="148" width="162" height="12" fill="#eddcf2" stroke="#7b2d8e" stroke-width="1.4"/>
+<circle cx="420" cy="154" r="4.2" fill="#ffffff" stroke="#7b2d8e" stroke-width="1.6"/>
+<circle cx="582" cy="154" r="4.2" fill="#7b2d8e" stroke="#7b2d8e" stroke-width="1.2"/>
+<text x="118" y="203" font-size="17" text-anchor="end" fill="#2e7d32"><tspan font-style="italic">B</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∖</tspan> <tspan font-style="italic">A</tspan></text>
+<rect x="312" y="192" width="54" height="12" fill="#dcefdc" stroke="#2e7d32" stroke-width="1.4"/>
+<circle cx="312" cy="198" r="4.2" fill="#ffffff" stroke="#2e7d32" stroke-width="1.6"/>
+<circle cx="366" cy="198" r="4.2" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="474" y="192" width="108" height="12" fill="#dcefdc" stroke="#2e7d32" stroke-width="1.4"/>
+<circle cx="474" cy="198" r="4.2" fill="#ffffff" stroke="#2e7d32" stroke-width="1.6"/>
+<circle cx="582" cy="198" r="4.2" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="118" y="247" font-size="17" text-anchor="end" fill="#6b6b6b"><tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∩</tspan> <tspan font-style="italic">B</tspan></text>
+<rect x="258" y="236" width="54" height="12" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="258" cy="242" r="4.2" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<circle cx="312" cy="242" r="4.2" fill="#6b6b6b" stroke="#6b6b6b" stroke-width="1.2"/>
+<rect x="447" y="236" width="27" height="12" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="447" cy="242" r="4.2" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<circle cx="474" cy="242" r="4.2" fill="#6b6b6b" stroke="#6b6b6b" stroke-width="1.2"/>
+<line x1="128.4" y1="280" x2="652.2" y2="280" stroke="#1d1d1f" stroke-width="1.2"/>
+<line x1="150" y1="276" x2="150" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="150" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">0</text>
+<line x1="204" y1="276" x2="204" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="204" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">1</text>
+<line x1="258" y1="276" x2="258" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="258" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">2</text>
+<line x1="312" y1="276" x2="312" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="312" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">3</text>
+<line x1="366" y1="276" x2="366" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="366" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">4</text>
+<line x1="420" y1="276" x2="420" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="420" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">5</text>
+<line x1="474" y1="276" x2="474" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="474" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">6</text>
+<line x1="528" y1="276" x2="528" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="528" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">7</text>
+<line x1="582" y1="276" x2="582" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="582" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">8</text>
+<line x1="636" y1="276" x2="636" y2="284" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="636" y="300" font-size="14" text-anchor="middle" fill="#1d1d1f">9</text>
+<text x="340" y="318" font-size="14" text-anchor="middle" fill="#6b6b6b">Not an algebra: the complement of <tspan font-style="italic">A</tspan> is unbounded, and <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℝ</tspan> itself is not in the ring.</text>
+</svg>

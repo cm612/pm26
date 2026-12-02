@@ -1,0 +1,650 @@
+{
+ "chapter": 5,
+ "nodes": {
+  "5.1": {
+   "short": "Fourier transform",
+   "summary": "For $f\\in L^1(\\R^d)$, $\\widehat f(u)=\\int_{\\R^d}f(x)e^{i\\langle u,x\\rangle}\\dd x$ tests $f$ against the plane wave of frequency $u$; it is bounded by $\\|f\\|_1$ and continuous.",
+   "deps": [
+    {
+     "id": "4.1",
+     "why": "f ∈ L¹(ℝᵈ), now complex-valued (chapter introduction)"
+    },
+    {
+     "id": "3.3",
+     "why": "integral of an integrable function, taken for real and imaginary parts"
+    },
+    {
+     "id": "1.24",
+     "why": "dx is Lebesgue measure (on ℝᵈ as in Remark 1.28)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Fourier transform",
+     "sort": "Fourier transform"
+    },
+    {
+     "term": "plane wave",
+     "sort": "plane wave"
+    },
+    {
+     "term": "Fourier series",
+     "sort": "Fourier series"
+    },
+    {
+     "term": "Fourier coefficients",
+     "sort": "Fourier coefficients"
+    },
+    {
+     "term": "character (of an abelian topological group)",
+     "sort": "character of a group"
+    },
+    {
+     "term": "character group",
+     "sort": "character group"
+    },
+    {
+     "term": "torus $\\mathbb T^d$",
+     "sort": "torus Td"
+    },
+    {
+     "term": "complex $L^p$ space",
+     "sort": "complex Lp space"
+    },
+    {
+     "term": "complex inner product on $L^2$",
+     "sort": "complex inner product on L2"
+    }
+   ],
+   "figure": "figs/new/5.1.svg",
+   "figure_caption": "With $f=\\1_{[-1,1]}$ the sine part of $e^{iux}$ integrates to zero, so $\\widehat f(u)$ is the signed area under $f(x)\\cos(ux)$: blue lobes count positively, orange ones negatively (dashed: the wave $\\cos(ux)$). At $u=2$ the area is $\\sin2\\approx0.91$, at $u=5$ it is $\\tfrac25\\sin5\\approx-0.38$. Collecting all these areas gives $\\widehat f(u)=2\\sin u/u$ (right), never larger than $\\|f\\|_1=2$ in absolute value.",
+   "widget": "widgets/5.1.js"
+  },
+  "5.2": {
+   "short": "Riemann–Lebesgue lemma",
+   "summary": "Moreover $\\widehat f\\in C_0(\\R^d)$: the transform of an integrable function vanishes at infinity (Riemann–Lebesgue), but not every function in $C_0(\\R^d)$ is the transform of some $f\\in L^1$.",
+   "deps": [
+    {
+     "id": "5.1",
+     "why": "statement about the transform f̂"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence gives continuity of f̂ (lead paragraph)"
+    }
+   ],
+   "parent": "5.1",
+   "index_terms": [
+    {
+     "term": "$C_0(\\R^d)$",
+     "sort": "C0(Rd)"
+    },
+    {
+     "term": "functions vanishing at infinity",
+     "sort": "functions vanishing at infinity"
+    },
+    {
+     "term": "Riemann–Lebesgue lemma",
+     "sort": "Riemann-Lebesgue lemma"
+    }
+   ],
+   "figure": "figs/new/5.2.svg",
+   "figure_caption": "For $f(x)=e^{-|x|}$ and frequency $u=10$, the wave changes sign every $\\pi/10$ while $f$ varies slowly, so the positive (blue) and negative (orange) lobes of $f(x)\\cos(10x)$ almost cancel: their total size is about $1.28$, yet the signed area is $\\widehat f(10)=2/101\\approx0.02$. Indeed $\\widehat f(u)=2/(1+u^2)$ is continuous and tends to $0$ as $|u|\\to\\infty$, as the remark asserts for every $f\\in L^1$.",
+   "widget": null
+  },
+  "5.3": {
+   "short": "Fourier inversion",
+   "summary": "If $f,\\widehat f\\in L^1(\\R^d)$, then $f(x)=(2\\pi)^{-d}\\int_{\\R^d}\\widehat f(u)e^{-i\\langle u,x\\rangle}\\dd u$ for almost every $x$: $f$ is recovered by superposing plane waves with amplitudes $\\widehat f(u)$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "5.1",
+     "why": "Fourier transform"
+    },
+    {
+     "id": "4.1",
+     "why": "hypothesis f, f̂ ∈ L¹"
+    },
+    {
+     "id": "2.18",
+     "why": "the identity holds almost everywhere"
+    },
+    {
+     "id": "5.9",
+     "why": "f_t = f∗g_t is a Gaussian convolution; ĝ_t = e^{−|u|²t/2}",
+     "forward": true
+    },
+    {
+     "id": "5.8",
+     "why": "convolution theorem: the transform of f∗g_t is f̂·e^{−|u|²t/2}",
+     "forward": true
+    },
+    {
+     "id": "5.10",
+     "why": "inversion for the Gaussian convolution f∗g_t",
+     "forward": true
+    },
+    {
+     "id": "5.11",
+     "why": "f∗g_t → f in L¹ as t ↓ 0",
+     "forward": true
+    },
+    {
+     "id": "4.10",
+     "why": "as in its proof, L¹ convergence gives a.e. convergence along some t_n ↓ 0"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence in the inversion integral, dominated by |f̂| ∈ L¹"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Fourier inversion theorem",
+     "sort": "Fourier inversion theorem"
+    },
+    {
+     "term": "inversion formula",
+     "sort": "inversion formula"
+    }
+   ],
+   "figure": "figs/new/5.3.svg",
+   "figure_caption": "The proof for the triangle $f(x)=(1-|x|)^+$, whose transform $\\widehat f(u)=4\\sin^2(u/2)/u^2$ is integrable. Damping $\\widehat f$ by $e^{-u^2t/2}$ (right; $t=0.1,\\,0.02,\\,0.004$) gives the transform of the smoothed function $f*g_t$ (left), for which inversion holds exactly (Lemma 5.10). As $t\\downarrow0$, $f*g_t\\to f$ in $L^1$ (Lemma 5.11), hence almost everywhere along a sequence, while the damped inversion integral converges at every $x$ by dominated convergence; the two limits must agree.",
+   "widget": null
+  },
+  "5.4": {
+   "short": "Injectivity on L¹",
+   "summary": "The inversion integral is continuous, so it gives the unique continuous representative of $[f]$; in particular $\\widehat f=0$ forces $f=0$ almost everywhere: the Fourier transform is injective on $L^1$.",
+   "deps": [
+    {
+     "id": "5.3",
+     "why": "the inversion formula"
+    },
+    {
+     "id": "4.8",
+     "why": "the class [f] of functions equal almost everywhere"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence: the inversion integral is continuous in x"
+    }
+   ],
+   "parent": "5.3",
+   "index_terms": [
+    {
+     "term": "continuous representative",
+     "sort": "continuous representative"
+    },
+    {
+     "term": "injectivity of the Fourier transform",
+     "sort": "injectivity of the Fourier transform"
+    }
+   ],
+   "figure": "figs/new/5.4.svg",
+   "figure_caption": "Changing $f$ on a null set (here at three points, orange) leaves $\\widehat f$ unchanged, since integrals ignore null sets: the transform only sees the class $[f]$. The inversion integral is a continuous function of $x$, so it returns the unique continuous member of $[f]$ (blue). In particular, $\\widehat f=0$ forces $f=0$ almost everywhere.",
+   "widget": null
+  },
+  "5.5": {
+   "short": "Plancherel's theorem",
+   "summary": "For $f,g\\in L^1\\cap L^2$, $\\|\\widehat f\\|_2=(2\\pi)^{d/2}\\|f\\|_2$ and $\\langle f,g\\rangle_2=(2\\pi)^{-d}\\langle\\widehat f,\\widehat g\\rangle_2$: up to normalization the Fourier transform preserves lengths and angles.",
+   "major": true,
+   "deps": [
+    {
+     "id": "5.1",
+     "why": "Fourier transform, bounded by ‖f‖₁"
+    },
+    {
+     "id": "4.1",
+     "why": "hypothesis f ∈ L¹ ∩ L²"
+    },
+    {
+     "id": "4.13",
+     "why": "the L² inner product (complex version from the chapter introduction)"
+    },
+    {
+     "id": "5.3",
+     "why": "inversion, first for f with f, f̂ ∈ L¹"
+    },
+    {
+     "id": "3.26",
+     "why": "Fubini to swap the x- and u-integrals"
+    },
+    {
+     "id": "5.9",
+     "why": "f_t = f∗g_t with |f̂_t| = |f̂|e^{−|u|²t/2}, and f_t, f̂_t ∈ L¹",
+     "forward": true
+    },
+    {
+     "id": "5.11",
+     "why": "f∗g_t → f in L²",
+     "forward": true
+    },
+    {
+     "id": "3.4",
+     "why": "monotone convergence: ‖f̂_t‖₂ ↑ ‖f̂‖₂ as t ↓ 0"
+    },
+    {
+     "id": "4.7",
+     "why": "Minkowski (triangle inequality): ‖f_t‖₂ → ‖f‖₂"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Plancherel's theorem",
+     "sort": "Plancherel theorem"
+    },
+    {
+     "term": "polarization identity",
+     "sort": "polarization identity"
+    }
+   ],
+   "figure": "figs/new/5.5.svg",
+   "figure_caption": "Plancherel for boxes $f=\\1_{[-a,a]}$: the energy $\\|f\\|_2^2=2a$ (blue) and the energy of $\\widehat f(u)=2\\sin(au)/u$ (purple), $\\int4\\sin^2(au)/u^2\\,\\mathrm du=4\\pi a$, always differ by the factor $2\\pi$. Halving $a$ makes $|\\widehat f|^2$ twice as wide and four times lower, so both energies halve. Here $\\widehat f\\notin L^1$: this is the general $L^1\\cap L^2$ case, which the proof reaches by Gaussian smoothing.",
+   "widget": null
+  },
+  "5.6": {
+   "short": "Characteristic function",
+   "summary": "A finite Borel measure has transform $\\widehat\\mu(u)=\\int e^{i\\langle u,x\\rangle}\\dd\\mu(x)$, continuous with $|\\widehat\\mu|\\le\\mu(\\R^d)$; a random vector $X$ has characteristic function $\\varphi_X(u)=\\E e^{i\\langle u,X\\rangle}=\\widehat\\mu_X(u)$.",
+   "deps": [
+    {
+     "id": "5.1",
+     "why": "extends the transform of functions: μ̂_f = f̂"
+    },
+    {
+     "id": "1.22",
+     "why": "Borel measures on ℝᵈ"
+    },
+    {
+     "id": "1.20",
+     "why": "finite measure"
+    },
+    {
+     "id": "3.17",
+     "why": "measures μ_f with a Lebesgue density f"
+    },
+    {
+     "id": "3.16",
+     "why": "integrating against a density gives μ̂_f = f̂"
+    },
+    {
+     "id": "2.12",
+     "why": "law μ_X of a random variable"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence gives continuity of μ̂"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Fourier transform of a measure",
+     "sort": "Fourier transform of a measure"
+    },
+    {
+     "term": "characteristic function",
+     "sort": "characteristic function"
+    }
+   ],
+   "figure": "figs/new/5.6.svg",
+   "figure_caption": "For fixed $u$, each value $x$ of $X$ is wrapped to the point $e^{iux}$ of the unit circle, and $\\varphi_X(u)=\\E e^{iuX}$ is the centre of mass of these points weighted by the law of $X$; it lies in their convex hull, so $|\\varphi_X(u)|\\le1$. Here $X\\sim\\mathrm{Bin}(2,\\tfrac12)$ and $u=1$. As $u$ runs over $[0,2\\pi]$, $\\varphi_X(u)=e^{iu}\\cos^2(u/2)$ traces the cardioid, starting from $\\varphi_X(0)=1$.",
+   "widget": null
+  },
+  "5.7": {
+   "short": "Convolution with a measure",
+   "summary": "For $f\\in L^p$, $1\\le p<\\infty$, and a probability measure $\\nu$, $(f*\\nu)(x)=\\int f(x-y)\\dd\\nu(y)$ averages translates of $f$; Jensen and Tonelli give $\\|f*\\nu\\|_p\\le\\|f\\|_p$.",
+   "deps": [
+    {
+     "id": "4.1",
+     "why": "f ∈ Lᵖ(ℝᵈ)"
+    },
+    {
+     "id": "1.32",
+     "why": "ν is a probability measure"
+    },
+    {
+     "id": "1.22",
+     "why": "Borel measure on ℝᵈ"
+    },
+    {
+     "id": "4.5",
+     "why": "Jensen: (∫|f(x−y)|dν)ᵖ ≤ ∫|f(x−y)|ᵖdν (attached argument)"
+    },
+    {
+     "id": "3.26",
+     "why": "Tonelli to swap the dν and dx integrals"
+    },
+    {
+     "id": "1.26",
+     "why": "translation invariance of Lebesgue measure gives ‖f∗ν‖ₚ ≤ ‖f‖ₚ"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "convolution",
+     "sort": "convolution"
+    },
+    {
+     "term": "convolution with a probability measure",
+     "sort": "convolution with a probability measure"
+    },
+    {
+     "term": "contraction inequality $\\|f*\\nu\\|_p\\le\\|f\\|_p$",
+     "sort": "contraction inequality for convolution"
+    }
+   ],
+   "figure": "figs/new/5.7.svg",
+   "figure_caption": "Convolution with the discrete measure $\\nu=0.5\\,\\delta_0+0.3\\,\\delta_{1.5}+0.2\\,\\delta_3$: $(f*\\nu)(x)=\\sum_y\\nu(\\{y\\})f(x-y)$ stacks copies of the triangle $f$ moved to the atoms of $\\nu$ and scaled by their masses. The total mass is preserved (both areas equal $1$), the equality case $p=1$, $f\\ge0$ of $\\|f*\\nu\\|_p\\le\\|f\\|_p$.",
+   "widget": null
+  },
+  "5.8": {
+   "short": "Convolutions f∗g and μ∗ν",
+   "summary": "For $g\\in L^1$, $(f*g)(x)=\\int f(x-y)g(y)\\dd y$; for probability measures, $(\\mu*\\nu)(A)=\\iint\\1_A(x+y)\\dd\\mu(x)\\dd\\nu(y)=\\P(X+Y\\in A)$ with $X\\sim\\mu$, $Y\\sim\\nu$ independent.",
+   "deps": [
+    {
+     "id": "5.7",
+     "why": "convolution with the probability measure ν_g"
+    },
+    {
+     "id": "3.17",
+     "why": "ν_g is the measure with density g"
+    },
+    {
+     "id": "3.24",
+     "why": "the double integral is against the product measure μ⊗ν"
+    },
+    {
+     "id": "3.26",
+     "why": "Fubini–Tonelli for the double integral, the density of μ_f∗ν and its transform"
+    },
+    {
+     "id": "1.26",
+     "why": "substitution z = x + y (translation invariance)"
+    },
+    {
+     "id": "2.12",
+     "why": "laws X ∼ μ, Y ∼ ν"
+    },
+    {
+     "id": "2.13",
+     "why": "independent random variables X, Y"
+    },
+    {
+     "id": "3.28",
+     "why": "independence means the joint law is μ⊗ν; expectations of products factorize"
+    },
+    {
+     "id": "5.6",
+     "why": "attached prose: f∗ν has transform f̂·ν̂ and μ∗ν has transform μ̂·ν̂"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "convolution of functions",
+     "sort": "convolution of functions"
+    },
+    {
+     "term": "convolution of probability measures",
+     "sort": "convolution of probability measures"
+    },
+    {
+     "term": "law of a sum of independent random variables",
+     "sort": "law of a sum of independent random variables"
+    },
+    {
+     "term": "convolution theorem (transform of a convolution)",
+     "sort": "convolution theorem"
+    },
+    {
+     "term": "triangular density",
+     "sort": "triangular density"
+    }
+   ],
+   "figure": "figs/new/5.8.svg",
+   "figure_caption": "Two fair dice: $\\mu=\\nu$ uniform on $\\{1,\\dots,6\\}$. The product measure $\\mu\\otimes\\nu$ puts mass $1/36$ on each grid point, and $(\\mu*\\nu)(A)=\\mu\\otimes\\nu\\{(x,y):x+y\\in A\\}$ collects the mass along the anti-diagonals $x+y=s$. The diagonal $x+y=7$ carries six points, so $\\P(X+Y=7)=6/36$, the peak of the triangular law of the sum (the discrete analogue of the triangle density in the figure of the notes).",
+   "widget": null
+  },
+  "5.9": {
+   "short": "Gaussian convolution",
+   "summary": "A Gaussian convolution is $f*g_t$ with $f\\in L^1(\\R^d)$, $t>0$ and $g_t$ the $N(0,tI_d)$ density, whose transform is $e^{-|u|^2t/2}$: a Gaussian-weighted local average of $f$ at scale $\\sqrt t$.",
+   "deps": [
+    {
+     "id": "5.8",
+     "why": "convolution f∗g with the density g = g_t"
+    },
+    {
+     "id": "4.1",
+     "why": "f ∈ L¹(ℝᵈ)"
+    },
+    {
+     "id": "3.17",
+     "why": "g_t is the probability density of √t Z"
+    },
+    {
+     "id": "5.6",
+     "why": "lead paragraph: characteristic function of N(0,1) is e^{−u²/2}"
+    },
+    {
+     "id": "3.14",
+     "why": "differentiation under the integral sign in that computation"
+    },
+    {
+     "id": "3.28",
+     "why": "independent coordinates: E e^{i⟨u,√t Z⟩} factorizes"
+    },
+    {
+     "id": "5.1",
+     "why": "ĝ_t = e^{−|u|²t/2} and Fourier inversion for g_t (lead paragraph)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Gaussian convolution",
+     "sort": "Gaussian convolution"
+    },
+    {
+     "term": "Gaussian density $g_t$",
+     "sort": "Gaussian density gt"
+    },
+    {
+     "term": "normal distribution $N(0,t)$",
+     "sort": "normal distribution N(0,t)"
+    },
+    {
+     "term": "standard Gaussian vector $N(0,I_d)$",
+     "sort": "standard Gaussian vector N(0,Id)"
+    },
+    {
+     "term": "characteristic function of a Gaussian",
+     "sort": "characteristic function of a Gaussian"
+    },
+    {
+     "term": "Fourier inversion for Gaussians",
+     "sort": "Fourier inversion for Gaussians"
+    }
+   ],
+   "figure": "figs/new/5.9.svg",
+   "figure_caption": "$(f*g_t)(x)=\\int g_t(x-z)f(z)\\,\\mathrm dz$ is a Gaussian-weighted average of $f$ around $x$, at scale $\\sqrt t$. For $f=\\1_{[-1,1]}$, $t=0.1$ and $x_0=0.8$, its value is the orange area, the part of the unit mass of the window lying over $[-1,1]$: about $0.74$. Sliding the window traces the continuous, bounded function $f*g_t$ (blue), which rounds off the jumps of $f$.",
+   "widget": null
+  },
+  "5.10": {
+   "short": "Inversion for f∗gₜ",
+   "summary": "Fourier inversion holds for every Gaussian convolution: for $f\\in L^1$ and $t>0$, $(f*g_t)(x)=(2\\pi)^{-d}\\int\\widehat f(u)e^{-|u|^2t/2}e^{-i\\langle u,x\\rangle}\\dd u$ for every $x$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "5.9",
+     "why": "Gaussian convolutions, and inversion for g_t itself (lead of 5.9)"
+    },
+    {
+     "id": "5.1",
+     "why": "Fourier transform"
+    },
+    {
+     "id": "3.26",
+     "why": "Fubini to exchange the y- and u-integrals"
+    },
+    {
+     "id": "1.26",
+     "why": "translation invariance: the inner integral equals f̂(u)"
+    },
+    {
+     "id": "5.8",
+     "why": "convolution theorem: f̂·ĝ_t is the transform of f∗g_t"
+    },
+    {
+     "id": "5.7",
+     "why": "lead paragraph: ‖f∗g_t‖₁ ≤ ‖f‖₁"
+    },
+    {
+     "id": "3.11",
+     "why": "lead paragraph: f∗g_t is continuous by dominated convergence"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Fourier inversion for Gaussian convolutions",
+     "sort": "Fourier inversion for Gaussian convolutions"
+    }
+   ],
+   "figure": "figs/new/5.10.svg",
+   "figure_caption": "Why Gaussian convolutions: for $f=\\1_{[-1,1]}$ the transform $\\widehat f(u)=2\\sin u/u$ decays only like $2/|u|$ and is not integrable, so the inversion integral is not defined. Smoothing $f$ by $g_t$ (here $t=0.1$) multiplies the transform by $e^{-u^2t/2}$, which makes it integrable, and for $f*g_t$ the inversion formula holds exactly, at every $x$. The proof writes $g_t$ itself by inversion and swaps the integrals by Fubini.",
+   "widget": null
+  },
+  "5.11": {
+   "short": "Gaussian approximation in Lᵖ",
+   "summary": "For $f\\in L^p(\\R^d)$, $1\\le p<\\infty$, $\\|f*g_t-f\\|_p\\to0$ as $t\\downarrow0$: Gaussian smoothing converges back to $f$, because $g_t$ concentrates at $0$ and translation is continuous in $L^p$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.1",
+     "why": "f ∈ Lᵖ and convergence in Lᵖ"
+    },
+    {
+     "id": "5.9",
+     "why": "the Gaussian density g_t and convolution with it"
+    },
+    {
+     "id": "5.7",
+     "why": "contraction ‖(f−h)∗g_t‖ₚ ≤ ‖f−h‖ₚ"
+    },
+    {
+     "id": "4.11",
+     "why": "density of C_c in Lᵖ (Example Sheet 3)"
+    },
+    {
+     "id": "4.7",
+     "why": "Minkowski: the ε/3 splitting"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence: e(y) → 0 and ∫e(√t z)g₁(z)dz → 0"
+    },
+    {
+     "id": "4.5",
+     "why": "Jensen for the probability density g_t"
+    },
+    {
+     "id": "3.26",
+     "why": "Tonelli to swap the dx and dy integrals"
+    },
+    {
+     "id": "1.26",
+     "why": "translation invariance: e(y) ≤ 2ᵖ‖h‖ₚᵖ"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Gaussian approximation in $L^p$",
+     "sort": "Gaussian approximation in Lp"
+    },
+    {
+     "term": "density of Gaussian convolutions",
+     "sort": "density of Gaussian convolutions"
+    },
+    {
+     "term": "continuity of translation in $L^p$",
+     "sort": "continuity of translation in Lp"
+    }
+   ],
+   "figure": "figs/new/5.11.svg",
+   "figure_caption": "Left: for $f=\\1_{[-1,1]}$ the error $|f*g_t-f|$ (shaded, $t=0.1$) sits at the jumps; $\\|f*g_t-f\\|_1\\approx0.50$ for $t=0.1$ and $0.16$ for $t=0.01$ (here it is $\\approx1.6\\sqrt t$). Right: the mechanism of the proof, $\\|f*g_t-f\\|_p^p\\le\\int e(y)g_t(y)\\,\\mathrm dy$ with the translation error $e(y)=\\|f(\\cdot-y)-f\\|_p^p$; for this $f$ and $p=1$, $e(y)=2|y|$ near $0$. As $t\\downarrow0$ the weights $g_t$ concentrate where $e$ is small. (The proof first replaces $f$ by a continuous compactly supported $h$, for which $e(y)\\to0$ by dominated convergence.)",
+   "widget": "widgets/5.11.js"
+  },
+  "5.12": {
+   "short": "Fourier transform on L²",
+   "summary": "By Plancherel and density, $\\mathcal F_0f=(2\\pi)^{-d/2}\\widehat f$ extends from $L^1\\cap L^2$ to an isometry of $L^2$ onto $L^2$; e.g. $\\widehat{\\1_{[a,y]}}\\in L^2\\setminus L^1$ is inverted only in this $L^2$ sense.",
+   "deps": [
+    {
+     "id": "5.5",
+     "why": "Plancherel: F₀ is an isometry on L¹ ∩ L²"
+    },
+    {
+     "id": "5.3",
+     "why": "inversion gives surjectivity and the formula for the inverse"
+    },
+    {
+     "id": "4.10",
+     "why": "completeness of L², for the extension by continuity"
+    },
+    {
+     "id": "4.13",
+     "why": "L² is a Hilbert space"
+    },
+    {
+     "id": "5.1",
+     "why": "transform of the indicator of [a, y]"
+    }
+   ],
+   "parent": "5.5",
+   "index_terms": [
+    {
+     "term": "Fourier transform on $L^2$",
+     "sort": "Fourier transform on L2"
+    },
+    {
+     "term": "extension by continuity",
+     "sort": "extension by continuity"
+    },
+    {
+     "term": "isometry of $L^2$",
+     "sort": "isometry of L2"
+    },
+    {
+     "term": "Fourier transform of an indicator",
+     "sort": "Fourier transform of an indicator"
+    }
+   ],
+   "figure": "figs/new/5.12.svg",
+   "figure_caption": "For $[a,y]=[-1,1]$ the transform $2\\sin u/u$ is bounded by $2/|u|$ (dashed): square-integrable but not integrable, so the inversion integral over $\\R$ is not defined. Keeping only $|u|\\le U$ gives integrable data, and $S_U(x)=\\frac1{2\\pi}\\int_{-U}^{U}\\widehat f(u)e^{-iux}\\,\\mathrm du=\\mathcal F^{-1}(\\1_{[-U,U]}\\mathcal Ff)(x)$ converges to the indicator in $L^2$ as $U\\to\\infty$ (right: $U=10,40$), though not uniformly: the overshoot of about $9\\%$ next to the jumps (Gibbs phenomenon) does not shrink.",
+   "widget": null
+  }
+ },
+ "prose": {
+  "p66": "after:5.5",
+  "p68": "after:5.7"
+ },
+ "figures": {},
+ "issues": [
+  "Prose p66 (default lead of 5.6) moved to after:5.5: its first sentence ('The normalized Fourier transform will consequently extend to an isometric Hilbert-space isomorphism of L²') comments on Plancherel; the second sentence previews characteristic functions and still reads fine there.",
+  "Prose p68 (default lead of 5.8) moved to after:5.7: it proves that the defining integral of Definition 5.7 converges a.e. and the contraction (eq:fourier-convolution-contraction) ‖f∗ν‖_p ≤ ‖f‖_p, which 5.10 and 5.11 cite.",
+  "Figures F17, F18, F19 keep their default owners (5.1, 5.8, 5.11). F17 is a Fourier-series picture (torus), so 5.1 also gets a new picture of the transform on ℝ; 5.8 gets a new picture for convolution of measures (F18 covers convolution of densities); 5.11 gets a new picture of the proof mechanism (F19 only shows g_t concentrating). 5.1 and 5.11 also have widgets.",
+  "The proofs of Theorems 5.3 and 5.5 sit after Lemma 5.11 in the source (tex ~4606, ~4636); the parser attached them correctly by \\ref. Their deps on 5.8–5.11 are marked forward. To avoid a cycle, Lemma 5.10 does not depend on 5.3, although its statement ('Fourier inversion holds') refers to the formula of 5.3.",
+  "Remark 5.2 is the Riemann–Lebesgue lemma, but the notes do not name it. I used that name for its short label and index entry; consider naming it in the text.",
+  "Remark 5.12: 'By Fourier inversion it is onto' is compressed. It also needs the range of an isometry on the complete space L² to be closed, and the set {f̂ : f, f̂ ∈ L¹} to be dense (e.g. Gaussian convolutions plus Lemma 5.11 with p = 2). The density of L¹∩L² in L² is asserted without proof (truncation f·1_{|x|≤n} plus dominated convergence). The interval is written [a,y], although y is the convolution or integration variable everywhere else in the chapter; [a,b] would read better.",
+  "Notation: the statement of 5.3 writes e^{−i⟨x,u⟩}, while its proof, 5.12 and the Gaussian computations write e^{−i⟨u,x⟩}. This is harmless (the inner product is symmetric) but inconsistent.",
+  "Lead of 5.10 (p71): 'using g_t = g_{t/2} ∗ g_{t/2} and associativity' relies on associativity of convolution of a measure with densities, which the notes never prove. It follows from Fubini, or from X + √(t/2)Z₁ + √(t/2)Z₂. In the lead of 5.9 (p70), differentiation under the integral sign (Theorem 3.14, stated for real-valued integrands) is applied to a complex integrand, i.e. to its real and imaginary parts.",
+  "Proof of 5.5: the inner-product identity 'follows by polarization'. The complex polarization identity ⟨f,g⟩ = ¼Σ_k i^k‖f + i^k g‖² is not stated anywhere in the notes. Monotone convergence is applied in the continuous parameter t ↓ 0, which is fine along sequences.",
+  "Lemma 5.11 is stated for f ∈ L^p, while Definition 5.9 restricts Gaussian convolutions to f ∈ L¹. For f ∈ L^p, f∗g_t comes from Definition 5.7 with ν = N(0, tI_d). I therefore gave 5.11 deps on both 5.7 and 5.9.",
+  "The chapter-introduction prose p62 defines complex-valued L^p, the complex integral and the complex inner product ⟨f,g⟩₂ = ∫ f ḡ. No item owns it, so I attached its index terms ('complex L^p space', 'complex inner product on L²') to 5.1. Redirect them to the chapter card if the index supports that.",
+  "Major flags: 5.3 and 5.5 are true. 5.11 (Gaussian approximation) is also true: it is not named in the notes, but it is the central tool reused in 5.3, 5.5 and Chapter 6, and standard Tripos bookwork. 5.10 is false."
+ ]
+}

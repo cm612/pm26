@@ -1,0 +1,815 @@
+{
+ "chapter": 7,
+ "nodes": {
+  "7.1": {
+   "short": "Dynamical system",
+   "summary": "A dynamical system $(E,\\theta)$ is a state space $E$ with a self-map $\\theta:E\\to E$; iterating $\\theta$ produces the orbits $x,\\theta x,\\theta^2x,\\dots$",
+   "deps": [],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "dynamical system",
+     "sort": "dynamical system"
+    },
+    {
+     "term": "state space",
+     "sort": "state space"
+    },
+    {
+     "term": "orbit",
+     "sort": "orbit"
+    },
+    {
+     "term": "ergodic theory",
+     "sort": "ergodic theory"
+    }
+   ],
+   "figure": "figs/new/7.1.svg",
+   "figure_caption": "A dynamical system is a set with a self-map; the orbit $x,\\theta x,\\theta^2x,\\dots$ follows the arrows. Left: on a finite set every orbit eventually enters a cycle (here of period 4). Right: the rotation $\\theta(x)=x+\\alpha \\bmod 1$ of the circle with $\\alpha=(\\sqrt5-1)/2$; point $k$ is $\\theta^kx$, and since $\\alpha$ is irrational the orbit never repeats.",
+   "widget": null
+  },
+  "7.2": {
+   "short": "Boltzmann ergodic hypothesis",
+   "summary": "A particle moving by $\\theta$ should spend a fraction $\\mu(A)$ of its time in a region $A$; the ergodic theorems turn this time-average heuristic into a theorem.",
+   "deps": [
+    {
+     "id": "7.1",
+     "why": "the motion is a dynamical system $(E,\\theta)$"
+    },
+    {
+     "id": "7.3",
+     "why": "an invariant probability measure, i.e. a measure-preserving $\\theta$",
+     "forward": true
+    },
+    {
+     "id": "7.6",
+     "why": "the limit is $\\mu(A)$ when $\\theta$ is ergodic",
+     "forward": true
+    },
+    {
+     "id": "7.10",
+     "why": "the ergodic theorems give the time average $\\frac1n\\sum_{k<n}\\1_A(\\theta^kx)\\to\\mu(A)$",
+     "forward": true
+    }
+   ],
+   "parent": "7.1",
+   "index_terms": [
+    {
+     "term": "Boltzmann's ergodic hypothesis",
+     "sort": "Boltzmann's ergodic hypothesis"
+    },
+    {
+     "term": "time average",
+     "sort": "time average"
+    },
+    {
+     "term": "observable",
+     "sort": "observable"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "7.3": {
+   "short": "Measure-preserving map",
+   "summary": "$\\theta$ preserves $\\mu$ when every measurable set has the same measure as its preimage, $\\mu(\\theta^{-1}A)=\\mu(A)$; then $\\int f\\circ\\theta\\,d\\mu=\\int f\\,d\\mu$.",
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "a measure space $(E,\\mathcal E,\\mu)$"
+    },
+    {
+     "id": "2.1",
+     "why": "$\\theta$ is a measurable map $E\\to E$"
+    },
+    {
+     "id": "7.1",
+     "why": "$\\theta$ is the transformation of a dynamical system"
+    },
+    {
+     "id": "2.5",
+     "why": "the condition says that the image measure $\\mu\\circ\\theta^{-1}$ equals $\\mu$; the image-measure formula then gives $\\int f\\circ\\theta\\,d\\mu=\\int f\\,d\\mu$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "measure-preserving map",
+     "sort": "measure-preserving map"
+    },
+    {
+     "term": "invariant measure",
+     "sort": "invariant measure"
+    }
+   ],
+   "figure": "figs/new/7.3.svg",
+   "figure_caption": "For the doubling map $\\theta(x)=2x \\bmod 1$ on $(0,1]$, the preimage of $A=(0.55,0.85]$ consists of two intervals of half the length, $(0.275,0.425]$ and $(0.775,0.925]$, so $\\mu(\\theta^{-1}(A))=\\mu(A)=0.3$: Lebesgue measure is preserved. Forward images are not: $\\theta((0,\\tfrac12])=(0,1]$.",
+   "widget": null
+  },
+  "7.4": {
+   "short": "Invariant functions and sets",
+   "summary": "A measurable $f$ is invariant if $f\\circ\\theta=f$, i.e. it is constant along orbits; a measurable set $A$ is invariant if $\\theta^{-1}(A)=A$, i.e. $\\1_A$ is invariant.",
+   "deps": [
+    {
+     "id": "2.1",
+     "why": "measurable functions and sets"
+    },
+    {
+     "id": "7.1",
+     "why": "invariance under the transformation $\\theta$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "invariant function",
+     "sort": "invariant function"
+    },
+    {
+     "term": "invariant set",
+     "sort": "invariant set"
+    }
+   ],
+   "figure": "figs/new/7.4.svg",
+   "figure_caption": "Rotation by $\\tfrac14$ of the circle $(0,1]$. Left: $A$, the union of four copies of an arc shifted by multiples of $\\tfrac14$, satisfies $\\theta^{-1}(A)=A$; each orbit stays inside $A$ or stays outside it. Right: a function of period $\\tfrac14$ satisfies $f\\circ\\theta=f$, so it takes a single value along each orbit $x,\\theta x,\\theta^2x,\\theta^3x$.",
+   "widget": null
+  },
+  "7.5": {
+   "short": "Invariant σ-algebra",
+   "summary": "The invariant measurable sets form a $\\sigma$-algebra $\\mathcal E_\\theta$, and a measurable function is invariant exactly when it is $\\mathcal E_\\theta$-measurable.",
+   "deps": [
+    {
+     "id": "1.1",
+     "why": "checking the $\\sigma$-algebra axioms ($\\theta^{-1}$ commutes with complements and unions)"
+    },
+    {
+     "id": "7.4",
+     "why": "invariant sets and functions"
+    },
+    {
+     "id": "2.1",
+     "why": "measurability with respect to $\\mathcal E_\\theta$"
+    }
+   ],
+   "parent": "7.4",
+   "index_terms": [
+    {
+     "term": "invariant $\\sigma$-algebra",
+     "sort": "invariant sigma-algebra"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "7.6": {
+   "short": "Ergodic transformation",
+   "summary": "A measure-preserving $\\theta$ is ergodic if every invariant set is null or has null complement: $E$ cannot be split into two invariant parts of positive measure.",
+   "deps": [
+    {
+     "id": "7.3",
+     "why": "ergodicity is defined for measure-preserving maps"
+    },
+    {
+     "id": "7.4",
+     "why": "invariant sets"
+    },
+    {
+     "id": "7.5",
+     "why": "the invariant $\\sigma$-algebra $\\mathcal E_\\theta$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "ergodic transformation",
+     "sort": "ergodic transformation"
+    },
+    {
+     "term": "ergodicity",
+     "sort": "ergodicity"
+    }
+   ],
+   "figure": "figs/new/7.6.svg",
+   "figure_caption": "Left: the rotation by $\\tfrac13$ is not ergodic, since the union $A$ of three arcs of length $\\tfrac16$ is invariant with $\\mu(A)=\\tfrac12$. Right: for the irrational rotation by $\\alpha=\\sqrt2-1$ the first 60 points of one orbit already spread evenly around the circle; this rotation is ergodic (example sheet), so its invariant sets have measure 0 or 1.",
+   "widget": null
+  },
+  "7.7": {
+   "short": "Invariant f is a.e. constant",
+   "summary": "Under an ergodic map every invariant function is constant almost everywhere, because each level set $\\{f\\le c\\}$ is invariant, hence null or conull.",
+   "deps": [
+    {
+     "id": "7.6",
+     "why": "ergodicity: invariant sets are null or conull"
+    },
+    {
+     "id": "7.5",
+     "why": "an invariant $f$ is $\\mathcal E_\\theta$-measurable, so its level sets are invariant"
+    },
+    {
+     "id": "2.18",
+     "why": "constant almost everywhere"
+    }
+   ],
+   "parent": "7.6",
+   "index_terms": [],
+   "figure": "figs/new/7.7.svg",
+   "figure_caption": "If $\\theta$ is ergodic and $f$ is invariant, each level set $\\{f\\le c\\}$ lies in $\\mathcal E_\\theta$, so (when $\\mu(E)=1$) the function $c\\mapsto\\mu(f\\le c)$ takes only the values 0 and 1. It jumps once, at some $c_0$, and then $f=c_0$ almost everywhere; a gradual distribution function like the dashed one cannot occur.",
+   "widget": null
+  },
+  "7.8": {
+   "short": "Rotations and doubling map",
+   "summary": "Translations of the torus preserve Lebesgue measure (on the circle they are ergodic iff $a\\notin\\Q$), and the doubling map $x\\mapsto2x\\bmod1$ is measure-preserving and ergodic, even mixing.",
+   "deps": [
+    {
+     "id": "7.3",
+     "why": "both maps are measure-preserving"
+    },
+    {
+     "id": "7.6",
+     "why": "ergodicity of the irrational rotation and of the doubling map"
+    },
+    {
+     "id": "1.26",
+     "why": "translation invariance of Lebesgue measure, also modulo 1"
+    },
+    {
+     "id": "3.24",
+     "why": "product Lebesgue measure on the torus $(0,1]^d$"
+    }
+   ],
+   "parent": "7.6",
+   "index_terms": [
+    {
+     "term": "translation on the torus",
+     "sort": "translation on the torus"
+    },
+    {
+     "term": "rotation of the circle",
+     "sort": "rotation of the circle"
+    },
+    {
+     "term": "doubling map $x\\mapsto 2x \\bmod 1$",
+     "sort": "doubling map"
+    },
+    {
+     "term": "mixing",
+     "sort": "mixing"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "7.9": {
+   "short": "Bernoulli shift is ergodic",
+   "summary": "On the canonical i.i.d. model $(\\R^\\N,\\mathcal E,\\mu_m)$ the left shift preserves $\\mu_m$ and is ergodic: invariant sets are tail events, so Kolmogorov’s 0–1 law applies.",
+   "major": true,
+   "deps": [
+    {
+     "id": "7.3",
+     "why": "measure preservation is the first claim"
+    },
+    {
+     "id": "7.6",
+     "why": "ergodicity is the second claim"
+    },
+    {
+     "id": "7.4",
+     "why": "an invariant $A$ satisfies $A=\\theta^{-n}(A)$ for every $n$"
+    },
+    {
+     "id": "2.17",
+     "why": "canonical model: an i.i.d. sequence with law $m$ exists"
+    },
+    {
+     "id": "2.5",
+     "why": "canonical model: $\\mu_m$ is the image of $\\P$ under $Y=(Y_1,Y_2,\\dots)$"
+    },
+    {
+     "id": "1.7",
+     "why": "the cylindrical $\\sigma$-algebra $\\mathcal E=\\sigma(\\mathcal C)$"
+    },
+    {
+     "id": "1.16",
+     "why": "cylinder sets $\\prod_{j\\le N}(-\\infty,a_j]\\times\\R\\times\\cdots$ form a $\\pi$-system"
+    },
+    {
+     "id": "2.14",
+     "why": "independence and identical distribution factorise $\\mu(A)=\\prod_j m((-\\infty,a_j])=\\mu(\\theta^{-1}A)$"
+    },
+    {
+     "id": "1.19",
+     "why": "uniqueness extends $\\mu(\\theta^{-1}A)=\\mu(A)$ from the $\\pi$-system to $\\mathcal E$"
+    },
+    {
+     "id": "2.1",
+     "why": "measurability of $\\theta$ and of $\\theta^n:(\\R^\\N,\\mathcal T_n)\\to(\\R^\\N,\\mathcal E)$, checked on generators"
+    },
+    {
+     "id": "2.28",
+     "why": "tail $\\sigma$-algebra of the coordinate maps"
+    },
+    {
+     "id": "2.29",
+     "why": "Kolmogorov’s 0–1 law: invariant sets are tail events, so $\\mu(A)\\in\\{0,1\\}$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Bernoulli shift",
+     "sort": "Bernoulli shift"
+    },
+    {
+     "term": "canonical model",
+     "sort": "canonical model"
+    },
+    {
+     "term": "cylinder set",
+     "sort": "cylinder set"
+    },
+    {
+     "term": "cylindrical $\\sigma$-algebra",
+     "sort": "cylindrical sigma-algebra"
+    },
+    {
+     "term": "sequence space $\\R^\\N$",
+     "sort": "sequence space R^N"
+    },
+    {
+     "term": "coordinate projections $\\pi_n$",
+     "sort": "coordinate projections"
+    }
+   ],
+   "figure": "figs/new/7.9.svg",
+   "figure_caption": "The shift discards $x_1$ and moves every coordinate one place to the left. For a cylinder set $A=\\{x_1\\in A_1,\\,x_2\\in A_2\\}$ the preimage $\\theta^{-n}(A)=\\{x_{n+1}\\in A_1,\\,x_{n+2}\\in A_2\\}$ has the same measure $m(A_1)m(A_2)$ by independence and identical distribution, and it involves only coordinates after $n$. Hence invariant sets are tail events, and Kolmogorov’s zero–one law gives ergodicity.",
+   "widget": null
+  },
+  "7.10": {
+   "short": "Birkhoff's ergodic theorem",
+   "summary": "For measure-preserving $\\theta$ on a $\\sigma$-finite space and $f\\in L^1$, the time averages $S_n(f)/n$ converge a.e. to an invariant $\\bar f$ with $\\mu(|\\bar f|)\\le\\mu(|f|)$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "7.3",
+     "why": "$\\theta$ is measure-preserving; it stays so on the invariant set $D$, and $\\mu(|S_n f|)\\le n\\mu(|f|)$"
+    },
+    {
+     "id": "1.20",
+     "why": "$\\sigma$-finiteness: exhaust $D$ by sets $B_j\\uparrow D$ of finite measure"
+    },
+    {
+     "id": "4.1",
+     "why": "$f\\in L^1(\\mu)$, and $\\bar f\\in L^1(\\mu)$"
+    },
+    {
+     "id": "7.4",
+     "why": "the limit $\\bar f$, and $\\liminf$ and $\\limsup$ of $S_n(f)/n$, are invariant"
+    },
+    {
+     "id": "2.2",
+     "why": "$\\liminf$ and $\\limsup$ of the averages are measurable"
+    },
+    {
+     "id": "2.19",
+     "why": "almost-everywhere convergence"
+    },
+    {
+     "id": "7.12",
+     "why": "the maximal ergodic lemma, applied on $D_{a,b}$ to $f-b\\1_B$ and to $a-f$",
+     "forward": true
+    },
+    {
+     "id": "1.14",
+     "why": "countable subadditivity ($\\Delta=\\bigcup_{a<b\\in\\Q}D_{a,b}$ is null) and continuity from below ($\\mu(B_j)\\uparrow\\mu(D)$)"
+    },
+    {
+     "id": "3.10",
+     "why": "Fatou gives $\\mu(|\\bar f|)\\le\\liminf_n\\mu(|S_n(f)/n|)\\le\\mu(|f|)$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Birkhoff's ergodic theorem",
+     "sort": "Birkhoff's ergodic theorem"
+    },
+    {
+     "term": "ergodic averages $S_n(f)/n$",
+     "sort": "ergodic averages"
+    }
+   ],
+   "figure": "figs/new/7.10.svg",
+   "figure_caption": "Running averages $S_n(f)(x)/n$ for $f=\\1_A$, $A=(0,0.3]$, from four starting points each ($n$ on a log scale). Left: the rotation by $\\alpha=(\\sqrt5-1)/2$ is ergodic and every average tends to the space average $\\mu(A)=0.3$. Right: the rotation by $\\tfrac14$ is not ergodic; each orbit is a 4-cycle, the limit $\\bar f(x)\\in\\{\\tfrac14,\\tfrac12\\}$ is an invariant function of $x$, and only its mean $\\mu(\\bar f)$ equals $0.3$.",
+   "widget": "widgets/7.10.js"
+  },
+  "7.11": {
+   "short": "Ergodic ⇒ constant limit",
+   "summary": "Birkhoff’s limit $\\bar f$ is invariant but may differ between invariant pieces of $E$; when $\\theta$ is ergodic it is constant almost everywhere.",
+   "deps": [
+    {
+     "id": "7.10",
+     "why": "the invariant limit $\\bar f$"
+    },
+    {
+     "id": "7.6",
+     "why": "ergodicity"
+    },
+    {
+     "id": "7.7",
+     "why": "invariant functions of an ergodic map are a.e. constant"
+    }
+   ],
+   "parent": "7.10",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "7.12": {
+   "short": "Maximal ergodic lemma",
+   "summary": "For integrable $f$, the integral of $f$ over the set where some partial sum $S_n(f)$ is positive is nonnegative: $\\int_{\\{S^*(f)>0\\}}f\\,d\\mu\\ge0$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.1",
+     "why": "$f\\in L^1(\\mu)$"
+    },
+    {
+     "id": "7.3",
+     "why": "measure preservation: $\\int S_n^*\\circ\\theta\\,d\\mu=\\int S_n^*\\,d\\mu$"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity and monotonicity of the integral; cancelling the finite $\\int S_n^*$"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence: $f\\1_{A_n}\\to f\\1_{\\{S^*>0\\}}$ with $|f\\1_{A_n}|\\le|f|$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "maximal ergodic lemma",
+     "sort": "maximal ergodic lemma"
+    },
+    {
+     "term": "maximal sums $S^*(f)$",
+     "sort": "maximal sums"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "7.13": {
+   "short": "von Neumann's Lᵖ theorem",
+   "summary": "On a finite measure space and for $f\\in L^p$, $1\\le p<\\infty$, Birkhoff’s limit $\\bar f$ lies in $L^p$ and the averages $S_n(f)/n$ converge to it in $L^p$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "7.10",
+     "why": "Birkhoff’s theorem gives the a.e. limits $\\bar f$ and $\\bar f_K$"
+    },
+    {
+     "id": "1.20",
+     "why": "finite measure, $\\mu(E)<\\infty$"
+    },
+    {
+     "id": "4.1",
+     "why": "$L^p$ norms and convergence in $L^p$"
+    },
+    {
+     "id": "7.3",
+     "why": "$\\|f\\circ\\theta^i\\|_p=\\|f\\|_p$ by measure preservation"
+    },
+    {
+     "id": "4.7",
+     "why": "Minkowski: the contraction $\\|S_n(f)/n\\|_p\\le\\|f\\|_p$ and the final three-term estimate"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence: $\\|f-f_K\\|_p\\to0$ as $K\\to\\infty$"
+    },
+    {
+     "id": "4.20",
+     "why": "bounded convergence: $|S_n(f_K)/n|\\le K$, so a.e. convergence gives $L^1$ and $L^p$ convergence"
+    },
+    {
+     "id": "4.6",
+     "why": "Hölder: $L^p(\\mu)\\subset L^1(\\mu)$ when $\\mu$ is finite"
+    },
+    {
+     "id": "3.10",
+     "why": "Fatou: $\\|\\bar f-\\bar f_K\\|_p\\le\\|f-f_K\\|_p$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "von Neumann's $L^p$ ergodic theorem",
+     "sort": "von Neumann's Lp ergodic theorem"
+    },
+    {
+     "term": "contraction estimate (ergodic averages)",
+     "sort": "contraction estimate"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "7.14": {
+   "short": "Strong laws via Birkhoff",
+   "summary": "Both strong laws follow from Birkhoff’s theorem alone: truncate $f(x)=x_1$ at level $K$, identify the constant limits by bounded convergence, then let $K\\to\\infty$.",
+   "deps": [
+    {
+     "id": "7.10",
+     "why": "Birkhoff’s theorem and its $L^1$ bound applied to $f-f_K$"
+    },
+    {
+     "id": "7.9",
+     "why": "the shift on the canonical space is ergodic"
+    },
+    {
+     "id": "7.7",
+     "why": "the limits $\\bar f$, $\\bar f_K$ are constants"
+    },
+    {
+     "id": "7.3",
+     "why": "measure preservation: $\\mu_m(S_n(f_K)/n)=\\mu_m(f_K)$"
+    },
+    {
+     "id": "4.20",
+     "why": "bounded convergence identifies $\\bar f_K=\\mu_m(f_K)$"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence: $\\|f-f_K\\|_1\\to0$ and $\\mu_m(f_K)\\to\\mu_m(f)$"
+    },
+    {
+     "id": "7.16",
+     "why": "the general strong law is then transferred as in its proof",
+     "forward": true
+    }
+   ],
+   "parent": "7.15",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "7.15": {
+   "short": "Strong law, canonical space",
+   "summary": "If $m$ has a finite first moment and mean $\\nu$, then under the product measure $\\mu_m$ almost every sequence satisfies $(x_1+\\dots+x_n)/n\\to\\nu$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "7.9",
+     "why": "the shift on $(\\R^\\N,\\mathcal E,\\mu_m)$ is measure-preserving and ergodic"
+    },
+    {
+     "id": "7.10",
+     "why": "Birkhoff: $S_n(f)/n=(x_1+\\dots+x_n)/n\\to\\bar f$ a.e. for $f(x)=x_1$"
+    },
+    {
+     "id": "7.13",
+     "why": "$L^1$ convergence ($p=1$, $\\mu_m(E)=1$) allows passing to the limit in the integral"
+    },
+    {
+     "id": "7.7",
+     "why": "the invariant limit is a.e. constant under ergodicity"
+    },
+    {
+     "id": "7.3",
+     "why": "measure preservation makes each $\\mu(f\\circ\\theta^k)$ equal to $\\nu$"
+    },
+    {
+     "id": "2.5",
+     "why": "image-measure formula: $x_1$ has law $m$ under $\\mu_m$, so $\\int|f|\\,d\\mu_m=\\int|y|\\,dm$"
+    },
+    {
+     "id": "2.20",
+     "why": "the set of sequences whose averages converge to $\\nu$ is measurable"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "strong law on the canonical space",
+     "sort": "strong law on the canonical space"
+    }
+   ],
+   "figure": "figs/new/7.15.svg",
+   "figure_caption": "On the canonical model a point $x\\in\\R^\\N$ is a whole sequence of independent draws from $m$ (here a fair die, $\\nu=3.5$). With $f(x)=x_1$, Birkhoff’s averages $S_n(f)(x)/n$ are exactly the empirical means $(x_1+\\dots+x_n)/n$; for $\\mu_m$-almost every $x$ they converge to $\\nu$, as the three sample points illustrate (the blue one is the sequence shown on top).",
+   "widget": null
+  },
+  "7.16": {
+   "short": "Strong law of large numbers",
+   "summary": "For i.i.d. integrable $X_n$ with mean $\\nu$, the empirical means $S_n/n$ converge to $\\nu$ almost surely; proved by transporting the canonical-space strong law.",
+   "major": true,
+   "deps": [
+    {
+     "id": "7.15",
+     "why": "the strong law on the canonical space"
+    },
+    {
+     "id": "2.1",
+     "why": "$\\omega\\mapsto(X_1(\\omega),X_2(\\omega),\\dots)$ is measurable (preimages of cylinder sets)"
+    },
+    {
+     "id": "2.5",
+     "why": "the image measure of $\\P$ under $(X_1,X_2,\\dots)$"
+    },
+    {
+     "id": "2.13",
+     "why": "independence gives the product formula on cylinder sets"
+    },
+    {
+     "id": "1.19",
+     "why": "uniqueness on cylinder sets identifies that image measure with $\\mu_m$"
+    },
+    {
+     "id": "2.12",
+     "why": "common law $m$ of the $X_n$"
+    },
+    {
+     "id": "3.3",
+     "why": "$\\E|X_1|<\\infty$ and $\\nu=\\E X_1$"
+    },
+    {
+     "id": "2.18",
+     "why": "almost-sure convergence"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "strong law of large numbers",
+     "sort": "strong law of large numbers"
+    },
+    {
+     "term": "Kolmogorov–Khinchin strong law",
+     "sort": "Kolmogorov-Khinchin strong law"
+    }
+   ],
+   "figure": "figs/new/7.16.svg",
+   "figure_caption": "The strong law is transported from the canonical model: the map $X=(X_1,X_2,\\dots)$ sends $\\P$ to $\\mu_m$, and the event $\\{S_n/n\\to\\nu\\}$ is the preimage of the set $G$ of sequences whose averages converge to $\\nu$, so $\\P(S_n/n\\to\\nu)=\\mu_m(G)=1$.",
+   "widget": "widgets/7.16.js"
+  },
+  "7.17": {
+   "short": "L¹ convergence of Sₙ/n",
+   "summary": "Under the hypotheses of the strong law the empirical mean also converges in $L^1$: $\\E|S_n/n-\\E X_1|\\to0$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "7.16",
+     "why": "same hypotheses: i.i.d. with $\\E|X_1|<\\infty$"
+    },
+    {
+     "id": "7.13",
+     "why": "the $L^1$ ($p=1$) ergodic theorem on the canonical model"
+    },
+    {
+     "id": "7.15",
+     "why": "the limit is the constant $\\nu$"
+    },
+    {
+     "id": "2.5",
+     "why": "image-measure identity transferring $\\E|S_n/n-\\nu|$ to the canonical model"
+    },
+    {
+     "id": "4.1",
+     "why": "convergence in $L^1$"
+    }
+   ],
+   "parent": null,
+   "index_terms": [],
+   "figure": "figs/new/7.17.svg",
+   "figure_caption": "Exact laws of $S_n/n$ for i.i.d. coin tosses with $\\P(X_1=1)=0.3$ (bars of width $1/n$, each histogram scaled to the same height). As $n$ grows the mass gathers at $\\nu=0.3$, and the mean distance $\\E|S_n/n-\\nu|$, computed exactly from the binomial law, decreases to 0: convergence in $L^1$. In general this needs only $\\E|X_1|<\\infty$.",
+   "widget": null
+  },
+  "7.18": {
+   "short": "Necessity of integrability",
+   "summary": "If $\\E|X_1|=\\infty$ for i.i.d. $X_n$, then almost surely $S_n/n$ has no finite limit, because $|X_n|>n$ infinitely often by the second Borel–Cantelli lemma.",
+   "major": false,
+   "deps": [
+    {
+     "id": "1.38",
+     "why": "second Borel–Cantelli: the independent events $\\{|X_n|>n\\}$ with divergent sum occur infinitely often"
+    },
+    {
+     "id": "2.13",
+     "why": "independence of the $X_n$ makes the events $\\{|X_n|>n\\}$ independent"
+    },
+    {
+     "id": "2.12",
+     "why": "identical distribution: $\\P(|X_n|>n)=\\P(|X_1|>n)$"
+    },
+    {
+     "id": "3.5",
+     "why": "tail-integral estimate $\\E Y\\le1+\\sum_n\\P(Y>n)$, integrating $Y\\le\\sum_{n\\ge0}\\1_{\\{Y>n\\}}$ termwise"
+    },
+    {
+     "id": "3.2",
+     "why": "$\\E|X_1|=\\infty$ is the integral of a nonnegative function"
+    },
+    {
+     "id": "2.18",
+     "why": "almost-sure convergence"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "necessity of integrability (strong law)",
+     "sort": "necessity of integrability"
+    },
+    {
+     "term": "tail-integral estimate",
+     "sort": "tail-integral estimate"
+    }
+   ],
+   "figure": "figs/new/7.18.svg",
+   "figure_caption": "A simulated i.i.d. standard Cauchy sample, for which $\\E|X_1|=\\infty$. Since $\\P(|X_1|>n)\\approx2/(\\pi n)$ is not summable, the second Borel–Cantelli lemma makes $|X_n|>n$ happen infinitely often (red spikes, here at $n=1,31,129,575,1417$). At each such time $S_n/n$ moves by roughly $X_n/n$, of modulus more than 1, so it cannot converge.",
+   "widget": null
+  },
+  "7.19": {
+   "short": "Remarks on strong laws",
+   "summary": "Integrability is necessary; the CLT and the iterated logarithm describe fluctuations; heavy tails lead to stable limits; strong laws extend to non-i.i.d., stationary and Banach-valued sequences.",
+   "deps": [
+    {
+     "id": "7.16",
+     "why": "the strong law being discussed"
+    },
+    {
+     "id": "7.18",
+     "why": "item 1: necessity of $\\E|X_1|<\\infty$"
+    },
+    {
+     "id": "6.9",
+     "why": "item 2: the central limit theorem gives the $1/\\sqrt n$ fluctuations"
+    },
+    {
+     "id": "6.10",
+     "why": "item 2: the law of the iterated logarithm described there"
+    },
+    {
+     "id": "2.21",
+     "why": "item 3: convergence in distribution to an $\\alpha$-stable law"
+    },
+    {
+     "id": "4.9",
+     "why": "item 5: Banach-space-valued variables"
+    }
+   ],
+   "parent": "7.16",
+   "index_terms": [
+    {
+     "term": "$\\alpha$-stable law",
+     "sort": "alpha-stable law"
+    },
+    {
+     "term": "generalised central limit theorem",
+     "sort": "generalised central limit theorem"
+    },
+    {
+     "term": "stationary sequence",
+     "sort": "stationary sequence"
+    },
+    {
+     "term": "Bochner expectation",
+     "sort": "Bochner expectation"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  }
+ },
+ "prose": {
+  "p83": "after:7.1",
+  "p84": "after:7.3",
+  "p90": "after:7.12"
+ },
+ "figures": {
+  "F24": "7.12"
+ },
+ "issues": [
+  "MISSING ITEMS: 7.1 (Definition: dynamical system) and 7.2 (Example: Boltzmann's ergodic hypothesis, which owns F30) are in units.json but absent from agents/in/ch7.md and agents/catalog.md: they come before the first \\subsection of chapter 7 (sub = None), and make_agent_inputs.py only prints sub=None nodes inside unnumbered subsections. They are the only nodes affected (163 nodes in units.json, 161 in the catalog). ch7.json includes entries for both, and 7.2, 7.3 and 7.4 depend on 7.1, so validate dep ids against units.json rather than catalog.md.",
+  "PROSE p83 (default: chapter intro) is the paragraph right after Definition 7.1 in the source and starts 'Write θ^n for the n-fold composition of θ': it presupposes θ from 7.1, so it is moved to after:7.1 (it also defines orbits). If 7.1 is not rendered, keep it as the chapter-intro card instead.",
+  "PROSE p84 ('In this case, ... ∫ f∘θ dμ = ∫ f dμ') comments on measure preservation; it is moved from lead:7.4 to after:7.3.",
+  "PROSE p90 + FIGURE F24 ('The intuition behind the maximal ergodic lemma') sit after the proof of Lemma 7.12 and before the proof of Theorem 7.10 in the source. The parser attached them to 7.10 because the Birkhoff proof follows, so they are moved to after:7.12 and F24 → 7.12. In tex order the item just before p90 is 7.12, and the prose ids stay monotone (p89 and p90 are both after 7.12).",
+  "PROSE p89 is an empty block (whitespace left by the commented-out TikZ picture after Lemma 7.12, tex 5684–5736) and can be dropped.",
+  "The proof of Birkhoff's theorem (7.10) comes after Lemma 7.12, which it uses, so the dependency 7.10 → 7.12 is marked forward. S_n(f) is defined in prose p87 (lead of 7.10) but also used by 7.12, and no edge can express that.",
+  "'Possible further topics if time allows (without proof)' (tex 6203–6263: Lebesgue differentiation, Radon–Nikodym, Lebesgue decomposition, metrisation of weak convergence) comes after the first \\end{document} (line 6200; a second \\end{document} is at 6266). It is not in the compiled PDF (75 pages) or in units.json, so there is nothing to attach. Add a text node by hand if that section is wanted on the site.",
+  "MATH (suggestion, not an error): Remark 7.14 says the strong laws avoid the non-examinable Theorem 7.13, but Corollary 7.17 (L^1 convergence) still uses 7.13 with p = 1. An examinable route: {S_n/n} is uniformly integrable when X_1 ∈ L^1, because E[|S_n/n|1_A] ≤ I_{X_1}(P(A)) by identical distribution, so Theorem 4.26 together with Theorem 7.16 gives the L^1 convergence.",
+  "MATH (nitpick): in the proof of 7.9, the sets ∏_{j≤N}(-∞,a_j]×R×··· form a π-system in the sense of Definition 1.16 only after ∅ is added (1.16 requires ∅ ∈ A). This is harmless for the uniqueness theorem.",
+  "NOTATION: the chapter intro p83 averages over k = 1..N, (1/N)Σ_{k=1}^N 1_A∘θ^k, while S_n(f) and Example 7.2/F30 use k = 0..n−1. The limit is the same, but the indexing differs.",
+  "The 'bounded convergence' invoked in the proofs of 7.13 and 7.14 is cited as Theorem 4.20, combined with a.e. ⇒ in-measure on a finite space; Theorem 3.11 with the constant K as dominating function would serve equally well. The continuity from below used in Birkhoff's proof (μ(B_j) ↑ μ(D)) has no numbered item, so it is cited via Remark 1.14 (properties of measures).",
+  "WIDGETS: widgets/7.10.js iterates the doubling map on random binary digits (53 bits kept exactly), because floating-point 2x mod 1 collapses to 0 after about 53 steps. widgets/7.16.js includes a Cauchy option that illustrates Proposition 7.18."
+ ]
+}

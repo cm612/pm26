@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="700" height="330">
+<rect x="0" y="0" width="700" height="330" fill="#ffffff"/>
+<rect x="40" y="62" width="210" height="210" fill="#fafafc" stroke="#1d1d1f" stroke-width="1.6"/>
+<text x="48" y="84" font-size="16" fill="#1d1d1f">Ω = [0,1]<tspan dy="-6.4" font-size="11.5">2</tspan></text>
+<path d="M200.9,178.0 L201.2,180.4 L201.3,182.8 L201.3,185.3 L201.1,187.7 L200.7,190.1 L200.1,192.5 L199.5,194.8 L198.6,197.1 L197.7,199.3 L196.6,201.5 L195.4,203.6 L194.0,205.6 L192.6,207.6 L191.1,209.4 L189.5,211.2 L187.8,212.8 L186.0,214.4 L184.2,215.9 L182.3,217.3 L180.5,218.7 L178.5,219.9 L176.6,221.0 L174.6,222.1 L172.6,223.1 L170.6,224.0 L168.6,224.9 L166.6,225.7 L164.6,226.4 L162.6,227.0 L160.7,227.7 L158.7,228.2 L156.7,228.7 L154.8,229.2 L152.8,229.6 L150.9,230.0 L149.0,230.3 L147.1,230.6 L145.2,230.8 L143.3,231.0 L141.4,231.2 L139.5,231.3 L137.6,231.3 L135.7,231.3 L133.9,231.3 L132.0,231.2 L130.1,231.1 L128.3,230.9 L126.5,230.6 L124.6,230.3 L122.8,229.9 L121.1,229.5 L119.3,229.0 L117.5,228.5 L115.8,227.8 L114.1,227.2 L112.4,226.4 L110.8,225.7 L109.2,224.8 L107.6,223.9 L106.0,223.0 L104.5,222.0 L103.0,220.9 L101.6,219.9 L100.2,218.7 L98.8,217.6 L97.5,216.4 L96.1,215.1 L94.9,213.9 L93.6,212.6 L92.4,211.3 L91.2,209.9 L90.0,208.5 L88.8,207.1 L87.7,205.7 L86.5,204.3 L85.4,202.8 L84.3,201.3 L83.2,199.7 L82.1,198.2 L81.0,196.6 L80.0,194.9 L78.9,193.2 L77.9,191.5 L76.9,189.7 L75.9,187.9 L74.9,186.0 L74.0,184.1 L73.1,182.1 L72.3,180.1 L71.5,178.0 L70.8,175.9 L70.1,173.7 L69.5,171.4 L69.0,169.1 L68.6,166.8 L68.3,164.5 L68.1,162.1 L68.0,159.7 L68.1,157.2 L68.2,154.8 L68.6,152.4 L69.0,149.9 L69.6,147.6 L70.3,145.2 L71.2,142.9 L72.2,140.6 L73.4,138.5 L74.7,136.4 L76.2,134.4 L77.8,132.5 L79.5,130.7 L81.3,129.0 L83.3,127.5 L85.3,126.1 L87.4,124.9 L89.7,123.8 L92.0,122.9 L94.3,122.1 L96.7,121.5 L99.1,121.0 L101.6,120.7 L104.0,120.6 L106.4,120.6 L108.9,120.7 L111.3,121.0 L113.6,121.4 L115.9,121.9 L118.2,122.5 L120.4,123.2 L122.5,124.0 L124.5,124.8 L126.5,125.7 L128.4,126.7 L130.2,127.7 L132.0,128.7 L133.7,129.7 L135.3,130.7 L136.9,131.6 L138.4,132.6 L139.8,133.5 L141.3,134.4 L142.7,135.3 L144.0,136.1 L145.4,136.8 L146.7,137.5 L148.1,138.2 L149.5,138.8 L150.9,139.3 L152.3,139.8 L153.8,140.3 L155.3,140.8 L156.8,141.2 L158.4,141.7 L160.0,142.1 L161.7,142.5 L163.5,143.0 L165.3,143.5 L167.2,144.1 L169.0,144.6 L171.0,145.3 L172.9,146.0 L174.9,146.8 L176.9,147.7 L178.9,148.7 L180.8,149.8 L182.8,151.0 L184.7,152.3 L186.5,153.7 L188.3,155.2 L190.1,156.9 L191.7,158.6 L193.3,160.4 L194.7,162.4 L196.0,164.4 L197.2,166.5 L198.3,168.7 L199.2,170.9 L199.9,173.3 L200.5,175.6 Z" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.8"/>
+<text x="114" y="174" font-size="17" text-anchor="middle" fill="#1f4fbf"><tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℱ</tspan></text>
+<circle cx="152" cy="208" r="4" fill="#b3261e"/>
+<text x="160" y="224" font-size="16" fill="#b3261e"><tspan font-style="italic">ω</tspan></text>
+<circle cx="218" cy="102" r="4" fill="#6b6b6b"/>
+<text x="226" y="118" font-size="16" fill="#6b6b6b"><tspan font-style="italic">ω</tspan>′</text>
+<text x="145" y="298" font-size="14" text-anchor="middle" fill="#1d1d1f">throw a dart uniformly: <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℙ</tspan>(<tspan font-style="italic">A</tspan>) = area of <tspan font-style="italic">A</tspan></text>
+<text x="145" y="318" font-size="14" text-anchor="middle" fill="#6b6b6b">the event <tspan font-style="italic">A</tspan> occurs for <tspan font-style="italic">ω</tspan>, not for <tspan font-style="italic">ω</tspan>′</text>
+<text x="145" y="34" font-size="16" text-anchor="middle" fill="#7b2d8e">a probability space (Ω, <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℱ</tspan>, <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℙ</tspan>)</text>
+<text x="330" y="50" font-size="15" fill="#7b2d8e">measure theory</text>
+<text x="524" y="50" font-size="15" fill="#7b2d8e">probability</text>
+<line x1="330" y1="60" x2="686" y2="60" stroke="#6b6b6b" stroke-width="1"/>
+<text x="330" y="86" font-size="15" fill="#1d1d1f">set <tspan font-style="italic">E</tspan></text>
+<text x="524" y="86" font-size="15" fill="#1d1d1f">sample space Ω</text>
+<text x="506" y="86" font-size="16" text-anchor="middle" fill="#6b6b6b">⟷</text>
+<text x="330" y="116" font-size="15" fill="#1d1d1f">point <tspan font-style="italic">x</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-style="italic">E</tspan></text>
+<text x="524" y="116" font-size="15" fill="#1d1d1f">outcome <tspan font-style="italic">ω</tspan></text>
+<text x="506" y="116" font-size="16" text-anchor="middle" fill="#6b6b6b">⟷</text>
+<text x="330" y="146" font-size="15" fill="#1d1d1f"><tspan font-style="italic">σ</tspan>-algebra <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℰ</tspan></text>
+<text x="524" y="146" font-size="15" fill="#1d1d1f">events <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℱ</tspan></text>
+<text x="506" y="146" font-size="16" text-anchor="middle" fill="#6b6b6b">⟷</text>
+<text x="330" y="176" font-size="15" fill="#1d1d1f">measurable set</text>
+<text x="524" y="176" font-size="15" fill="#1d1d1f">event</text>
+<text x="506" y="176" font-size="16" text-anchor="middle" fill="#6b6b6b">⟷</text>
+<text x="330" y="206" font-size="15" fill="#1d1d1f">measure, <tspan font-style="italic">μ</tspan>(<tspan font-style="italic">E</tspan>) = 1</text>
+<text x="524" y="206" font-size="15" fill="#1d1d1f">probability <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℙ</tspan></text>
+<text x="506" y="206" font-size="16" text-anchor="middle" fill="#6b6b6b">⟷</text>
+<text x="330" y="236" font-size="15" fill="#1d1d1f">disjoint sets</text>
+<text x="524" y="236" font-size="15" fill="#1d1d1f">exclusive events</text>
+<text x="506" y="236" font-size="16" text-anchor="middle" fill="#6b6b6b">⟷</text>
+<text x="330" y="266" font-size="15" fill="#1d1d1f">countable additivity</text>
+<text x="524" y="266" font-size="15" fill="#1d1d1f">Kolmogorov’s 3rd axiom</text>
+<text x="506" y="266" font-size="16" text-anchor="middle" fill="#6b6b6b">⟷</text>
+</svg>

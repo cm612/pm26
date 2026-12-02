@@ -1,0 +1,1093 @@
+{
+ "chapter": 1,
+ "nodes": {
+  "1.1": {
+   "short": "σ-algebra",
+   "summary": "A family $\\mathcal E$ of subsets of $E$ that contains $\\varnothing$ and is closed under complements and countable unions; $(E,\\mathcal E)$ is then a measurable space.",
+   "deps": [],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "$\\sigma$-algebra",
+     "sort": "sigma-algebra"
+    },
+    {
+     "term": "measurable space",
+     "sort": "measurable space"
+    },
+    {
+     "term": "measurable set",
+     "sort": "measurable set"
+    },
+    {
+     "term": "power set $\\mathcal P(E)$",
+     "sort": "power set"
+    }
+   ],
+   "figure": "figs/new/1.1.svg",
+   "figure_caption": "Cutting $E$ into three pieces $A,B,C$ generates a $\\sigma$-algebra with $2^3=8$ members. Each column pairs a set with its complement, and unions of members, such as $A\\cup B=C^c$, stay in the family.",
+   "widget": null
+  },
+  "1.2": {
+   "short": "Example: extreme σ-algebras",
+   "summary": "$\\{\\varnothing,E\\}$ and $\\mathcal P(E)$ are the smallest and the largest $\\sigma$-algebras on $E$; those used in practice lie in between.",
+   "deps": [
+    {
+     "id": "1.1",
+     "why": "check the three axioms for both families"
+    }
+   ],
+   "parent": "1.1",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.3": {
+   "short": "Closure under ∩ and ∖",
+   "summary": "By De Morgan, $\\bigcap_n A_n=(\\bigcup_n A_n^c)^c$: a $\\sigma$-algebra is also closed under countable intersections and differences $B\\setminus A=B\\cap A^c$.",
+   "deps": [
+    {
+     "id": "1.1",
+     "why": "combine complements and countable unions"
+    }
+   ],
+   "parent": "1.1",
+   "index_terms": [
+    {
+     "term": "De Morgan's identity",
+     "sort": "De Morgan's identity"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.4": {
+   "short": "Measure",
+   "summary": "A map $\\mu:\\mathcal E\\to[0,\\infty]$ with $\\mu(\\varnothing)=0$ and $\\mu(\\bigcup_n A_n)=\\sum_n\\mu(A_n)$ for disjoint $A_n$; $(E,\\mathcal E,\\mu)$ is a measure space.",
+   "deps": [
+    {
+     "id": "1.1",
+     "why": "defined on the measurable sets of (E, ℰ)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "measure",
+     "sort": "measure"
+    },
+    {
+     "term": "countable additivity",
+     "sort": "countable additivity"
+    },
+    {
+     "term": "$\\sigma$-additivity",
+     "sort": "sigma-additivity"
+    },
+    {
+     "term": "measure space",
+     "sort": "measure space"
+    }
+   ],
+   "figure": "figs/new/1.4.svg",
+   "figure_caption": "Countable additivity at work: the unit square, with $\\mu$ = area, is cut into disjoint pieces of area $\\tfrac12,\\tfrac14,\\tfrac18,\\dots$; stacking their masses, the partial sums $\\tfrac12,\\tfrac34,\\tfrac78,\\dots$ climb to the area $1$ of the union.",
+   "widget": null
+  },
+  "1.5": {
+   "short": "Arithmetic in [0, ∞]",
+   "summary": "Conventions in $[0,\\infty]$: $\\infty+x=\\infty$, and a series of nonnegative terms equals $\\infty$ when some term is infinite or the partial sums diverge.",
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "measures take values in [0, ∞]"
+    }
+   ],
+   "parent": "1.4",
+   "index_terms": [
+    {
+     "term": "extended nonnegative numbers $[0,\\infty]$",
+     "sort": "extended nonnegative numbers"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.6": {
+   "short": "Measures on countable sets",
+   "summary": "On a countable set with $\\sigma$-algebra $\\mathcal P(E)$, measures correspond to mass functions $m(x)=\\mu(\\{x\\})$, through $\\mu(A)=\\sum_{x\\in A}m(x)$.",
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "countable additivity over the singletons of A"
+    },
+    {
+     "id": "1.2",
+     "why": "uses the σ-algebra 𝒫(E)"
+    }
+   ],
+   "parent": "1.4",
+   "index_terms": [
+    {
+     "term": "mass function",
+     "sort": "mass function"
+    }
+   ],
+   "figure": "figs/new/1.6.svg",
+   "figure_caption": "A measure on a countable set is a list of point masses: with $m(x)=2^{-(x+1)}$ on $\\{0,1,2,\\dots\\}$, the even numbers carry $\\mu(A)=\\tfrac12+\\tfrac18+\\tfrac1{32}+\\dots=\\tfrac23$.",
+   "widget": null
+  },
+  "1.7": {
+   "short": "Generated σ-algebra",
+   "summary": "$\\sigma(\\mathcal A)$ is the intersection of all $\\sigma$-algebras containing $\\mathcal A$, that is, the smallest $\\sigma$-algebra containing $\\mathcal A$.",
+   "deps": [
+    {
+     "id": "1.1",
+     "why": "intersection of σ-algebras containing 𝒜"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "generated $\\sigma$-algebra $\\sigma(\\mathcal A)$",
+     "sort": "generated sigma-algebra"
+    }
+   ],
+   "figure": "figs/new/1.7.svg",
+   "figure_caption": "On $E=\\{1,2,3,4\\}$ with $\\mathcal A=\\{\\{1,2\\}\\}$, two $\\sigma$-algebras containing $\\mathcal A$ already have only $\\varnothing,\\{1,2\\},\\{3,4\\},E$ in common, and these four sets form $\\sigma(\\mathcal A)$: every $\\sigma$-algebra containing $\\mathcal A$ contains them.",
+   "widget": null
+  },
+  "1.8": {
+   "short": "σ(A) is the least σ-algebra",
+   "summary": "Any intersection of $\\sigma$-algebras is a $\\sigma$-algebra, so $\\sigma(\\mathcal A)$ is a $\\sigma$-algebra, contained in every $\\sigma$-algebra that contains $\\mathcal A$.",
+   "deps": [
+    {
+     "id": "1.7",
+     "why": "the definition of σ(𝒜)"
+    },
+    {
+     "id": "1.1",
+     "why": "check the axioms for an intersection"
+    }
+   ],
+   "parent": "1.7",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.9": {
+   "short": "Rings and algebras of sets",
+   "summary": "A ring contains $\\varnothing$ and is closed under $A\\cup B$ and $B\\setminus A$; an algebra contains $\\varnothing$ and is closed under unions and complements.",
+   "deps": [],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "ring of sets",
+     "sort": "ring of sets"
+    },
+    {
+     "term": "algebra of sets",
+     "sort": "algebra of sets"
+    }
+   ],
+   "figure": "figs/new/1.9.svg",
+   "figure_caption": "Finite unions of half-open intervals $(a,b]$, the ring used to build Lebesgue measure: unions, differences and intersections of such sets are again finite unions of intervals. It is not an algebra, since complements are unbounded.",
+   "widget": null
+  },
+  "1.10": {
+   "short": "Example: ring of boxes in ℝᵈ",
+   "summary": "Finite unions of bounded half-open boxes $\\prod_{i=1}^d[a_i,b_i)$ form a ring in $\\R^d$: the difference of two boxes splits into finitely many disjoint boxes.",
+   "deps": [
+    {
+     "id": "1.9",
+     "why": "verify the ring axioms"
+    }
+   ],
+   "parent": "1.9",
+   "index_terms": [
+    {
+     "term": "half-open box",
+     "sort": "half-open box"
+    }
+   ],
+   "figure": "figs/new/1.10.svg",
+   "figure_caption": "In $\\R^2$, removing a box $A$ from a box $B$ leaves at most four disjoint boxes, and $A\\cup B=A\\sqcup(B\\setminus A)$. With half-open boxes (solid edges belong to the box, dashed ones do not) the pieces fit together without overlaps.",
+   "widget": null
+  },
+  "1.11": {
+   "short": "Rings: closure under ∩, △",
+   "summary": "A ring is closed under symmetric differences and intersections; every algebra is a ring, but a ring need not contain $E$.",
+   "deps": [
+    {
+     "id": "1.9",
+     "why": "combine ∪ and ∖ (and complements, for an algebra)"
+    }
+   ],
+   "parent": "1.9",
+   "index_terms": [
+    {
+     "term": "symmetric difference $A\\mathbin\\triangle B$",
+     "sort": "symmetric difference"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.12": {
+   "short": "Disjointification",
+   "summary": "With $\\widetilde A_n=A_1\\cup\\dots\\cup A_n$, the sets $B_n=\\widetilde A_n\\setminus\\widetilde A_{n-1}$ are disjoint ring members with the same union as the $A_n$.",
+   "deps": [
+    {
+     "id": "1.9",
+     "why": "each Bₙ is a difference of finite unions"
+    },
+    {
+     "id": "1.1",
+     "why": "in a σ-algebra the countable union is a member"
+    }
+   ],
+   "parent": "1.9",
+   "index_terms": [
+    {
+     "term": "disjointification",
+     "sort": "disjointification"
+    }
+   ],
+   "figure": "figs/new/1.12.svg",
+   "figure_caption": "Each $A_n$ keeps only its new part $B_n=A_n\\setminus(A_1\\cup\\dots\\cup A_{n-1})$: painting the sets in order, later ones are hidden behind earlier ones. The pieces are disjoint, stay in the ring, and have the same union.",
+   "widget": null
+  },
+  "1.13": {
+   "short": "Set functions",
+   "summary": "A map $\\mu:\\mathcal A\\to[0,\\infty]$ with $\\mu(\\varnothing)=0$ on a class $\\mathcal A\\ni\\varnothing$; it may be increasing, additive, countably additive or countably subadditive.",
+   "deps": [],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "set function",
+     "sort": "set function"
+    },
+    {
+     "term": "set function, increasing",
+     "sort": "set function, increasing"
+    },
+    {
+     "term": "set function, additive",
+     "sort": "set function, additive"
+    },
+    {
+     "term": "set function, countably additive",
+     "sort": "set function, countably additive"
+    },
+    {
+     "term": "set function, countably subadditive",
+     "sort": "set function, countably subadditive"
+    }
+   ],
+   "figure": "figs/new/1.13.svg",
+   "figure_caption": "The four properties of a set function: monotone under inclusion, additive on disjoint pairs, countably additive on disjoint sequences, and countably subadditive in general, where overlaps are counted more than once in $\\sum_n\\mu(A_n)$.",
+   "widget": null
+  },
+  "1.14": {
+   "short": "Consequences of additivity",
+   "summary": "A countably additive set function on a ring is additive, increasing and countably subadditive, by disjointification; on a $\\sigma$-algebra it is exactly a measure.",
+   "deps": [
+    {
+     "id": "1.13",
+     "why": "the four properties"
+    },
+    {
+     "id": "1.12",
+     "why": "disjointification"
+    },
+    {
+     "id": "1.9",
+     "why": "set functions on a ring"
+    },
+    {
+     "id": "1.4",
+     "why": "a measure is a countably additive set function on a σ-algebra"
+    }
+   ],
+   "parent": "1.13",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.15": {
+   "short": "Carathéodory extension",
+   "summary": "A countably additive set function $\\mu$ on a ring $\\mathcal A$ extends to a measure on $\\sigma(\\mathcal A)$: the outer measure $\\mu^*$, restricted to $\\sigma(\\mathcal A)$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.9",
+     "why": "the ring 𝒜 and the algebra ℳ"
+    },
+    {
+     "id": "1.13",
+     "why": "countably additive set function on 𝒜"
+    },
+    {
+     "id": "1.7",
+     "why": "the target σ-algebra σ(𝒜)"
+    },
+    {
+     "id": "1.4",
+     "why": "μ* is a measure on ℳ"
+    },
+    {
+     "id": "1.1",
+     "why": "ℳ satisfies the σ-algebra axioms"
+    },
+    {
+     "id": "1.11",
+     "why": "A ∩ Aₙ stays in the ring (steps 2–3)"
+    },
+    {
+     "id": "1.14",
+     "why": "monotonicity and countable subadditivity of μ on the ring (step 2)"
+    },
+    {
+     "id": "1.12",
+     "why": "disjointification reduces step 5 to disjoint unions"
+    },
+    {
+     "id": "1.8",
+     "why": "σ(𝒜) ⊆ ℳ is a σ-algebra, so μ* restricts to a measure"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Carathéodory's extension theorem",
+     "sort": "Caratheodory's extension theorem"
+    },
+    {
+     "term": "outer measure $\\mu^*$",
+     "sort": "outer measure"
+    },
+    {
+     "term": "$\\mu^*$-measurable set",
+     "sort": "mu*-measurable set"
+    }
+   ],
+   "figure": "figs/new/1.15.svg",
+   "figure_caption": "(1) The outer measure covers $B$ by countably many ring sets and takes the cheapest total mass. (2) $A$ is $\\mu^*$-measurable when cutting any test set $B$ along $A$ loses no outer measure. (3) These sets form a $\\sigma$-algebra $\\mathcal M\\supseteq\\sigma(\\mathcal A)$ on which $\\mu^*$ is a measure equal to $\\mu$ on $\\mathcal A$.",
+   "widget": null
+  },
+  "1.16": {
+   "short": "π-systems and d-systems",
+   "summary": "A $\\pi$-system contains $\\varnothing$ and is closed under intersections; a $d$-system contains $E$ and is closed under differences $B\\setminus A$ with $A\\subseteq B$ and under increasing unions.",
+   "deps": [],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "$\\pi$-system",
+     "sort": "pi-system"
+    },
+    {
+     "term": "$d$-system",
+     "sort": "d-system"
+    }
+   ],
+   "figure": "figs/new/1.16.svg",
+   "figure_caption": "Left: intervals $(a,b]$, together with $\\varnothing$, form a $\\pi$-system, since two intervals meet in an interval. Right: the three closure rules of a $d$-system. A $d$-system need not be closed under intersections; adding this is exactly what makes it a $\\sigma$-algebra.",
+   "widget": null
+  },
+  "1.17": {
+   "short": "σ-algebra ⇔ π- and d-system",
+   "summary": "A collection is a $\\sigma$-algebra iff it is both a $\\pi$-system and a $d$-system; in a $d$-system, increasing unions may be replaced by countable disjoint unions.",
+   "deps": [
+    {
+     "id": "1.16",
+     "why": "the two kinds of systems"
+    },
+    {
+     "id": "1.1",
+     "why": "the σ-algebra axioms"
+    },
+    {
+     "id": "1.12",
+     "why": "disjointification for the disjoint-union variant"
+    }
+   ],
+   "parent": "1.16",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.18": {
+   "short": "Dynkin's lemma",
+   "summary": "If $\\mathcal A$ is a $\\pi$-system, then every $d$-system containing $\\mathcal A$ also contains $\\sigma(\\mathcal A)$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.16",
+     "why": "π-systems and d-systems"
+    },
+    {
+     "id": "1.17",
+     "why": "a π-system that is also a d-system is a σ-algebra"
+    },
+    {
+     "id": "1.7",
+     "why": "σ(𝒜) lies in every σ-algebra containing 𝒜"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Dynkin's lemma",
+     "sort": "Dynkin's lemma"
+    }
+   ],
+   "figure": "figs/new/1.18.svg",
+   "figure_caption": "The smallest $d$-system $\\mathcal D_0\\supseteq\\mathcal A$ is closed under intersections, shown in two bootstrapping steps (intersect with members of $\\mathcal A$, then with members of $\\mathcal D_0$). So it is a $\\sigma$-algebra, and $\\sigma(\\mathcal A)\\subseteq\\mathcal D_0\\subseteq\\mathcal D$.",
+   "widget": null
+  },
+  "1.19": {
+   "short": "Uniqueness of extension",
+   "summary": "Two measures with equal finite total mass that agree on a $\\pi$-system generating $\\mathcal E$ agree on all of $\\mathcal E$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "additivity: μᵢ(B∖A) = μᵢ(B) − μᵢ(A) when finite"
+    },
+    {
+     "id": "1.16",
+     "why": "π-system hypothesis; the good sets form a d-system"
+    },
+    {
+     "id": "1.17",
+     "why": "d-system check through disjoint unions"
+    },
+    {
+     "id": "1.18",
+     "why": "Dynkin's lemma"
+    },
+    {
+     "id": "1.7",
+     "why": "𝒜 generates ℰ"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "uniqueness of extension",
+     "sort": "uniqueness of extension"
+    }
+   ],
+   "figure": "figs/new/1.19.svg",
+   "figure_caption": "Top: the sets on which $\\mu_1=\\mu_2$ form a $d$-system containing $\\mathcal A$, and Dynkin's lemma does the rest. Bottom: both hypotheses matter. Agreement on $\\{1,2\\}$ and $\\{2,3\\}$ (not a $\\pi$-system), or on the half-lines $[n,\\infty)$ with infinite mass, does not force equality.",
+   "widget": null
+  },
+  "1.20": {
+   "short": "Finite and σ-finite measures",
+   "summary": "$\\mu$ is finite if $\\mu(E)<\\infty$, and $\\sigma$-finite if $E=\\bigcup_n E_n$ for some $E_n\\in\\mathcal E$ with $\\mu(E_n)<\\infty$.",
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "a property of a measure"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "finite measure",
+     "sort": "finite measure"
+    },
+    {
+     "term": "$\\sigma$-finite measure",
+     "sort": "sigma-finite measure"
+    }
+   ],
+   "figure": "figs/new/1.20.svg",
+   "figure_caption": "A probability law is finite. Lebesgue measure has infinite total mass but is $\\sigma$-finite: $\\R=\\bigsqcup_{n\\in\\Z}(n,n+1]$ with pieces of length $1$. Counting measure on $\\R$ is not $\\sigma$-finite, since its sets of finite measure are finite.",
+   "widget": null
+  },
+  "1.21": {
+   "short": "Uniqueness: σ-finite case",
+   "summary": "Restricting to pieces of finite measure extends the uniqueness argument from finite to $\\sigma$-finite measures; this is done explicitly for Lebesgue measure.",
+   "deps": [
+    {
+     "id": "1.19",
+     "why": "the finite case"
+    },
+    {
+     "id": "1.20",
+     "why": "σ-finite measures"
+    }
+   ],
+   "parent": "1.19",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.22": {
+   "short": "Borel σ-algebra and measure",
+   "summary": "The Borel $\\sigma$-algebra $\\B(E)$ is generated by the open sets of a topological space $E$; a measure on it is a Borel measure. We write $\\B=\\B(\\R)$.",
+   "deps": [
+    {
+     "id": "1.7",
+     "why": "generated by the open sets"
+    },
+    {
+     "id": "1.4",
+     "why": "a Borel measure is a measure on ℬ(E)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Borel $\\sigma$-algebra $\\B(E)$",
+     "sort": "Borel sigma-algebra"
+    },
+    {
+     "term": "Borel set",
+     "sort": "Borel set"
+    },
+    {
+     "term": "Borel measure",
+     "sort": "Borel measure"
+    }
+   ],
+   "figure": "figs/new/1.22.svg",
+   "figure_caption": "Closing the open sets under complements and countable unions and intersections produces closed sets, points, the countable set $\\Q$, the irrationals and the Cantor set: all are Borel.",
+   "widget": null
+  },
+  "1.23": {
+   "short": "Radon measures, regularity",
+   "summary": "A Borel measure on $\\R^d$ that is finite on compact sets, a Radon measure, is approximated from inside by compact sets and from outside by open sets.",
+   "deps": [
+    {
+     "id": "1.22",
+     "why": "Borel measures on ℝᵈ"
+    }
+   ],
+   "parent": "1.22",
+   "index_terms": [
+    {
+     "term": "Radon measure",
+     "sort": "Radon measure"
+    },
+    {
+     "term": "regularity (inner and outer)",
+     "sort": "regularity"
+    }
+   ],
+   "figure": "figs/new/1.23.svg",
+   "figure_caption": "A Radon measure squeezes every Borel set $A$: compact sets $K\\subseteq A$ have $\\mu(K)$ as close to $\\mu(A)$ as we like, and so do open sets $U\\supseteq A$.",
+   "widget": null
+  },
+  "1.24": {
+   "short": "Lebesgue measure on ℝ",
+   "summary": "There is a unique Borel measure $\\mu$ on $\\R$ with $\\mu((a,b])=b-a$: length is countably additive on finite unions of intervals, so Carathéodory extends it.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.22",
+     "why": "a Borel measure on ℝ"
+    },
+    {
+     "id": "1.15",
+     "why": "existence: extend length from the ring"
+    },
+    {
+     "id": "1.19",
+     "why": "uniqueness for the finite pieces μₙ, λₙ"
+    },
+    {
+     "id": "1.9",
+     "why": "finite unions of intervals (a,b] form a ring"
+    },
+    {
+     "id": "1.16",
+     "why": "the ring is a generating π-system"
+    },
+    {
+     "id": "1.7",
+     "why": "σ(𝒜) = ℬ"
+    },
+    {
+     "id": "1.13",
+     "why": "length is a finitely, then countably, additive set function"
+    },
+    {
+     "id": "1.14",
+     "why": "finite subadditivity on the ring"
+    },
+    {
+     "id": "1.20",
+     "why": "localisation to the finite measures μ(· ∩ (n, n+1])"
+    },
+    {
+     "id": "1.4",
+     "why": "countable additivity over the pieces (n, n+1]"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Lebesgue measure",
+     "sort": "Lebesgue measure"
+    }
+   ],
+   "figure": "figs/new/1.24.svg",
+   "figure_caption": "(1) Length is defined on the ring of finite unions of intervals $(a,b]$. (2) The key step: if $B_n\\downarrow$ in the ring with $\\mu(B_n)\\ge2\\eps$, shrinking each $B_n$ to a compact $\\overline C_n$ keeps every $K_n=\\overline C_1\\cap\\dots\\cap\\overline C_n$ nonempty, so $\\bigcap_nB_n\\ne\\varnothing$; this gives countable additivity. (3) Extension and uniqueness.",
+   "widget": null
+  },
+  "1.25": {
+   "short": "Lebesgue null sets",
+   "summary": "Points and countable sets have Lebesgue measure zero, so $\\mu((a,b))=\\mu((a,b])$; uncountable null sets such as the Cantor set also exist.",
+   "deps": [
+    {
+     "id": "1.24",
+     "why": "Lebesgue measure of intervals"
+    },
+    {
+     "id": "1.4",
+     "why": "countable additivity over the points of a countable set"
+    }
+   ],
+   "parent": "1.24",
+   "index_terms": [
+    {
+     "term": "null set",
+     "sort": "null set"
+    },
+    {
+     "term": "Lebesgue null set",
+     "sort": "Lebesgue null set"
+    },
+    {
+     "term": "Cantor set",
+     "sort": "Cantor set"
+    }
+   ],
+   "figure": "figs/new/1.25.svg",
+   "figure_caption": "A point is the intersection of the intervals $(x-1/n,x]$, of length $1/n\\to0$. The Cantor set keeps $2^n$ intervals of total length $(2/3)^n\\to0$ at stage $n$, yet it is uncountable.",
+   "widget": null
+  },
+  "1.26": {
+   "short": "Translation invariance",
+   "summary": "$\\mu(B+x)=\\mu(B)$ for Borel $B$: the shifted measure $B\\mapsto\\mu(B+x)$ gives intervals their length, so uniqueness forces it to be $\\mu$; likewise modulo one.",
+   "deps": [
+    {
+     "id": "1.24",
+     "why": "uniqueness of Lebesgue measure"
+    },
+    {
+     "id": "1.22",
+     "why": "B + x is Borel, so the shifted map is a Borel measure"
+    }
+   ],
+   "parent": "1.24",
+   "index_terms": [
+    {
+     "term": "translation invariance (Lebesgue measure)",
+     "sort": "translation invariance"
+    }
+   ],
+   "figure": "figs/new/1.26.svg",
+   "figure_caption": "Shifting a set does not change its length. On $(0,1]$ with addition modulo one a shift is a rotation of the circle, and pieces that leave through $1$ come back in at $0$.",
+   "widget": null
+  },
+  "1.27": {
+   "short": "Lebesgue-measurable sets",
+   "summary": "Carathéodory's construction yields the completion $\\mathcal M\\supseteq\\B$: Borel sets enlarged by all subsets of Borel null sets, the Lebesgue-measurable sets.",
+   "deps": [
+    {
+     "id": "1.15",
+     "why": "the σ-algebra ℳ of μ*-measurable sets"
+    },
+    {
+     "id": "1.24",
+     "why": "Lebesgue measure"
+    },
+    {
+     "id": "1.25",
+     "why": "subsets of Borel null sets"
+    }
+   ],
+   "parent": "1.24",
+   "index_terms": [
+    {
+     "term": "Lebesgue-measurable set",
+     "sort": "Lebesgue-measurable set"
+    },
+    {
+     "term": "completion (of the Borel $\\sigma$-algebra)",
+     "sort": "completion"
+    }
+   ],
+   "figure": "figs/new/1.27.svg",
+   "figure_caption": "Completing $\\B$: every subset $N$ of a Borel null set, for instance a scattered subset of the Cantor set, becomes measurable with $\\mu(N)=0$. $\\B$ depends only on the topology, $\\mathcal M$ also on the measure.",
+   "widget": null
+  },
+  "1.28": {
+   "short": "Lebesgue measure on ℝᵈ",
+   "summary": "With bounded half-open boxes instead of intervals, the same construction gives Lebesgue measure on $\\R^d$, which assigns each box the volume $\\prod_i(b_i-a_i)$.",
+   "deps": [
+    {
+     "id": "1.24",
+     "why": "the same construction in each dimension"
+    },
+    {
+     "id": "1.10",
+     "why": "the ring of half-open boxes"
+    }
+   ],
+   "parent": "1.24",
+   "index_terms": [
+    {
+     "term": "Lebesgue measure on $\\R^d$",
+     "sort": "Lebesgue measure on Rd"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": "widgets/1.28.js"
+  },
+  "1.29": {
+   "short": "Vitali set and choice",
+   "summary": "Vitali's construction needs the axiom of choice: if ZFC with an inaccessible cardinal is consistent, some models of ZF make every subset of $\\R$ Lebesgue measurable.",
+   "deps": [
+    {
+     "id": "1.24",
+     "why": "Lebesgue measure on (0,1]"
+    },
+    {
+     "id": "1.26",
+     "why": "translation invariance modulo one"
+    },
+    {
+     "id": "1.27",
+     "why": "the argument also rules out Lebesgue measurability"
+    },
+    {
+     "id": "1.4",
+     "why": "countable additivity over the countably many translates"
+    }
+   ],
+   "parent": "1.24",
+   "index_terms": [
+    {
+     "term": "Vitali's construction",
+     "sort": "Vitali's construction"
+    },
+    {
+     "term": "non-measurable set",
+     "sort": "non-measurable set"
+    },
+    {
+     "term": "axiom of choice",
+     "sort": "axiom of choice"
+    },
+    {
+     "term": "Solovay's model",
+     "sort": "Solovay's model"
+    }
+   ],
+   "figure": "figs/new/1.29.svg",
+   "figure_caption": "Vitali's construction on the circle $(0,1]$ mod 1: each class $x+\\Q$ is countable and dense; $S$ picks one point per class (axiom of choice), and its rational rotations $S+q$ tile the circle. Translation invariance and countable additivity would force $1=\\sum_q\\mu(S)\\in\\{0,\\infty\\}$.",
+   "widget": null
+  },
+  "1.30": {
+   "short": "The problem of measure",
+   "summary": "Could all subsets carry a sensible measure without translation invariance? Under the continuum hypothesis, Banach–Kuratowski still says no; Borel sets suffice for this course.",
+   "deps": [
+    {
+     "id": "1.31",
+     "why": "states the obstruction"
+    },
+    {
+     "id": "1.29",
+     "why": "Vitali's obstruction used translation invariance"
+    },
+    {
+     "id": "1.22",
+     "why": "Borel sets are enough"
+    }
+   ],
+   "parent": "1.31",
+   "index_terms": [
+    {
+     "term": "problem of measure",
+     "sort": "problem of measure"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "1.31": {
+   "short": "Banach–Kuratowski theorem",
+   "summary": "Under the continuum hypothesis, no measure on all subsets of $(0,1]$ has total mass $1$ and gives every single point measure $0$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "a measure"
+    },
+    {
+     "id": "1.2",
+     "why": "on the σ-algebra 𝒫((0,1])"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Banach–Kuratowski theorem",
+     "sort": "Banach-Kuratowski theorem"
+    },
+    {
+     "term": "continuum hypothesis",
+     "sort": "continuum hypothesis"
+    }
+   ],
+   "figure": "figs/new/1.31.svg",
+   "figure_caption": "Atoms are harmless (a Dirac mass is defined on every subset) and Borel sets carry the atomless Lebesgue measure; but under CH no probability measure on $(0,1]$ is both atomless and defined on all subsets.",
+   "widget": null
+  },
+  "1.32": {
+   "short": "Probability space",
+   "summary": "A measure space of total mass $1$, written $(\\Omega,\\F,\\P)$: $\\Omega$ is the sample space, $\\F$ the $\\sigma$-algebra of events, $\\P$ the probability measure.",
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "a measure space with μ(E) = 1"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "probability space",
+     "sort": "probability space"
+    },
+    {
+     "term": "sample space",
+     "sort": "sample space"
+    },
+    {
+     "term": "event",
+     "sort": "event"
+    },
+    {
+     "term": "probability measure",
+     "sort": "probability measure"
+    },
+    {
+     "term": "Kolmogorov's axioms",
+     "sort": "Kolmogorov's axioms"
+    }
+   ],
+   "figure": "figs/new/1.32.svg",
+   "figure_caption": "Measure theory and probability speak the same language: with $\\Omega$ the unit square and $\\P$ the area, an event is a measurable region, and $\\P(A)$ is the chance that a uniformly thrown dart lands in it.",
+   "widget": null
+  },
+  "1.33": {
+   "short": "Independent events",
+   "summary": "Events $(A_i)_{i\\in I}$ are independent if $\\P(\\bigcap_{j\\in J}A_j)=\\prod_{j\\in J}\\P(A_j)$ for every finite subset $J\\subseteq I$.",
+   "deps": [
+    {
+     "id": "1.32",
+     "why": "events of a probability space"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "independent events",
+     "sort": "independent events"
+    }
+   ],
+   "figure": "figs/new/1.33.svg",
+   "figure_caption": "Why every finite subfamily is required: for two fair coin tosses, $A$, $B$ and $C$ factorise in pairs, but $\\P(A\\cap B\\cap C)=\\tfrac14\\ne\\tfrac18$, so the three events are not independent.",
+   "widget": null
+  },
+  "1.34": {
+   "short": "Independent σ-algebras",
+   "summary": "Sub-$\\sigma$-algebras $(\\F_i)_{i\\in I}$ are independent if events $A_i\\in\\F_i$, taken from finitely many distinct indices, are always independent.",
+   "deps": [
+    {
+     "id": "1.33",
+     "why": "independence of the selected events"
+    },
+    {
+     "id": "1.1",
+     "why": "sub-σ-algebras of ℱ"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "independent $\\sigma$-algebras",
+     "sort": "independent sigma-algebras"
+    },
+    {
+     "term": "sub-$\\sigma$-algebra",
+     "sort": "sub-sigma-algebra"
+    }
+   ],
+   "figure": "figs/new/1.34.svg",
+   "figure_caption": "On the unit square with $\\P$ = area, the events decided by the first coordinate and those decided by the second form independent $\\sigma$-algebras: $U\\times(0,1]$ and $(0,1]\\times V$ meet in $U\\times V$, of area $|U|\\,|V|$.",
+   "widget": null
+  },
+  "1.35": {
+   "short": "Independence via π-systems",
+   "summary": "If $\\P(A_1\\cap A_2)=\\P(A_1)\\P(A_2)$ for all $A_1,A_2$ in $\\pi$-systems $\\mathcal A_1,\\mathcal A_2$, then $\\sigma(\\mathcal A_1)$ and $\\sigma(\\mathcal A_2)$ are independent.",
+   "major": false,
+   "deps": [
+    {
+     "id": "1.16",
+     "why": "π-systems"
+    },
+    {
+     "id": "1.34",
+     "why": "independence of σ-algebras"
+    },
+    {
+     "id": "1.19",
+     "why": "uniqueness for the finite measures ℙ(A₁ ∩ ·) and ℙ(A₁)ℙ(·)"
+    },
+    {
+     "id": "1.7",
+     "why": "generated σ-algebras"
+    },
+    {
+     "id": "1.4",
+     "why": "both set functions are measures"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "independence from generating $\\pi$-systems",
+     "sort": "independence from generating pi-systems"
+    }
+   ],
+   "figure": "figs/new/1.35.svg",
+   "figure_caption": "The factorisation spreads in two steps, each an application of the uniqueness theorem: from $\\mathcal A_1\\times\\mathcal A_2$ to $\\mathcal A_1\\times\\sigma(\\mathcal A_2)$, then to $\\sigma(\\mathcal A_1)\\times\\sigma(\\mathcal A_2)$.",
+   "widget": null
+  },
+  "1.36": {
+   "short": "limsup and liminf of events",
+   "summary": "$\\limsup_n A_n=\\bigcap_n\\bigcup_{m\\ge n}A_m$ is the event that infinitely many $A_n$ occur; $\\liminf_n A_n=\\bigcup_n\\bigcap_{m\\ge n}A_m$, that all but finitely many occur.",
+   "deps": [
+    {
+     "id": "1.32",
+     "why": "events of a probability space"
+    },
+    {
+     "id": "1.3",
+     "why": "countable unions and intersections of events are events"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "$\\limsup$ of events",
+     "sort": "limsup of events"
+    },
+    {
+     "term": "$\\liminf$ of events",
+     "sort": "liminf of events"
+    },
+    {
+     "term": "infinitely often (i.o.)",
+     "sort": "infinitely often"
+    },
+    {
+     "term": "eventually (events)",
+     "sort": "eventually"
+    }
+   ],
+   "figure": "figs/new/1.36.svg",
+   "figure_caption": "Read each row as the history of one outcome $\\omega$: it lies in $\\limsup_n A_n$ if the row has infinitely many filled cells, and in $\\liminf_n A_n$ if the row is filled from some point on.",
+   "widget": null
+  },
+  "1.37": {
+   "short": "First Borel–Cantelli lemma",
+   "summary": "If $\\sum_n\\P(A_n)<\\infty$, then almost surely only finitely many of the events $A_n$ occur: $\\P(A_n\\text{ i.o.})=0$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.36",
+     "why": "the event {Aₙ i.o.}"
+    },
+    {
+     "id": "1.14",
+     "why": "monotonicity and countable subadditivity"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Borel–Cantelli lemma, first",
+     "sort": "Borel-Cantelli lemma, first"
+    }
+   ],
+   "figure": "figs/new/1.37.svg",
+   "figure_caption": "With $\\P(A_m)=1/m^2$, the events from time $5$ on cover a set of length at most $\\sum_{m\\ge5}1/m^2\\approx0.22$. Since $\\{A_n\\text{ i.o.}\\}$ lies in every tail union and the tails of a convergent series tend to $0$, it has probability $0$. No independence is needed.",
+   "widget": null
+  },
+  "1.38": {
+   "short": "Second Borel–Cantelli lemma",
+   "summary": "If the events $A_n$ are independent and $\\sum_n\\P(A_n)=\\infty$, then almost surely infinitely many of them occur: $\\P(A_n\\text{ i.o.})=1$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.33",
+     "why": "independence of the events, hence of their complements"
+    },
+    {
+     "id": "1.36",
+     "why": "the event {Aₙ i.o.} and its complement"
+    },
+    {
+     "id": "1.14",
+     "why": "countable subadditivity"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Borel–Cantelli lemma, second",
+     "sort": "Borel-Cantelli lemma, second"
+    }
+   ],
+   "figure": "figs/new/1.38.svg",
+   "figure_caption": "For independent events the chance that none of $A_n,\\dots,A_N$ occurs is $\\prod_m(1-a_m)\\le e^{-\\sum_m a_m}$. With $a_m=1/m$ (divergent series) it equals $1/N\\to0$; with $a_m=1/m^2$ it stays near $\\tfrac12$.",
+   "widget": "widgets/1.38.js"
+  }
+ },
+ "prose": {
+  "p9": "after:1.32",
+  "p10": "after:1.33"
+ },
+ "figures": {
+  "F1": "1.33"
+ },
+ "issues": [
+  "Conversion: subsection titles and item names still carry TeX: 'Carath\\'eodory's\\protect\\footnotemark{} extension theorem', 'Dynkin's\\protect\\footnotemark{} lemma…', item 1.23 'Radon\\footnotemark{} measures', item 1.31 'Banach\\footnotemark{}--Kuratowski\\footnotemark{}'. Strip \\protect\\footnotemark{}/\\footnotemark{}, turn \\'e into é and -- into an en dash (the matching \\footnotetext biographies belong to Carathéodory, Dynkin, Radon, Banach, Kuratowski).",
+  "Conversion: the optional names 'Example sheet' (1.8, 1.17) and 'Non-examinable' (1.29, 1.30) are tags, not titles; better shown as badges (and 1.31, nested in 1.30, is non-examinable too).",
+  "Conversion: prose p7 is empty (left over from the commented-out remark 'Uniqueness from translation invariance' between 1.24 and 1.25) and can be dropped.",
+  "Re-attachment: p9 (Kolmogorov's axioms) comments on the definition of a probability space, so moved to after:1.32. Figure F1 (independent events A, B in the unit square) illustrates Definition 1.33, not 1.34; reassigned F1 → 1.33 and moved its prose block p10 to after:1.33. 1.33 also gets a new SVG (pairwise vs mutual independence), shown in addition to F1.",
+  "Example 1.10 uses half-open boxes [a,b) while the Lebesgue construction (proof of 1.24, Remark 1.28) uses (a,b]. Both are rings, but the switch may confuse students; also 1.10 requires a_ik < b_ik while the proof of 1.24 allows a_i ≤ b_i.",
+  "Proof of 1.24: 'move each left endpoint … a distance smaller than the corresponding interval's length' cannot be done for empty intervals (a_i = b_i, allowed in the representation); discard empty intervals first. Minor.",
+  "Continuity of measures (from below/above, and the 'continuity at ∅' criterion for countable additivity) is used in 1.19 (alternative argument), the proof of 1.24, 1.25 (μ({x}) = lim μ((x−1/n, x])) and 1.38, but only as unnumbered example-sheet facts, so the graph cannot link them. A short numbered lemma in §1.2 or §1.3 would make these dependencies explicit.",
+  "Proof of 1.38: 'independence of the A_m implies independence of their complements' is asserted without proof or reference; it follows from Theorem 1.35 (extended to finitely many π-systems {∅, A_m}) or by inclusion–exclusion. Similarly, 1.35 is stated for two π-systems only, while later uses need finitely many (2.14, and the step 'disjoint subfamilies of independent variables generate independent σ-algebras (check it)' in the proof of 2.29); a one-line remark that the proof extends by induction would help.",
+  "Radon measures are defined twice: in Remark 1.23 and again in Definition 2.8 (same wording). I indexed the term at 1.23 (first appearance); the chapter-2 index will probably list it at 2.8 too.",
+  "Major flags: Carathéodory, Dynkin, uniqueness, Lebesgue measure and both Borel–Cantelli lemmas are major (6 of 8 results, above the 40–60% guide, but they are the chapter's core); 1.31 (non-examinable, unproved) and 1.35 (a corollary-type tool) are not.",
+  "Widgets: widgets/1.38.js (Borel–Cantelli simulation, P(A_n) = n^-α with α slider, coupled samples, presets α = 1 and α = 2, resample) and widgets/1.28.js (inner/outer dyadic-square approximations of a disc, a slider over the grid level). Both are pure ASCII with \\u escapes and use no timers.",
+  "Figures: 28 new SVGs (every result and every definition except 1.33, which also keeps F1; plus remarks/examples 1.6, 1.10, 1.12, 1.23, 1.25, 1.26, 1.27, 1.29). Math symbols and script letters inside the SVG labels are wrapped in tspans whose font-family is a math-font stack ('Latin Modern Math','STIX Two Math','Cambria Math',…) so ∪, ⊆, 𝒜, ℳ, … render consistently; the text font is the prescribed one."
+ ]
+}

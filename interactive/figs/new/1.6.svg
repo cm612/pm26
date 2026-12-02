@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="680" height="300">
+<rect x="0" y="0" width="680" height="300" fill="#ffffff"/>
+<text x="340" y="28" font-size="16" text-anchor="middle" fill="#1d1d1f">On <tspan font-style="italic">E</tspan> = {0, 1, 2, …} a measure is a mass function: here <tspan font-style="italic">m</tspan>(<tspan font-style="italic">x</tspan>) = 2<tspan dy="-6.4" font-size="11.5">−(</tspan><tspan font-size="11.5" font-style="italic">x</tspan><tspan font-size="11.5">+1)</tspan></text>
+<line x1="70" y1="232" x2="70" y2="82" stroke="#1f4fbf" stroke-width="2.4"/>
+<circle cx="70" cy="82" r="5" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.6"/>
+<text x="70" y="252" font-size="14" text-anchor="middle" fill="#1f4fbf">0</text>
+<line x1="116" y1="232" x2="116" y2="157" stroke="#6b6b6b" stroke-width="1.8"/>
+<circle cx="116" cy="157" r="5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<text x="116" y="252" font-size="14" text-anchor="middle" fill="#6b6b6b">1</text>
+<line x1="162" y1="232" x2="162" y2="194.5" stroke="#1f4fbf" stroke-width="2.4"/>
+<circle cx="162" cy="194.5" r="5" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.6"/>
+<text x="162" y="252" font-size="14" text-anchor="middle" fill="#1f4fbf">2</text>
+<line x1="208" y1="232" x2="208" y2="213.25" stroke="#6b6b6b" stroke-width="1.8"/>
+<circle cx="208" cy="213.25" r="5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<text x="208" y="252" font-size="14" text-anchor="middle" fill="#6b6b6b">3</text>
+<line x1="254" y1="232" x2="254" y2="222.62" stroke="#1f4fbf" stroke-width="2.4"/>
+<circle cx="254" cy="222.62" r="5" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.6"/>
+<text x="254" y="252" font-size="14" text-anchor="middle" fill="#1f4fbf">4</text>
+<line x1="300" y1="232" x2="300" y2="227.31" stroke="#6b6b6b" stroke-width="1.8"/>
+<circle cx="300" cy="227.31" r="5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<text x="300" y="252" font-size="14" text-anchor="middle" fill="#6b6b6b">5</text>
+<line x1="346" y1="232" x2="346" y2="229.66" stroke="#1f4fbf" stroke-width="2.4"/>
+<circle cx="346" cy="229.66" r="5" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.6"/>
+<text x="346" y="252" font-size="14" text-anchor="middle" fill="#1f4fbf">6</text>
+<line x1="392" y1="232" x2="392" y2="230.83" stroke="#6b6b6b" stroke-width="1.8"/>
+<circle cx="392" cy="230.83" r="5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<text x="392" y="252" font-size="14" text-anchor="middle" fill="#6b6b6b">7</text>
+<line x1="438" y1="232" x2="438" y2="231.41" stroke="#1f4fbf" stroke-width="2.4"/>
+<circle cx="438" cy="231.41" r="5" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.6"/>
+<text x="438" y="252" font-size="14" text-anchor="middle" fill="#1f4fbf">8</text>
+<line x1="484" y1="232" x2="484" y2="231.71" stroke="#6b6b6b" stroke-width="1.8"/>
+<circle cx="484" cy="231.71" r="5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<text x="484" y="252" font-size="14" text-anchor="middle" fill="#6b6b6b">9</text>
+<line x1="530" y1="232" x2="530" y2="231.85" stroke="#1f4fbf" stroke-width="2.4"/>
+<circle cx="530" cy="231.85" r="5" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1.6"/>
+<text x="530" y="252" font-size="14" text-anchor="middle" fill="#1f4fbf">10</text>
+<line x1="576" y1="232" x2="576" y2="231.93" stroke="#6b6b6b" stroke-width="1.8"/>
+<circle cx="576" cy="231.93" r="5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.6"/>
+<text x="576" y="252" font-size="14" text-anchor="middle" fill="#6b6b6b">11</text>
+<line x1="50" y1="232" x2="600" y2="232" stroke="#1d1d1f" stroke-width="1.2"/>
+<text x="606" y="237" font-size="16" fill="#1d1d1f">…</text>
+<text x="84" y="88" font-size="14" fill="#1f4fbf"><tspan font-style="italic">m</tspan>(0) = 1/2</text>
+<text x="128" y="161" font-size="14" fill="#6b6b6b"><tspan font-style="italic">m</tspan>(1) = 1/4</text>
+<text x="318" y="120" font-size="15" fill="#1f4fbf"><tspan font-style="italic">A</tspan> = even numbers (filled):</text>
+<text x="318" y="146" font-size="14" fill="#1f4fbf"><tspan font-style="italic">μ</tspan>(<tspan font-style="italic">A</tspan>) = Σ<tspan dy="3.8" font-size="10.1" font-style="italic">x</tspan><tspan font-size="10.1"> </tspan><tspan font-size="10.1" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan><tspan font-size="10.1"> </tspan><tspan font-size="10.1" font-style="italic">A</tspan><tspan dy="-3.8"> </tspan><tspan font-style="italic">m</tspan>(<tspan font-style="italic">x</tspan>) = 1/2 + 1/8 + 1/32 + <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⋯</tspan> = 2/3</text>
+<text x="318" y="178" font-size="15" fill="#6b6b6b"><tspan font-style="italic">μ</tspan>(<tspan font-style="italic">E</tspan>) = Σ<tspan dy="4.1" font-size="10.8" font-style="italic">x</tspan><tspan dy="-4.1"> </tspan><tspan font-style="italic">m</tspan>(<tspan font-style="italic">x</tspan>) = 1: a probability measure</text>
+<text x="340" y="284" font-size="14" text-anchor="middle" fill="#6b6b6b">countable additivity over the singletons {<tspan font-style="italic">x</tspan>}, <tspan font-style="italic">x</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-style="italic">A</tspan>, gives every <tspan font-style="italic">μ</tspan>(<tspan font-style="italic">A</tspan>)</text>
+</svg>

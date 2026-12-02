@@ -28,9 +28,10 @@
   function nodeTitle(n, withName = true) {
     if (n.kind === 'intro') return 'Goals and overview of the course';
     const base = n.num ? `${n.label} ${n.num}` : n.label;
-    return withName && n.name ? `${base} (${n.name})` : base;
+    return withName && n.name ? `${base} (${plain(n.name)})` : base;
   }
-  function plain(html) { const t = document.createElement('div'); t.innerHTML = html || ''; return t.textContent.replace(/\s+/g, ' ').trim(); }
+  // HTML -> text, with inline TeX turned into Unicode (for titles, tooltips, the location bar)
+  function plain(html) { const t = document.createElement('div'); t.innerHTML = html || ''; return texPlain(t.textContent.replace(/\s+/g, ' ').trim()); }
   function chapterTitlePlain(c) { return c ? (c.plain || plain(c.title)) : ''; }
   function subOf(n) { const c = chapters.get(n.chapter); return c && n.sub ? c.subsections.find(s => s.num === n.sub) : null; }
   function pageText(n) { if (!n || !n.page) return ''; return n.pageEnd && n.pageEnd > n.page ? `PDF pp. ${n.page}–${n.pageEnd}` : `PDF p. ${n.page}`; }
@@ -51,7 +52,7 @@
       return MathJax.typesetPromise([el]).catch(err => console.warn('MathJax', err));
     });
   }
-  const TEXMAP = [[/\\mathbb\s*\{?R\}?/g, 'ℝ'], [/\\mathbb\s*\{?N\}?/g, 'ℕ'], [/\\mathbb\s*\{?Z\}?/g, 'ℤ'], [/\\mathbb\s*\{?Q\}?/g, 'ℚ'], [/\\mathbb\s*\{?C\}?/g, 'ℂ'], [/\\mathbb\s*\{?P\}?/g, 'ℙ'], [/\\mathbb\s*\{?E\}?/g, '𝔼'],
+  const TEXMAP = [[/\\[()\[\]]/g, ''], [/\\mathbb\s*\{?R\}?/g, 'ℝ'], [/\\mathbb\s*\{?N\}?/g, 'ℕ'], [/\\mathbb\s*\{?Z\}?/g, 'ℤ'], [/\\mathbb\s*\{?Q\}?/g, 'ℚ'], [/\\mathbb\s*\{?C\}?/g, 'ℂ'], [/\\mathbb\s*\{?P\}?/g, 'ℙ'], [/\\mathbb\s*\{?E\}?/g, '𝔼'],
     [/\\sigma(?![a-zA-Z])/g, 'σ'], [/\\pi(?![a-zA-Z])/g, 'π'], [/\\lambda(?![a-zA-Z])/g, 'λ'], [/\\mu(?![a-zA-Z])/g, 'μ'], [/\\nu(?![a-zA-Z])/g, 'ν'], [/\\theta(?![a-zA-Z])/g, 'θ'], [/\\varphi(?![a-zA-Z])|\\phi(?![a-zA-Z])/g, 'φ'], [/\\omega(?![a-zA-Z])/g, 'ω'], [/\\Omega(?![a-zA-Z])/g, 'Ω'], [/\\varepsilon(?![a-zA-Z])|\\epsilon(?![a-zA-Z])/g, 'ε'], [/\\delta(?![a-zA-Z])/g, 'δ'],
     [/\\infty(?![a-zA-Z])/g, '∞'], [/\\to(?![a-zA-Z])/g, '→'], [/\\in(?![a-zA-Z])/g, '∈'], [/\\le(q)?(?![a-zA-Z])/g, '≤'], [/\\ge(q)?(?![a-zA-Z])/g, '≥'], [/\\langle(?![a-zA-Z])/g, '⟨'], [/\\rangle(?![a-zA-Z])/g, '⟩'], [/\\times(?![a-zA-Z])/g, '×'], [/\\cdot(?![a-zA-Z])/g, '·'], [/\\ell(?![a-zA-Z])/g, 'ℓ'],
     [/\^\{?2\}?/g, '²'], [/\^\{?p\}?/g, 'ᵖ'], [/\^\{?1\}?/g, '¹'], [/\^\{?n\}?/g, 'ⁿ'], [/\^\{?d\}?/g, 'ᵈ'], [/_\{?n\}?/g, 'ₙ'], [/\\[{}]/g, ''], [/\\[a-zA-Z]+/g, s => s.slice(1)], [/[{}$]/g, '']];
@@ -227,7 +228,8 @@
     const deps = n.deps || [];
     const ub = (usedBy.get(id) || []).filter(u => byId.get(u.id) && byId.get(u.id).parent !== id);
     let h = '';
-    h += `<div class="node-head"><span class="badge ${kind}">${KIND_LABEL[kind] || kind}</span><h2 class="node-title"><span class="num">${esc(nodeTitle(n, false))}</span>${n.name ? ' ' + n.name : (n.short ? ' ' + esc(n.short) : '')}</h2></div>`;
+    const tagName = n.name && /^(example sheet|non-examinable)/i.test(plain(n.name));
+    h += `<div class="node-head"><span class="badge ${kind}">${KIND_LABEL[kind] || kind}</span><h2 class="node-title"><span class="num">${esc(nodeTitle(n, false))}</span>${n.name && !tagName ? ' ' + n.name : (n.short ? ' ' + esc(n.short) : '')}${tagName ? ` <span class="tag">${esc(plain(n.name))}</span>` : ''}</h2></div>`;
     h += chapterRecall(n);
     if (n.summary) h += `<div class="gist"><b>In a nutshell.</b> ${n.summary}</div>`;
     if (n.lead && n.lead.length) h += `<div class="context-label">In the notes, just before</div><div class="context">${proseHtml(n.lead)}</div>`;
@@ -348,7 +350,7 @@
   function graphStyle() {
     const v = n => cssVar(n);
     const dark = document.documentElement.getAttribute('data-theme') === 'dark' || (!document.documentElement.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
-    const edge = dark ? 'rgba(200,200,215,0.28)' : 'rgba(70,70,90,0.22)';
+    const edge = dark ? 'rgba(200,200,215,0.30)' : 'rgba(55,65,95,0.28)';
     return [
       { selector: 'node', style: { 'font-family': 'Inter, system-ui, sans-serif', 'label': 'data(label)', 'text-wrap': 'wrap', 'text-max-width': 150, 'font-size': 12, 'text-valign': 'center', 'text-halign': 'center', 'min-zoomed-font-size': 6, 'transition-property': 'opacity, underlay-opacity', 'transition-duration': '180ms' } },
       { selector: 'node.main', style: { 'shape': 'round-rectangle', 'width': 168, 'height': 56, 'border-width': 1.5, 'padding': 4 } },
@@ -363,7 +365,7 @@
       { selector: 'node.exercise', style: { 'background-color': v('--exercise'), 'shape': 'round-diamond', 'width': 19, 'height': 19 } },
       { selector: 'node.band', style: { 'shape': 'round-rectangle', 'background-color': v('--card'), 'background-opacity': dark ? 0.55 : 0.75, 'border-width': 1, 'border-color': v('--line2'), 'label': 'data(label)', 'text-valign': 'top', 'text-halign': 'center', 'text-margin-y': 22, 'font-size': 13, 'font-weight': 600, 'color': v('--muted'), 'text-max-width': 600, 'events': 'no', 'z-index': 0, 'width': 'data(w)', 'height': 'data(h)', 'corner-radius': 14 } },
       { selector: 'node.chap', style: { 'shape': 'round-rectangle', 'background-color': v('--ink'), 'color': v('--bg'), 'width': 'data(w)', 'height': 58, 'font-size': 20, 'font-family': 'Georgia, serif', 'font-weight': 600, 'text-max-width': 640, 'z-index': 1 } },
-      { selector: 'edge', style: { 'width': 1.2, 'line-color': edge, 'target-arrow-color': edge, 'target-arrow-shape': 'triangle', 'arrow-scale': 0.75, 'curve-style': 'bezier', 'control-point-step-size': 30, 'opacity': 1, 'transition-property': 'opacity, line-color, width', 'transition-duration': '180ms' } },
+      { selector: 'edge', style: { 'width': 1.5, 'line-color': edge, 'target-arrow-color': edge, 'target-arrow-shape': 'triangle', 'arrow-scale': 0.75, 'curve-style': 'bezier', 'control-point-step-size': 30, 'opacity': 1, 'transition-property': 'opacity, line-color, width', 'transition-duration': '180ms' } },
       { selector: 'edge.attach', style: { 'line-style': 'dashed', 'line-dash-pattern': [3, 3], 'target-arrow-shape': 'none', 'width': 1, 'curve-style': 'straight' } },
       { selector: '.faded', style: { 'opacity': 0.13 } },
       { selector: 'edge.edge-off', style: { 'display': 'none' } },
@@ -414,8 +416,9 @@
     cy.ready(() => {
       // start on the introduction and Chapter 1 at a readable zoom; "Fit" shows everything
       const start = cy.nodes().filter(n => { const d = byId.get(n.id()); return (d && d.chapter <= 1) || n.id() === 'ch0' || n.id() === 'ch1' || n.id().startsWith('band-1.'); });
-      cy.fit(start, 30);
-      if (cy.zoom() > 1.05) { cy.zoom(1.05); cy.center(start); }
+      const bb = start.boundingBox();
+      const z = Math.min(0.9, (cy.width() - 40) / Math.max(1, bb.w));
+      cy.zoom(z); cy.pan({ x: 20 - bb.x1 * z, y: 64 - bb.y1 * z });
       if (!routeFromHash()) {
         const last = LS.get('last', null);
         if (last && (byId.has(last) || last.startsWith('ch'))) resumeToast(last);
@@ -491,8 +494,16 @@
       $('#chapterStrip').style.display = '';
     } else {
       deco.style('display', 'none');
-      const eles = cy.elements().not(deco).filter(':visible');
-      eles.layout({ name: 'dagre', rankDir: 'TB', nodeSep: 14, rankSep: 80, edgeSep: 6, ranker: 'network-simplex', fit: true, padding: 30, animate: true, animationDuration: 600 }).run();
+      const mains = cy.nodes('.main, .intro');
+      const eles = mains.union(mains.edgesWith(mains));
+      const lay = eles.layout({ name: 'dagre', rankDir: 'TB', nodeSep: 22, rankSep: 90, edgeSep: 8, ranker: 'network-simplex', fit: false, animate: false });
+      lay.one('layoutstop', () => {
+        const kids = {};
+        cy.nodes('.small').forEach(s => { const p = (byId.get(s.id()) || {}).parent; if (p) (kids[p] = kids[p] || []).push(s); });
+        Object.entries(kids).forEach(([p, arr]) => { const pp = cy.getElementById(p).position(); arr.forEach((s, k) => s.position({ x: pp.x + 100 + 22 * Math.floor(k / 4), y: pp.y - 30 + 20 * (k % 4) })); });
+        cy.animate({ fit: { eles: cy.elements(':visible').not(deco), padding: 30 } }, { duration: 400 });
+      });
+      lay.run();
       $('#chapterStrip').style.display = 'none';
     }
   }

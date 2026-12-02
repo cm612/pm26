@@ -1,0 +1,588 @@
+{
+  "chapter": 6,
+  "nodes": {
+    "6.1": {
+      "short": "Test functions determine μ",
+      "summary": "Two Borel probability measures on $\\R^d$ coincide iff they give the same integral to every bounded continuous $f$; smooth compactly supported $f\\in C_c^\\infty(\\R^d)$ already suffice.",
+      "deps": [
+        {
+          "id": "1.22",
+          "why": "Borel probability measures on ℝᵈ"
+        },
+        {
+          "id": "3.4",
+          "why": "monotone convergence: smooth bumps increasing to the indicator of an open box"
+        },
+        {
+          "id": "1.19",
+          "why": "measures agreeing on the π-system of open boxes agree on all Borel sets"
+        }
+      ],
+      "parent": "6.2",
+      "index_terms": [
+        {
+          "term": "test function",
+          "sort": "test function"
+        },
+        {
+          "term": "determination of measures by test functions",
+          "sort": "determination of measures by test functions"
+        },
+        {
+          "term": "$C_c^\\infty$ test functions",
+          "sort": "Cc infinity test functions"
+        },
+        {
+          "term": "Schwartz distributions",
+          "sort": "Schwartz distributions"
+        },
+        {
+          "term": "Dirac mass, Fourier transform of",
+          "sort": "Dirac mass Fourier transform"
+        }
+      ],
+      "figure": "figs/new/6.1.svg",
+      "figure_caption": "Smooth bumps $f_k(x)=\\psi(k(x-a))\\,\\psi(k(b-x))$, with $\\psi$ a smooth step from $0$ to $1$, lie in $C_c^\\infty(\\R)$ and increase pointwise to $\\1_{(a,b)}$. By monotone convergence $\\mu(f_k)\\uparrow\\mu((a,b))$; here $\\mu=N(2,1)$ and $(a,b)=(1,3)$. So the integrals $\\int f\\,\\mathrm{d}\\mu$ determine $\\mu$ on open intervals, a $\\pi$-system generating $\\B$, hence everywhere.",
+      "widget": null
+    },
+    "6.2": {
+      "short": "Weak convergence",
+      "summary": "$\\mu_n\\to\\mu$ weakly if $\\int f\\,\\mathrm{d}\\mu_n\\to\\int f\\,\\mathrm{d}\\mu$ for every bounded continuous $f$; random variables converge weakly when their laws do.",
+      "deps": [
+        {
+          "id": "1.22",
+          "why": "Borel probability measures on ℝᵈ"
+        },
+        {
+          "id": "3.3",
+          "why": "integrals μₙ(f) of bounded continuous functions"
+        },
+        {
+          "id": "2.12",
+          "why": "laws of random variables, for Xₙ → X weakly"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "weak convergence",
+          "sort": "weak convergence"
+        },
+        {
+          "term": "weak convergence of random variables",
+          "sort": "weak convergence of random variables"
+        },
+        {
+          "term": "bounded continuous test function",
+          "sort": "bounded continuous test function"
+        }
+      ],
+      "figure": "figs/new/6.2.svg",
+      "figure_caption": "Left: $\\delta_{1/n}\\to\\delta_0$ weakly, since $\\mu_n(f)=f(1/n)\\to f(0)$ for every bounded continuous $f$; yet $\\mu_n((0,\\infty))=1$ for all $n$ while $\\delta_0((0,\\infty))=0$. Weak convergence tests continuous functions, not sets. Right: the uniform law on $\\{1/n,\\dots,n/n\\}$ converges weakly to $\\mathrm U(0,1)$, because $\\mu_n(f)=\\frac1n\\sum_k f(k/n)$ is a Riemann sum of $\\int_0^1 f$, although $\\mu_n(\\Q)=1\\neq0=\\mu(\\Q)$.",
+      "widget": null
+    },
+    "6.3": {
+      "short": "Remarks on weak convergence",
+      "summary": "Testing $C_c^\\infty$ functions suffices since probability measures on $\\R^d$ are tight; in $d=1$ weak convergence is convergence in distribution; for probability limits it is weak-star convergence against $C_0(\\R^d)$.",
+      "deps": [
+        {
+          "id": "6.2",
+          "why": "the notion being reformulated"
+        },
+        {
+          "id": "6.1",
+          "why": "smooth compactly supported test functions already separate probability measures"
+        },
+        {
+          "id": "1.23",
+          "why": "inner regularity of Radon measures gives tightness"
+        },
+        {
+          "id": "2.21",
+          "why": "convergence in distribution via cdfs at continuity points"
+        },
+        {
+          "id": "5.2",
+          "why": "the space C₀(ℝᵈ) of continuous functions vanishing at infinity"
+        }
+      ],
+      "parent": "6.2",
+      "index_terms": [
+        {
+          "term": "tight measure",
+          "sort": "tight measure"
+        },
+        {
+          "term": "tightness",
+          "sort": "tightness"
+        },
+        {
+          "term": "weak-star convergence",
+          "sort": "weak-star convergence"
+        },
+        {
+          "term": "$C_0(\\R^d)$, dual of",
+          "sort": "C0 dual"
+        },
+        {
+          "term": "finite signed measures $\\mathcal M(\\R^d)$",
+          "sort": "finite signed measures"
+        },
+        {
+          "term": "convergence in distribution, and weak convergence",
+          "sort": "convergence in distribution and weak convergence"
+        }
+      ],
+      "figure": "figs/new/6.3.svg",
+      "figure_caption": "(1) Every probability measure on $\\R^d$ is tight: for $\\mu=N(0,1)$ the compact set $K=[-2,2]$ leaves $\\mu(K^c)\\approx0.046$. (2) $N(0,1/n)\\to\\delta_0$ weakly: the cdfs $F_n(x)=\\Phi(x\\sqrt n)$ converge to $F=\\1_{[0,\\infty)}$ except at its jump $x=0$, where $F_n(0)=\\tfrac12$ for all $n$. (3) $\\delta_n(f)=f(n)\\to0$ for every $f\\in C_0(\\R)$ but $\\delta_n(1)=1$: the mass escapes to infinity, so testing against $C_0$ alone characterises weak convergence only when the limit is known to be a probability measure.",
+      "widget": null
+    },
+    "6.4": {
+      "short": "Lévy's criterion",
+      "summary": "The characteristic function determines the law, with an inversion formula for the density when $\\varphi_X\\in L^1$; pointwise convergence $\\varphi_{X_n}\\to\\varphi_X$ implies $X_n\\to X$ weakly.",
+      "major": true,
+      "deps": [
+        {
+          "id": "5.6",
+          "why": "characteristic function φ_X = μ̂_X"
+        },
+        {
+          "id": "6.2",
+          "why": "weak convergence, the conclusion of part 2"
+        },
+        {
+          "id": "3.17",
+          "why": "probability density in part 1"
+        },
+        {
+          "id": "3.24",
+          "why": "an independent Gaussian Z is realised on a product space"
+        },
+        {
+          "id": "2.17",
+          "why": "alternatively, independent variables built on (0,1]"
+        },
+        {
+          "id": "5.8",
+          "why": "X + √t Z has law μ_X ∗ g_t (convolution of laws)"
+        },
+        {
+          "id": "5.9",
+          "why": "μ_X ∗ g_t is a Gaussian convolution"
+        },
+        {
+          "id": "5.10",
+          "why": "Fourier inversion for Gaussian convolutions expresses f_t through φ_X"
+        },
+        {
+          "id": "3.11",
+          "why": "dominated convergence as t ↓ 0 and as n → ∞"
+        },
+        {
+          "id": "6.1",
+          "why": "the integrals μ_X(h), h bounded continuous, determine μ_X"
+        },
+        {
+          "id": "6.3",
+          "why": "compactly supported Lipschitz test functions suffice for weak convergence"
+        },
+        {
+          "id": "3.26",
+          "why": "Fubini to exchange the x- and u-integrals"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "Lévy's criterion",
+          "sort": "Levy's criterion"
+        },
+        {
+          "term": "Lévy's continuity theorem",
+          "sort": "Levy's continuity theorem"
+        },
+        {
+          "term": "uniqueness theorem for characteristic functions",
+          "sort": "uniqueness theorem for characteristic functions"
+        },
+        {
+          "term": "inversion formula for characteristic functions",
+          "sort": "inversion formula for characteristic functions"
+        },
+        {
+          "term": "Gaussian smoothing",
+          "sort": "Gaussian smoothing"
+        },
+        {
+          "term": "Lipschitz constant",
+          "sort": "Lipschitz constant"
+        }
+      ],
+      "figure": "figs/new/6.4.svg",
+      "figure_caption": "Part 1 at work. $X$ takes the values $0,\\pm1.5$ with probabilities $\\tfrac12,\\tfrac14,\\tfrac14$, so $\\varphi_X(u)=\\tfrac12+\\tfrac12\\cos(1.5u)$ never decays and is not integrable. The Gaussian factor $e^{-tu^2/2}$ makes it integrable; inverting gives the smooth density $f_t=\\mu_X*g_t$ of $X+\\sqrt t\\,Z$, which concentrates on the atoms as $t\\downarrow0$. Each $f_t$ depends only on $\\varphi_X$, hence so does $\\mu_X$.",
+      "widget": null
+    },
+    "6.5": {
+      "short": "Gaussian vector",
+      "summary": "An $\\R^d$-valued random variable $X$ is a Gaussian vector if $\\langle u,X\\rangle$ is a one-dimensional Gaussian, possibly degenerate, for every $u\\in\\R^d$.",
+      "deps": [
+        {
+          "id": "2.12",
+          "why": "ℝᵈ-valued random variables"
+        },
+        {
+          "id": "5.9",
+          "why": "one-dimensional Gaussian laws N(0,t) and their densities g_t (§5.2)"
+        },
+        {
+          "id": "3.17",
+          "why": "N(m, σ²) is given by its density"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "Gaussian vector",
+          "sort": "Gaussian vector"
+        },
+        {
+          "term": "multivariate Gaussian",
+          "sort": "multivariate Gaussian"
+        },
+        {
+          "term": "normal distribution $N(m,\\sigma^2)$",
+          "sort": "normal distribution N(m,sigma2)"
+        },
+        {
+          "term": "degenerate Gaussian",
+          "sort": "degenerate Gaussian"
+        }
+      ],
+      "figure": "figs/new/6.5.svg",
+      "figure_caption": "Left: for a Gaussian vector every one-dimensional shadow is Gaussian, the marginals $X_1,X_2$ as well as $\\langle u,X\\rangle=X_1+X_2$ for $u=(1,1)$ (here $\\operatorname{var}X_i=1$, $\\operatorname{cov}(X_1,X_2)=0.7$). Right: for $X\\sim N(0,1)$ and an independent sign $\\varepsilon=\\pm1$, both $X$ and $Y=\\varepsilon X$ are $N(0,1)$, yet $X+Y=0$ with probability $\\tfrac12$; so $(X,Y)$ is not a Gaussian vector.",
+      "widget": null
+    },
+    "6.6": {
+      "short": "Gaussian vectors: properties",
+      "summary": "Affine images of Gaussian vectors are Gaussian; mean $m$ and covariance $V$ determine the law, $\\varphi_X(u)=e^{i\\langle u,m\\rangle-\\langle u,Vu\\rangle/2}$, with explicit density if $V$ is invertible; uncorrelated blocks are independent.",
+      "major": true,
+      "deps": [
+        {
+          "id": "6.5",
+          "why": "Gaussian vectors"
+        },
+        {
+          "id": "4.16",
+          "why": "mean, covariance and variance"
+        },
+        {
+          "id": "4.1",
+          "why": "X ∈ L²"
+        },
+        {
+          "id": "5.6",
+          "why": "characteristic function (part 3)"
+        },
+        {
+          "id": "5.9",
+          "why": "the one-dimensional Gaussian characteristic function (§5.2)"
+        },
+        {
+          "id": "6.4",
+          "why": "characteristic functions determine laws (parts 2 and 5)"
+        },
+        {
+          "id": "3.17",
+          "why": "probability density (part 4)"
+        },
+        {
+          "id": "3.28",
+          "why": "independence means product law (part 5)"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "covariance matrix",
+          "sort": "covariance matrix"
+        },
+        {
+          "term": "mean vector",
+          "sort": "mean vector"
+        },
+        {
+          "term": "characteristic function of a Gaussian vector",
+          "sort": "characteristic function of a Gaussian vector"
+        },
+        {
+          "term": "Gaussian density on $\\R^d$",
+          "sort": "Gaussian density on Rd"
+        },
+        {
+          "term": "uncorrelated Gaussians are independent",
+          "sort": "uncorrelated Gaussians are independent"
+        },
+        {
+          "term": "singular covariance matrix",
+          "sort": "singular covariance matrix"
+        }
+      ],
+      "figure": "figs/new/6.6.svg",
+      "figure_caption": "The role of $V$ (mean $m=(0.5,0.3)$). Left: $V$ invertible; the density is constant on the ellipses $\\langle x-m,V^{-1}(x-m)\\rangle=r^2$, whose axes point along the eigenvectors of $V$ with half-lengths $r\\sqrt{\\lambda_i}$. Middle: $V$ diagonal; uncorrelated coordinates of a Gaussian vector are independent and the density factorises into its marginals. Right: $V$ singular; every $u\\in\\ker V$ gives $\\langle u,X\\rangle=\\langle u,m\\rangle$ almost surely, so $X$ lives on the line $m+(\\ker V)^\\perp$ and has no density.",
+      "widget": null
+    },
+    "6.7": {
+      "short": "Weak law of large numbers",
+      "summary": "For i.i.d. variables with finite variance the sample mean converges in probability to $\\E X_1$: Chebyshev gives $\\P(|S_n/n-\\E X_1|>\\eps)\\le\\operatorname{var}(X_1)/(n\\eps^2)$.",
+      "major": true,
+      "deps": [
+        {
+          "id": "2.13",
+          "why": "independent (i.i.d.) random variables"
+        },
+        {
+          "id": "2.19",
+          "why": "convergence in probability"
+        },
+        {
+          "id": "4.16",
+          "why": "variance of the sample mean"
+        },
+        {
+          "id": "3.28",
+          "why": "independence makes covariances vanish, so variances add"
+        },
+        {
+          "id": "4.2",
+          "why": "Chebyshev's inequality"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "weak law of large numbers",
+          "sort": "weak law of large numbers"
+        },
+        {
+          "term": "law of large numbers",
+          "sort": "law of large numbers"
+        },
+        {
+          "term": "sample mean",
+          "sort": "sample mean"
+        }
+      ],
+      "figure": "figs/new/6.7.svg",
+      "figure_caption": "Left: the pointwise inequality $\\1_{\\{|x|>\\eps\\}}\\le x^2/\\eps^2$, integrated against the law of $S_n/n-m$ (grey; $n=4$ summands $N(m,1)$), is Chebyshev's inequality $\\P(|S_n/n-m|>\\eps)\\le\\operatorname{var}(X_1)/(n\\eps^2)$. Right: for $X_i\\sim N(m,1)$ and $\\eps=0.8$ the exact probability (dots) decays much faster than the bound $1/(n\\eps^2)$, but the crude bound already tends to $0$.",
+      "widget": null
+    },
+    "6.8": {
+      "short": "Strong law (fourth moment)",
+      "summary": "Independent variables with common mean $m$ and $\\E X_n^4\\le M$ satisfy $S_n/n\\to m$ almost surely; after centring, $\\E\\sum_n(S_n/n)^4\\le3M\\sum_n n^{-2}<\\infty$.",
+      "major": true,
+      "deps": [
+        {
+          "id": "2.13",
+          "why": "independent random variables"
+        },
+        {
+          "id": "2.19",
+          "why": "almost-sure convergence"
+        },
+        {
+          "id": "4.1",
+          "why": "L⁴ ⊂ Lᵖ for p ≤ 4 on a probability space"
+        },
+        {
+          "id": "3.28",
+          "why": "independence factorises E(X_iX_j³), E(X_i²X_j²), …"
+        },
+        {
+          "id": "4.6",
+          "why": "Cauchy–Schwarz: E X_i² ≤ (E X_i⁴)^{1/2}"
+        },
+        {
+          "id": "3.5",
+          "why": "monotone convergence for series: E Σ (S_n/n)⁴ = Σ E (S_n/n)⁴"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "strong law of large numbers, fourth-moment version",
+          "sort": "strong law of large numbers fourth moment"
+        },
+        {
+          "term": "fourth moment",
+          "sort": "fourth moment"
+        }
+      ],
+      "figure": "figs/new/6.8.svg",
+      "figure_caption": "Five independent paths with summands $\\pm1$ for odd $n$ and $\\mathrm U(-\\sqrt3,\\sqrt3)$ for even $n$: different laws, mean $0$, $\\E X_n^4\\le M=9/5$ (log scale in $n$). Left: each path of $S_n/n$ ends up inside the band $\\pm\\eps$, $\\eps=0.1$. Right: along each path the series $\\sum_k(S_k/k)^4$ converges, as it must since its mean is finite (dashed: $\\E\\sum_{k\\le n}(S_k/k)^4$, bounded by $3M\\pi^2/6$); hence $(S_n/n)^4\\to0$.",
+      "widget": "widgets/6.8.js"
+    },
+    "6.9": {
+      "short": "Central limit theorem",
+      "summary": "For i.i.d. centred variables with unit variance, $S_n/\\sqrt n\\to N(0,1)$ in distribution: Taylor gives $\\varphi(u/\\sqrt n)^n=(1-\\frac{u^2}{2n}+o(\\frac1n))^n\\to e^{-u^2/2}$; conclude with Lévy's criterion.",
+      "major": true,
+      "deps": [
+        {
+          "id": "6.4",
+          "why": "Lévy's criterion: pointwise convergence of characteristic functions suffices"
+        },
+        {
+          "id": "5.6",
+          "why": "characteristic functions"
+        },
+        {
+          "id": "3.14",
+          "why": "differentiate φ twice under the expectation"
+        },
+        {
+          "id": "3.28",
+          "why": "independence factorises the characteristic function of S_n/√n into φ(u/√n)ⁿ"
+        },
+        {
+          "id": "4.16",
+          "why": "mean 0 and variance 1"
+        },
+        {
+          "id": "4.6",
+          "why": "Cauchy–Schwarz: E|X| ≤ (E X²)^{1/2}"
+        },
+        {
+          "id": "5.9",
+          "why": "N(0,1) has characteristic function e^{−u²/2} (§5.2)"
+        },
+        {
+          "id": "2.21",
+          "why": "convergence in distribution"
+        },
+        {
+          "id": "6.2",
+          "why": "weak convergence"
+        },
+        {
+          "id": "6.3",
+          "why": "for d = 1, weak convergence is convergence in distribution"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "central limit theorem",
+          "sort": "central limit theorem"
+        },
+        {
+          "term": "normalised sum $S_n/\\sqrt n$",
+          "sort": "normalised sum"
+        },
+        {
+          "term": "Taylor expansion of a characteristic function",
+          "sort": "Taylor expansion of a characteristic function"
+        }
+      ],
+      "figure": "figs/new/6.9.svg",
+      "figure_caption": "The proof for Rademacher summands $X_i=\\pm1$, where $\\varphi(u)=\\cos u$. Left: near $0$, $\\cos v=1-v^2/2+o(v^2)$, and the argument $v=u/\\sqrt n$ (dots, $u=2$) enters that region as $n$ grows. Right: $\\varphi(u/\\sqrt n)^n=\\cos^n(u/\\sqrt n)\\to e^{-u^2/2}$. The bumps at $u=k\\pi\\sqrt n$ come from the lattice values of $S_n$; they drift to infinity, so the convergence is pointwise but not uniform on $\\R$, which is all Lévy's criterion needs.",
+      "widget": "widgets/6.9.js"
+    },
+    "6.10": {
+      "short": "CLT in ℝᵈ, scaling, LIL",
+      "summary": "Extensions: the CLT in $\\R^d$ via the Cramér–Wold device; $\\sqrt n(\\overline X_n-m)\\to N(0,\\sigma^2)$ in distribution; the law of the iterated logarithm $\\limsup_n S_n/\\sqrt{2n\\log\\log n}=1$ a.s.",
+      "deps": [
+        {
+          "id": "6.9",
+          "why": "the central limit theorem being extended"
+        },
+        {
+          "id": "6.6",
+          "why": "Gaussian vectors, for the ℝᵈ version"
+        },
+        {
+          "id": "6.4",
+          "why": "Cramér–Wold follows from Lévy's criterion, since φ_X(u) = φ_{⟨u,X⟩}(1)"
+        },
+        {
+          "id": "6.2",
+          "why": "weak convergence in ℝᵈ"
+        },
+        {
+          "id": "2.19",
+          "why": "convergence in probability and almost surely, which the CLT does not give"
+        }
+      ],
+      "parent": "6.9",
+      "index_terms": [
+        {
+          "term": "Cramér–Wold device",
+          "sort": "Cramer-Wold device"
+        },
+        {
+          "term": "law of the iterated logarithm",
+          "sort": "law of the iterated logarithm"
+        },
+        {
+          "term": "multivariate central limit theorem",
+          "sort": "multivariate central limit theorem"
+        },
+        {
+          "term": "empirical mean, fluctuations of",
+          "sort": "empirical mean fluctuations"
+        }
+      ],
+      "figure": "figs/new/6.10.svg",
+      "figure_caption": "Two simple random walks $S_n$ (steps $\\pm1$) up to $n=20\\,000$, against the CLT scale $\\pm\\sqrt n$ (dashed) and the iterated-logarithm envelope $\\pm\\sqrt{2n\\log\\log n}$ (orange). At a fixed time $S_n/\\sqrt n$ is approximately $N(0,1)$, but along each path excursions beyond $\\pm\\sqrt n$, of both signs, keep occurring: almost surely $S_n/\\sqrt{2n\\log\\log n}$ has $\\limsup$ equal to $1$ and $\\liminf$ equal to $-1$, so $S_n/\\sqrt n$ has no almost-sure limit.",
+      "widget": null
+    },
+    "6.11": {
+      "short": "Continuous mapping & Slutsky",
+      "summary": "Weak convergence survives continuous maps and perturbations tending to $0$ in probability; Slutsky: if $Y_n\\to c$ in probability then $(X_n,Y_n)\\to(X,c)$ weakly, so $X_n+Y_n\\to X+c$, $X_nY_n\\to cX$.",
+      "major": false,
+      "deps": [
+        {
+          "id": "6.2",
+          "why": "weak convergence"
+        },
+        {
+          "id": "2.19",
+          "why": "convergence in probability"
+        },
+        {
+          "id": "2.5",
+          "why": "image measures: ∫ g dμ_{h(X)} = ∫ g∘h dμ_X"
+        },
+        {
+          "id": "6.3",
+          "why": "bounded Lipschitz test functions suffice"
+        }
+      ],
+      "parent": null,
+      "index_terms": [
+        {
+          "term": "continuous mapping theorem",
+          "sort": "continuous mapping theorem"
+        },
+        {
+          "term": "Slutsky's lemma",
+          "sort": "Slutsky's lemma"
+        }
+      ],
+      "figure": "figs/new/6.11.svg",
+      "figure_caption": "Slutsky's lemma for the studentised mean of i.i.d. $\\mathrm{Exp}(1)$ data: $X_n=\\sqrt n(\\overline X_n-1)\\to N(0,1)$ by the central limit theorem, and the sample standard deviation $Y_n$ tends to $\\sigma=1$ in probability. The cloud of $(X_n,Y_n)$ (450 samples) collapses onto the line $y=1$ although $X_n$ and $Y_n$ are dependent: $(X_n,Y_n)\\to(X,1)$ weakly. The map $h(x,y)=x/y$, continuous on $\\{y>0\\}$, then gives $T_n=X_n/Y_n\\to N(0,1)$ (histogram of 6000 samples, $n=500$).",
+      "widget": null
+    }
+  },
+  "prose": {},
+  "figures": {},
+  "issues": [
+    "p76 consists only of the layout command `\\Needspace{9cm}` (capital N), which strip_layout does not remove (it only strips lowercase \\needspace); it should be dropped rather than shown after 6.6.",
+    "Proof of 6.4, part 1, last step: from $\\int h f_X=\\int h\\,\\mathrm{d}\\mu_X$ for $h\\in C_c$ one concludes 'Thus $\\mu_X$ has probability density $f_X$'. Strictly one should first note $\\int f_X=1$ (take $0\\le h_k\\uparrow1$ in $C_c$ and use monotone convergence on both sides), so that Exercise 6.1 applies to two probability measures (or invoke uniqueness of Radon measures given their integrals on $C_c$). One-line gap.",
+    "Proofs of 6.4 (part 2) and 6.11 (part 2) only test compactly supported Lipschitz, resp. bounded Lipschitz, functions and then conclude weak convergence; this silently uses Remark 6.3(1) ($C_c^\\infty$ test functions suffice when the limit is a probability measure). An explicit cross-reference would help; I listed 6.3 as a dependency of both.",
+    "Remark 6.10(3): 'Indeed, $S_n/\\sqrt{2n\\log\\log n}\\to0$ in probability' does not justify the preceding sentence; it is a separate observation (it follows from Chebyshev, the variance being $1/(2\\log\\log n)$). Consider 'Note that' instead of 'Indeed'.",
+    "Several items rely on the one-dimensional and multivariate Gaussian density $g_t$ and its characteristic function $e^{-t|u|^2/2}$, which are computed in the unnumbered prose leading Definition 5.9 (§5.2). I cited 5.9 for them (deps of 6.5, 6.6, 6.9).",
+    "Exercise 6.1 is given parent 6.2 (it precedes and motivates the definition of weak convergence and gives uniqueness of weak limits); 6.4 also uses it in its proof.",
+    "Index: 'Lévy's continuity theorem' is added as the standard alternative name of Lévy's criterion; drop it if only the notes' own terminology is wanted.",
+    "Figures: F20 (owner 6.7), F21 (6.9), F28 and F29 (6.4) are correctly owned; no reassignment. New SVGs were also made for 6.4, 6.7 and 6.9 because they complement the TikZ pictures (concrete Gaussian smoothing of a discrete law; Chebyshev mechanism and bound versus exact probability; characteristic-function convergence with lattice revivals). F28/F29 are flowcharts of the proof, F20/F21 show densities.",
+    "Widgets: widgets/6.9.js (exact law and characteristic function of the standardised sum for Uniform, Exponential, Bernoulli(p) and die summands, with the Kolmogorov distance; no sampling noise) and widgets/6.8.js (resampled paths of S_n/n, including Cauchy summands for which the law of large numbers fails). Neither uses timers."
+  ]
+}

@@ -1,0 +1,942 @@
+{
+ "chapter": 4,
+ "nodes": {
+  "4.1": {
+   "short": "Lᵖ space and Lᵖ norm",
+   "summary": "$L^p(\\mu)$ consists of the measurable $f$ with $\\|f\\|_p=(\\int_E|f|^p\\,\\dd\\mu)^{1/p}<\\infty$, or $\\|f\\|_\\infty=\\esssup|f|<\\infty$; $f_n\\to f$ in $L^p$ means $\\|f_n-f\\|_p\\to0$.",
+   "deps": [
+    {
+     "id": "2.1",
+     "why": "elements of Lᵖ are measurable functions"
+    },
+    {
+     "id": "3.2",
+     "why": "‖f‖ₚ is built from the integral of the nonnegative function |f|ᵖ"
+    },
+    {
+     "id": "2.18",
+     "why": "the essential supremum is defined through “|f| ≤ λ a.e.”"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "$L^p$ space",
+     "sort": "Lp space"
+    },
+    {
+     "term": "$L^p$ norm",
+     "sort": "Lp norm"
+    },
+    {
+     "term": "$L^\\infty$ space",
+     "sort": "L-infinity space"
+    },
+    {
+     "term": "essential supremum",
+     "sort": "essential supremum"
+    },
+    {
+     "term": "convergence in $L^p$",
+     "sort": "convergence in Lp"
+    },
+    {
+     "term": "norm (on a vector space)",
+     "sort": "norm"
+    }
+   ],
+   "figure": "figs/new/4.1.svg",
+   "figure_caption": "Left: the unit balls $\\{\\|x\\|_p\\le1\\}$ of $\\R^2$ (counting measure on two points) for $p=1,2,4,\\infty$; they grow with $p$ because $\\|x\\|_p$ decreases in $p$. Right: $\\|f\\|_\\infty$ is the least level $\\lambda$ with $|f|\\le\\lambda$ a.e.; a spike at a single point (a null set) raises $\\sup|f|$ but not $\\|f\\|_\\infty$.",
+   "widget": null
+  },
+  "4.2": {
+   "short": "Markov's inequality",
+   "summary": "For measurable $f\\ge0$ and $\\lambda>0$, $\\mu(f\\ge\\lambda)\\le\\mu(f)/\\lambda$: integrate the inequality $\\lambda\\1_{\\{f\\ge\\lambda\\}}\\le f$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "3.2",
+     "why": "μ(f) is the integral of a nonnegative measurable function"
+    },
+    {
+     "id": "3.1",
+     "why": "the simple function λ1{f≥λ} has integral λμ(f ≥ λ)"
+    },
+    {
+     "id": "3.7",
+     "why": "monotonicity of the integral of nonnegative functions"
+    },
+    {
+     "id": "2.1",
+     "why": "{f ≥ λ} is measurable because f is"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Markov's inequality",
+     "sort": "Markov's inequality"
+    },
+    {
+     "term": "Chebyshev's inequality",
+     "sort": "Chebyshev's inequality"
+    }
+   ],
+   "figure": "figs/new/4.2.svg",
+   "figure_caption": "The orange rectangles have height $\\lambda$ over the set $\\{f\\ge\\lambda\\}$: together they are the graph of $\\lambda\\1_{\\{f\\ge\\lambda\\}}\\le f$, so their area $\\lambda\\,\\mu(f\\ge\\lambda)$ is at most the whole shaded area $\\mu(f)$ under $f$.",
+   "widget": null
+  },
+  "4.3": {
+   "short": "Convex function",
+   "summary": "$c:I\\to\\R$ is convex if $c(tx+(1-t)y)\\le tc(x)+(1-t)c(y)$; equivalently, secant slopes increase: $s(x,z)\\le s(z,y)$ whenever $x<z<y$.",
+   "deps": [],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "convex function",
+     "sort": "convex function"
+    },
+    {
+     "term": "secant slope",
+     "sort": "secant slope"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "4.4": {
+   "short": "Supporting line lemma",
+   "summary": "At an interior point $m$ of $I$, a convex $c$ has an affine minorant $ax+b\\le c(x)$ on all of $I$ touching it at $m$; take $a=\\sup_{x<m}s(x,m)$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "4.3",
+     "why": "increasing secant slopes make a finite and below every right-hand slope"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "supporting line (affine minorant)",
+     "sort": "supporting line"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "4.5": {
+   "short": "Jensen's inequality",
+   "summary": "If $X$ is integrable with values in an interval $I$ and $c:I\\to\\R$ is convex, then $\\E c(X)$ is well defined and $\\E c(X)\\ge c(\\E X)$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.4",
+     "why": "integrates the supporting line c(X) ≥ aX + b at m = EX"
+    },
+    {
+     "id": "4.3",
+     "why": "convex functions in the statement"
+    },
+    {
+     "id": "3.3",
+     "why": "E c(X) = E c⁺(X) − E c⁻(X) is well defined since E c⁻(X) < ∞"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity and monotonicity of the expectation"
+    },
+    {
+     "id": "3.7",
+     "why": "boundary case: EX at an endpoint of I forces X = EX a.s."
+    },
+    {
+     "id": "2.12",
+     "why": "X is a random variable"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Jensen's inequality",
+     "sort": "Jensen's inequality"
+    },
+    {
+     "term": "inclusion $L^q(\\P)\\subseteq L^p(\\P)$ for $p\\le q$",
+     "sort": "inclusion of Lp spaces on a probability space"
+    }
+   ],
+   "figure": "figs/new/4.5.svg",
+   "figure_caption": "$X$ takes the values $0.4,\\ 1,\\ 3.7$ with probabilities $0.3,\\ 0.4,\\ 0.3$, so $\\E X=1.63$; here $c(x)=0.4+0.22x^2$. All points $(x_i,c(x_i))$ lie above the supporting line $\\ell$ at $m=\\E X$, hence so does their weighted average $(\\E X,\\E c(X))$: $\\E c(X)\\approx1.40\\ge c(\\E X)=\\ell(\\E X)\\approx0.98$.",
+   "widget": null
+  },
+  "4.6": {
+   "short": "Hölder's inequality",
+   "summary": "For conjugate exponents $p^{-1}+q^{-1}=1$ and measurable $f,g$: $\\mu(|fg|)\\le\\|f\\|_p\\|g\\|_q$; the case $p=q=2$ is the Cauchy–Schwarz inequality.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.1",
+     "why": "the Lᵖ and L^q norms in the statement"
+    },
+    {
+     "id": "3.16",
+     "why": "change of measure: P(A) = ∫_A |f|ᵖ dμ is a probability measure with density |f|ᵖ"
+    },
+    {
+     "id": "4.5",
+     "why": "E Z ≤ (E Z^q)^{1/q} under the new measure (the consequence of Jensen stated after it)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Hölder's inequality",
+     "sort": "Holder's inequality"
+    },
+    {
+     "term": "Cauchy–Schwarz inequality",
+     "sort": "Cauchy-Schwarz inequality"
+    },
+    {
+     "term": "conjugate exponents",
+     "sort": "conjugate exponents"
+    }
+   ],
+   "figure": "figs/new/4.6.svg",
+   "figure_caption": "$\\R^2$ with counting measure, $p=4$, $q=4/3$. For $x$ on the unit sphere of $\\|\\cdot\\|_4$, the vector $y_i=\\sgn(x_i)|x_i|^3$ has $\\|y\\|_{4/3}=1=\\langle x,y\\rangle$: equality in Hölder. For every $z$ in the unit ball $B_4$, $\\langle z,y\\rangle\\le\\|z\\|_4\\|y\\|_{4/3}\\le1$, so the green line $\\langle z,y\\rangle=1$, perpendicular to $y$, supports $B_4$ at $x$.",
+   "widget": "widgets/4.6.js"
+  },
+  "4.7": {
+   "short": "Minkowski's inequality",
+   "summary": "For $1\\le p\\le\\infty$ and measurable $f,g$: $\\|f+g\\|_p\\le\\|f\\|_p+\\|g\\|_p$, the triangle inequality that makes $\\|\\cdot\\|_p$ a seminorm on $L^p$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.6",
+     "why": "Hölder applied to |f+g|^{p−1}|f| and |f+g|^{p−1}|g|, with q(p−1) = p"
+    },
+    {
+     "id": "4.1",
+     "why": "the Lᵖ norms in the statement"
+    },
+    {
+     "id": "3.7",
+     "why": "integrating |f+g|ᵖ ≤ 2ᵖ(|f|ᵖ + |g|ᵖ) shows f + g ∈ Lᵖ"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Minkowski's inequality",
+     "sort": "Minkowski's inequality"
+    },
+    {
+     "term": "triangle inequality (for $\\|\\cdot\\|_p$)",
+     "sort": "triangle inequality"
+    }
+   ],
+   "figure": "figs/new/4.7.svg",
+   "figure_caption": "For a positively homogeneous $\\|\\cdot\\|$, the triangle inequality is equivalent to convexity of the unit ball: with $u=f/\\|f\\|_p$, $w=g/\\|g\\|_p$ and $t=\\|f\\|_p/(\\|f\\|_p+\\|g\\|_p)$, the point $(f+g)/(\\|f\\|_p+\\|g\\|_p)=tu+(1-t)w$ lies on the chord $[u,w]$. Left ($p=3$, $f=(2,0.5)$, $g=(0.4,1.5)$): the chord stays inside. Right ($p=\\tfrac12$, excluded): no convexity, and $\\|e_1+e_2\\|_{1/2}=4>2$.",
+   "widget": null
+  },
+  "4.8": {
+   "short": "Lᵖ as classes mod a.e.",
+   "summary": "Identifying functions equal almost everywhere, $f\\sim g$, gives the normed space $\\mathcal L^p(\\mu)=L^p(\\mu)/{\\sim}$ of classes $[f]$, with $\\|[f]\\|_p=\\|f\\|_p$.",
+   "deps": [
+    {
+     "id": "4.1",
+     "why": "the quotient is taken of Lᵖ"
+    },
+    {
+     "id": "2.18",
+     "why": "equality almost everywhere defines ∼"
+    },
+    {
+     "id": "4.7",
+     "why": "Minkowski gives the triangle inequality"
+    },
+    {
+     "id": "3.7",
+     "why": "‖f‖ₚ = 0 iff f = 0 a.e., so the norm is definite on classes"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "$\\mathcal L^p(\\mu)$ (classes of functions equal a.e.)",
+     "sort": "Lp(mu) classes of functions equal a.e."
+    },
+    {
+     "term": "equivalence class $[f]$",
+     "sort": "equivalence class [f]"
+    },
+    {
+     "term": "normed vector space",
+     "sort": "normed vector space"
+    }
+   ],
+   "figure": "figs/new/4.8.svg",
+   "figure_caption": "$g$ differs from $f$ only at three points, a null set for Lebesgue measure on $[0,1]$, so $f\\sim g$. The difference $|f-g|$ vanishes a.e., $\\|f-g\\|_p=0$, and $f$, $g$ define the same element $[f]=[g]$ of $\\mathcal L^p$; without this identification $\\|\\cdot\\|_p$ would vanish on the nonzero function $f-g$.",
+   "widget": null
+  },
+  "4.9": {
+   "short": "Complete / Banach space",
+   "summary": "A normed vector space is complete if every Cauchy sequence in it converges to an element of the space; a complete normed space is a Banach space.",
+   "deps": [],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "complete normed space",
+     "sort": "complete normed space"
+    },
+    {
+     "term": "Banach space",
+     "sort": "Banach space"
+    },
+    {
+     "term": "Cauchy sequence",
+     "sort": "Cauchy sequence"
+    }
+   ],
+   "figure": "figs/new/4.9.svg",
+   "figure_caption": "The continuous ramps $f_n$ (slope $n$ around $\\tfrac12$) satisfy $\\|f_n-\\1_{(1/2,1]}\\|_1=\\frac1{4n}$, so they form a Cauchy sequence in $(C[0,1],\\|\\cdot\\|_1)$. Its only candidate limit is the step $\\1_{(1/2,1]}$, which is not a.e. equal to any continuous function: this normed space is not complete. In $L^1[0,1]$ the limit exists (Theorem 4.10).",
+   "widget": null
+  },
+  "4.10": {
+   "short": "Completeness of Lᵖ",
+   "summary": "For $1\\le p\\le\\infty$, $L^p$ is a Banach space: every $\\|\\cdot\\|_p$-Cauchy sequence $(f_n)$ has a limit $f\\in L^p$ with $\\|f_n-f\\|_p\\to0$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.9",
+     "why": "definition of a Banach space"
+    },
+    {
+     "id": "4.8",
+     "why": "Lᵖ as a normed space of a.e. classes"
+    },
+    {
+     "id": "4.7",
+     "why": "Minkowski bounds ‖Σ|f_{n_{k+1}} − f_{n_k}|‖ₚ by Σ 2^{−k}"
+    },
+    {
+     "id": "3.4",
+     "why": "monotone convergence for the infinite sum"
+    },
+    {
+     "id": "3.10",
+     "why": "Fatou gives ‖f_n − f‖ₚᵖ ≤ liminf_k ‖f_n − f_{n_k}‖ₚᵖ ≤ εᵖ"
+    },
+    {
+     "id": "2.18",
+     "why": "the fast subsequence converges off a null set"
+    },
+    {
+     "id": "2.2",
+     "why": "the pointwise limit f is measurable"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "completeness of $L^p$",
+     "sort": "completeness of Lp"
+    }
+   ],
+   "figure": "figs/new/4.10.svg",
+   "figure_caption": "The “typewriter” indicators $f_n$ sweep $[0,1]$ with dyadic intervals of lengths $\\tfrac12,\\tfrac14,\\tfrac18,\\dots$, so $\\|f_n\\|_1\\to0$: $(f_n)$ is Cauchy in $L^1$ with limit $0$, yet $f_n(x)=1$ infinitely often at every $x$ (red dots at $x=0.6$). This is why the proof extracts a fast subsequence with $\\|f_{n_{k+1}}-f_{n_k}\\|_p\\le2^{-k}$ (blue rows, $n_k=2^k-1$), which converges a.e., and identifies the limit with Fatou’s lemma.",
+   "widget": null
+  },
+  "4.11": {
+   "short": "L¹ as completion of C[0,1]",
+   "summary": "On $[0,1]$, continuous functions, simple functions and step functions are dense in $L^1$, so $L^1$ is the completion of each of these spaces under $\\|\\cdot\\|_1$.",
+   "deps": [
+    {
+     "id": "4.10",
+     "why": "L¹-Cauchy sequences have limits in L¹"
+    },
+    {
+     "id": "4.9",
+     "why": "completeness, and hence completion"
+    },
+    {
+     "id": "1.24",
+     "why": "Lebesgue measure on [0,1]"
+    },
+    {
+     "id": "3.1",
+     "why": "simple functions"
+    }
+   ],
+   "parent": "4.10",
+   "index_terms": [
+    {
+     "term": "completion (of a normed space)",
+     "sort": "completion"
+    },
+    {
+     "term": "density of continuous and step functions in $L^1$",
+     "sort": "density of continuous and step functions in L1"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "4.12": {
+   "short": "Inner product, Hilbert space",
+   "summary": "An inner product is a symmetric bilinear form with $\\langle v,v\\rangle>0$ for $v\\ne0$; it induces the norm $\\sqrt{\\langle v,v\\rangle}$, and a complete inner product space is a Hilbert space.",
+   "deps": [
+    {
+     "id": "4.9",
+     "why": "a Hilbert space is complete for the induced norm"
+    },
+    {
+     "id": "4.6",
+     "why": "Cauchy–Schwarz gives the triangle inequality of the induced norm (remark after the definition)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "inner product",
+     "sort": "inner product"
+    },
+    {
+     "term": "Hilbert space",
+     "sort": "Hilbert space"
+    },
+    {
+     "term": "norm induced by an inner product",
+     "sort": "norm induced by an inner product"
+    }
+   ],
+   "figure": "figs/new/4.12.svg",
+   "figure_caption": "In $\\R^2$ with the dot product, $v=(3,0)$ and $w=(1.5,2)$. The shadow of $w$ on the line of $v$ has length $\\langle v,w\\rangle/\\|v\\|=1.5\\le\\|w\\|=2.5$: this is Cauchy–Schwarz, $|\\langle v,w\\rangle|\\le\\|v\\|\\|w\\|$. Expanding $\\|v+w\\|^2=\\|v\\|^2+2\\langle v,w\\rangle+\\|w\\|^2\\le(\\|v\\|+\\|w\\|)^2$ gives the triangle inequality for the induced norm.",
+   "widget": null
+  },
+  "4.13": {
+   "short": "L² is a Hilbert space",
+   "summary": "$L^2(\\mu)$ with $\\langle f,g\\rangle=\\int_E fg\\,\\dd\\mu$ is a Hilbert space: Cauchy–Schwarz makes the pairing finite, and completeness of $L^2$ does the rest.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.12",
+     "why": "definition of a Hilbert space"
+    },
+    {
+     "id": "4.10",
+     "why": "completeness of L² (p = 2)"
+    },
+    {
+     "id": "4.6",
+     "why": "Cauchy–Schwarz: fg is integrable"
+    },
+    {
+     "id": "4.8",
+     "why": "⟨f, f⟩ = 0 only for the class of 0"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity of the integral gives bilinearity"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "$L^2$ inner product",
+     "sort": "L2 inner product"
+    },
+    {
+     "term": "parallelogram law",
+     "sort": "parallelogram law"
+    },
+    {
+     "term": "orthogonal vectors, $f\\perp g$",
+     "sort": "orthogonal vectors"
+    },
+    {
+     "term": "Pythagoras' theorem",
+     "sort": "Pythagoras' theorem"
+    }
+   ],
+   "figure": "figs/new/4.13.svg",
+   "figure_caption": "Functions are vectors in $L^2[0,1]$. For $f(x)=x$ and $g(x)=3x-2$, the product $fg$ has a negative and a positive lobe of equal area $4/27$, so $\\langle f,g\\rangle=\\int_0^1fg\\,\\dd x=0$ and $f\\perp g$. Pythagoras follows: $\\|f+g\\|_2^2=\\tfrac43=\\tfrac13+1=\\|f\\|_2^2+\\|g\\|_2^2$.",
+   "widget": null
+  },
+  "4.14": {
+   "short": "Orthogonal complement V⊥",
+   "summary": "$V^\\perp$ is the set of vectors orthogonal to every element of $V$; $V$ is closed if it contains the limits of its convergent sequences.",
+   "deps": [
+    {
+     "id": "4.12",
+     "why": "inner product and Hilbert space"
+    },
+    {
+     "id": "4.13",
+     "why": "orthogonality f ⊥ g, introduced after it"
+    },
+    {
+     "id": "4.8",
+     "why": "in L², closedness is meant for a.e. classes"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "orthogonal complement",
+     "sort": "orthogonal complement"
+    },
+    {
+     "term": "closed subspace",
+     "sort": "closed subspace"
+    }
+   ],
+   "figure": "figs/new/4.14.svg",
+   "figure_caption": "Left: in $\\R^3$ the complement of a plane $V$ is its normal line $V^\\perp$. Right: in $L^2[0,1]$, $V=\\{f:f=0\\text{ a.e. on }[0,\\tfrac12]\\}$ has $V^\\perp=\\{g:g=0\\text{ a.e. on }[\\tfrac12,1]\\}$ (if $g\\perp V$, test it against $f=g\\1_{[1/2,1]}$). $V$ is closed: if $f_n\\in V$ and $f_n\\to f$ in $L^2$, then $\\int_0^{1/2}f^2\\le\\|f-f_n\\|_2^2\\to0$.",
+   "widget": null
+  },
+  "4.15": {
+   "short": "Orthogonal projection",
+   "summary": "For a closed subspace $V$ of a Hilbert space, every $f$ splits uniquely as $f=v+u$ with $v\\in V$, $u\\perp V$; $v$ is the point of $V$ nearest to $f$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.12",
+     "why": "completeness of H makes the minimizing sequence converge"
+    },
+    {
+     "id": "4.14",
+     "why": "V is closed; u lies in V⊥"
+    },
+    {
+     "id": "4.13",
+     "why": "the parallelogram law and Pythagoras, stated after it"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "orthogonal projection",
+     "sort": "orthogonal projection"
+    },
+    {
+     "term": "orthogonal decomposition",
+     "sort": "orthogonal decomposition"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "4.16": {
+   "short": "Covariance and variance",
+   "summary": "For $X,Y\\in L^2(\\P)$, $\\operatorname{cov}(X,Y)=\\langle X-\\E X,Y-\\E Y\\rangle$ and $\\operatorname{var}(X)=\\operatorname{cov}(X,X)$; centered variables with zero covariance are orthogonal, $X\\perp Y$.",
+   "deps": [
+    {
+     "id": "4.13",
+     "why": "the L² inner product"
+    },
+    {
+     "id": "2.12",
+     "why": "random variables on a probability space"
+    },
+    {
+     "id": "4.5",
+     "why": "L²(P) ⊆ L¹(P), so EX is finite (consequence of Jensen)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "covariance",
+     "sort": "covariance"
+    },
+    {
+     "term": "variance",
+     "sort": "variance"
+    },
+    {
+     "term": "centered random variable",
+     "sort": "centered random variable"
+    },
+    {
+     "term": "orthogonal random variables",
+     "sort": "orthogonal random variables"
+    }
+   ],
+   "figure": "figs/new/4.16.svg",
+   "figure_caption": "In $L^2(\\P)$ the constants form the line $\\R\\1$, and $X=(\\E X)\\1+(X-\\E X)$ is the orthogonal decomposition of $X$ along it: $X-\\E X$ lies in the plane $\\1^\\perp$ of centered variables. The variance is the squared length of $X-\\E X$, and the covariance is the inner product of the centered parts, $\\operatorname{cov}(X,Y)=\\|X-\\E X\\|_2\\|Y-\\E Y\\|_2\\cos\\theta$.",
+   "widget": null
+  },
+  "4.17": {
+   "short": "Conditional expectation",
+   "summary": "For a sub-$\\sigma$-algebra $\\mathcal G\\subseteq\\F$, $\\E(X\\mid\\mathcal G)$ is the orthogonal projection of $X\\in L^2(\\Omega,\\F,\\P)$ onto the closed subspace $L^2(\\Omega,\\mathcal G,\\P)$.",
+   "deps": [
+    {
+     "id": "4.15",
+     "why": "orthogonal projection onto a closed subspace"
+    },
+    {
+     "id": "4.13",
+     "why": "L²(Ω, F, P) is a Hilbert space"
+    },
+    {
+     "id": "4.14",
+     "why": "closed subspaces"
+    },
+    {
+     "id": "4.10",
+     "why": "L²(Ω, G, P) is complete, hence closed in L²(Ω, F, P)"
+    },
+    {
+     "id": "1.1",
+     "why": "sub-σ-algebras"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "conditional expectation",
+     "sort": "conditional expectation"
+    },
+    {
+     "term": "sub-$\\sigma$-algebra",
+     "sort": "sub-sigma-algebra"
+    }
+   ],
+   "figure": "figs/new/4.17.svg",
+   "figure_caption": "The plane is $L^2(\\Omega,\\mathcal G,\\P)$. $\\E(X\\mid\\mathcal G)$ is the foot of the perpendicular from $X$: the error $X-\\E(X\\mid\\mathcal G)$ is orthogonal to every $Z\\in L^2(\\Omega,\\mathcal G,\\P)$, so $\\E(X\\mid\\mathcal G)$ is the best $\\mathcal G$-measurable predictor of $X$ in mean square. The constants form a line in the plane; projecting $X$, or $\\E(X\\mid\\mathcal G)$, onto it gives $\\E X$ (the trivial partition in Proposition 4.18).",
+   "widget": null
+  },
+  "4.18": {
+   "short": "Conditioning on a partition",
+   "summary": "If $\\mathcal G$ is generated by a countable partition $(G_n)$, then $\\E(X\\mid\\mathcal G)=\\sum_n\\frac{\\E(X\\1_{G_n})}{\\P(G_n)}\\1_{G_n}$ a.s.: average $X$ over each cell.",
+   "major": false,
+   "deps": [
+    {
+     "id": "4.17",
+     "why": "conditional expectation as an orthogonal projection"
+    },
+    {
+     "id": "4.15",
+     "why": "the projection is the Y ∈ V with X − Y ⊥ V"
+    },
+    {
+     "id": "4.6",
+     "why": "Cauchy–Schwarz gives E(Y²) ≤ E(X²)"
+    },
+    {
+     "id": "1.7",
+     "why": "G = σ(G_n) is a generated σ-algebra"
+    },
+    {
+     "id": "3.5",
+     "why": "E(Y²) computed as a sum over the cells"
+    },
+    {
+     "id": "2.12",
+     "why": "variables equal a.s. have the same law"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "conditional expectation given an event, $\\E(X\\mid G_n)$",
+     "sort": "conditional expectation given an event"
+    },
+    {
+     "term": "countable partition",
+     "sort": "partition (countable)"
+    }
+   ],
+   "figure": "figs/new/4.18.svg",
+   "figure_caption": "$\\Omega=\\{1,\\dots,6\\}$ with the uniform probability, $X=(1,2,6,7,3,5)$, $G_1=\\{1,2,3\\}$, $G_2=\\{4,5,6\\}$. Then $Y=\\E(X\\mid\\mathcal G)=3\\cdot\\1_{G_1}+5\\cdot\\1_{G_2}$. On each cell the excess of $X$ over $Y$ (blue) equals the deficit (orange), i.e. $\\E[(X-Y)\\1_{G_n}]=0$; and $\\E Y^2=17\\le\\E X^2=62/3$, as in the proof.",
+   "widget": null
+  },
+  "4.19": {
+   "short": "Example: dyadic partition",
+   "summary": "On $(0,1]$ with $G_n=(2^{-n},2^{1-n}]$ and $X(\\omega)=\\omega$, $\\E(X\\mid\\mathcal G)$ is the step function equal to the midpoint $3/2^{n+1}$ on $G_n$.",
+   "deps": [
+    {
+     "id": "4.18",
+     "why": "the partition formula"
+    },
+    {
+     "id": "1.24",
+     "why": "Lebesgue probability measure on (0,1]"
+    }
+   ],
+   "parent": "4.18",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "4.20": {
+   "short": "Bounded convergence theorem",
+   "summary": "If $X_n\\to X$ in probability and $|X_n|\\le C$ for all $n$, then $X_n\\to X$ in $L^1$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "2.19",
+     "why": "convergence in probability"
+    },
+    {
+     "id": "2.22",
+     "why": "an a.s. convergent subsequence gives |X| ≤ C"
+    },
+    {
+     "id": "4.1",
+     "why": "convergence in L¹"
+    },
+    {
+     "id": "3.8",
+     "why": "splitting and bounding the expectation"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "bounded convergence theorem",
+     "sort": "bounded convergence theorem"
+    }
+   ],
+   "figure": "figs/new/4.20.svg",
+   "figure_caption": "The error $|X_n-X|$ never exceeds $2C$. Where it is at most $\\varepsilon/2$ (blue) it contributes at most $\\varepsilon/2$ to $\\E|X_n-X|$; the spikes above $\\varepsilon/2$ (orange) live on $\\{|X_n-X|>\\varepsilon/2\\}$, whose probability tends to $0$, so they fit in boxes of height $2C$ and vanishing total width.",
+   "widget": null
+  },
+  "4.21": {
+   "short": "Little mass on small events",
+   "summary": "For integrable $X$, $I_X(\\delta)=\\sup\\{\\E(|X|\\1_A):\\P(A)\\le\\delta\\}\\downarrow0$ as $\\delta\\downarrow0$: an integrable variable carries little mass on events of small probability.",
+   "major": false,
+   "deps": [
+    {
+     "id": "4.1",
+     "why": "X ∈ L¹"
+    },
+    {
+     "id": "1.36",
+     "why": "the event {A_n infinitely often}"
+    },
+    {
+     "id": "1.37",
+     "why": "first Borel–Cantelli lemma: P(A_n i.o.) = 0"
+    },
+    {
+     "id": "3.11",
+     "why": "dominated convergence with dominating function |X|"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "$I_X(\\delta)$",
+     "sort": "IX(delta)"
+    },
+    {
+     "term": "absolute continuity of the integral",
+     "sort": "absolute continuity of the integral"
+    }
+   ],
+   "figure": "figs/new/4.21.svg",
+   "figure_caption": "For $X(\\omega)=\\omega^{-1/2}$ on $(0,1)$ (integrable, $\\E X=2$, but unbounded) the event of probability $\\delta$ carrying the most mass is $(0,\\delta)$, where $X$ is largest, so $I_X(\\delta)=\\int_0^\\delta\\omega^{-1/2}\\,\\dd\\omega=2\\sqrt\\delta\\downarrow0$. Shaded: $\\delta=\\tfrac14$ (mass $1$) and $\\delta=\\tfrac1{16}$ (mass $\\tfrac12$).",
+   "widget": null
+  },
+  "4.22": {
+   "short": "Uniform integrability (UI)",
+   "summary": "A family $\\mathcal X\\subseteq L^1$ is uniformly integrable if it is bounded in $L^1$ and $I_{\\mathcal X}(\\delta)=\\sup_{X\\in\\mathcal X}I_X(\\delta)\\downarrow0$ as $\\delta\\downarrow0$.",
+   "deps": [
+    {
+     "id": "4.21",
+     "why": "I_X(δ), now required to vanish uniformly over the family"
+    },
+    {
+     "id": "4.1",
+     "why": "boundedness in L¹"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "uniformly integrable (UI)",
+     "sort": "uniformly integrable"
+    },
+    {
+     "term": "bounded in $L^1$",
+     "sort": "bounded in L1"
+    },
+    {
+     "term": "$I_{\\mathcal X}(\\delta)$",
+     "sort": "IX(delta) of a family"
+    }
+   ],
+   "figure": "figs/new/4.22.svg",
+   "figure_caption": "Each member has $I_X(\\delta)\\to0$ (Lemma 4.21); uniform integrability asks the same of the supremum over the family. Left: $X_n=n\\1_{(0,1/n)}$ has $I_{X_n}(\\delta)=\\min(n\\delta,1)$, and the supremum is $1$ for every $\\delta>0$: not UI, although $\\|X_n\\|_1=1$. Right: $Y_n=n\\1_{(0,1/n^2)}$ has $I_{Y_n}(\\delta)=\\min(n\\delta,1/n)$, whose supremum (thick) stays below $\\sqrt\\delta$: UI.",
+   "widget": null
+  },
+  "4.23": {
+   "short": "Lᵖ-bounded (p > 1) ⇒ UI",
+   "summary": "A family bounded in $L^p(\\P)$ for some $p>1$ is uniformly integrable, since Hölder gives $\\E(|X|\\1_A)\\le\\|X\\|_p\\,\\P(A)^{1-1/p}$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "4.6",
+     "why": "Hölder with g = 1_A"
+    },
+    {
+     "id": "4.22",
+     "why": "definition of uniform integrability"
+    },
+    {
+     "id": "4.5",
+     "why": "‖X‖₁ ≤ ‖X‖ₚ (consequence of Jensen) gives boundedness in L¹"
+    },
+    {
+     "id": "4.1",
+     "why": "boundedness in Lᵖ"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "bounded in $L^p$",
+     "sort": "bounded in Lp"
+    }
+   ],
+   "figure": "figs/new/4.23.svg",
+   "figure_caption": "Hölder with $g=\\1_A$ gives $\\E(|X|\\1_A)\\le\\|X\\|_p\\,\\P(A)^{1/q}$, $q=p/(p-1)$. If $\\|X\\|_p\\le1$ on $\\mathcal X$, then $I_{\\mathcal X}(\\delta)\\le\\delta^{1-1/p}$: the envelopes for $p=\\infty,4,2,\\tfrac43$ all tend to $0$, more slowly as $p\\downarrow1$; at $p=1$ the bound is the constant $\\sup_{\\mathcal X}\\|X\\|_1$ and gives nothing (Remark 4.24).",
+   "widget": null
+  },
+  "4.24": {
+   "short": "L¹-bounded but not UI",
+   "summary": "The lemma fails for $p=1$: $X_n=n\\1_{(0,1/n)}$ on $(0,1)$ has $\\|X_n\\|_1=1$, yet all of its mass sits on an event of probability $1/n$.",
+   "deps": [
+    {
+     "id": "4.22",
+     "why": "definition of uniform integrability"
+    },
+    {
+     "id": "4.23",
+     "why": "the lemma shown to be sharp at p = 1"
+    },
+    {
+     "id": "1.24",
+     "why": "Lebesgue probability measure on (0,1)"
+    }
+   ],
+   "parent": "4.23",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "4.25": {
+   "short": "Tail criterion for UI",
+   "summary": "$\\mathcal X$ is uniformly integrable iff $\\sup_{X\\in\\mathcal X}\\E[|X|\\1_{\\{|X|>K\\}}]\\to0$ as $K\\to\\infty$: no member keeps much mass above a high level.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.22",
+     "why": "definition of uniform integrability"
+    },
+    {
+     "id": "4.2",
+     "why": "Markov: P(|X| > K) ≤ E|X|/K ≤ δ uniformly over the family"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "tail criterion for uniform integrability",
+     "sort": "tail criterion for uniform integrability"
+    }
+   ],
+   "figure": "figs/new/4.25.svg",
+   "figure_caption": "One member, $X(\\omega)=\\omega^{-1/2}$, and the level $K=3$. The tail $\\E[|X|\\1_{\\{|X|>K\\}}]=2/K$ is the whole orange area. An event $A$ splits into $A\\cap\\{|X|>K\\}$, whose mass (dark orange) is at most the tail, and $A\\cap\\{|X|\\le K\\}$, whose mass (blue) is at most $K\\,\\P(A)$ (dashed box). Uniformly small tails and small $\\P(A)$ give uniform integrability; conversely, Markov makes $\\{|X|>K\\}$ uniformly unlikely.",
+   "widget": "widgets/4.25.js"
+  },
+  "4.26": {
+   "short": "UI and L¹ convergence",
+   "summary": "$X_n\\to X$ in $L^1$ (with $X,X_n\\in L^1$) if and only if $X_n\\to X$ in probability and the family $\\{X_n\\}$ is uniformly integrable.",
+   "major": true,
+   "deps": [
+    {
+     "id": "4.22",
+     "why": "uniform integrability"
+    },
+    {
+     "id": "2.19",
+     "why": "convergence in probability"
+    },
+    {
+     "id": "4.1",
+     "why": "convergence in L¹"
+    },
+    {
+     "id": "4.2",
+     "why": "Markov: L¹ convergence implies convergence in probability"
+    },
+    {
+     "id": "4.21",
+     "why": "finitely many integrable variables are UI"
+    },
+    {
+     "id": "2.22",
+     "why": "an a.s. convergent subsequence"
+    },
+    {
+     "id": "3.10",
+     "why": "Fatou gives X ∈ L¹"
+    },
+    {
+     "id": "4.20",
+     "why": "bounded convergence for the truncations X_n^K"
+    },
+    {
+     "id": "4.25",
+     "why": "the tail criterion controls the truncation errors uniformly in n"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "uniform integrability and $L^1$ convergence",
+     "sort": "uniform integrability and L1 convergence"
+    },
+    {
+     "term": "truncation $(-K)\\vee(X\\wedge K)$",
+     "sort": "truncation"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  }
+ },
+ "prose": {
+  "p45": "after:4.1",
+  "p46": "after:4.2",
+  "p47": "after:4.3",
+  "p48": "after:4.4",
+  "p49": "after:4.5",
+  "p52": "after:4.12",
+  "p53": "after:4.13"
+ },
+ "figures": {
+  "F13": "4.3",
+  "F14": "4.4"
+ },
+ "issues": [
+  "MATH SLIP, proof of Theorem 4.26 (tex ~l. 4079): 'the truncation error is supported on the tail: $\\E|X-X^K|=\\E[|X|\\1_{\\{|X|>K\\}}]$' is false as an equality, since $|X-X^K|=(|X|-K)\\1_{\\{|X|>K\\}}$ (e.g. $X\\equiv2K$ gives $K$ vs $2K$). It should read $\\E|X-X^K|=\\E[(|X|-K)\\1_{\\{|X|>K\\}}]\\le\\E[|X|\\1_{\\{|X|>K\\}}]$; only '≤' is used, and the displayed chain just above already has '≤'.",
+  "Prose block p60 is only the layout command '\\Needspace{11cm}' (just before Theorem 4.26). It has no content and should be dropped from the page (no 'drop' attachment exists, so it is left as lead of 4.26).",
+  "Conversion oddity: the chapter title and the titles of §4.1, §4.2, §4.3 and §4.5 contain raw '\\texorpdfstring{$L^p$}{Lp}' (also '$L^2$', '$L^1(\\P)$'); render the first argument.",
+  "Default attachments fixed: p45 (norm axioms, comments on Def 4.1), p46 (Markov applied to |g|^p), p47 (F13 + secant slopes, comments on Def 4.3), p48 (F14 + supporting line, comments on Lemma 4.4), p49 (‖X‖_p ≤ ‖X‖_q, a corollary of Jensen 4.5), p52 (triangle inequality of the induced norm, comments on Def 4.12) and p53 (geometry of L²: parallelogram law, orthogonality, Pythagoras; 'Its' refers to L² of Cor 4.13) all comment on the PREVIOUS item, so they are moved to 'after'. Accordingly F13 now belongs to 4.3 and F14 to 4.4.",
+  "F16 (owned by Theorem 4.26) has a commented-out caption in notes.tex (l. 4024) that could serve as its caption: 'Both sequences converge to 0 in probability. On the right, E(Y_n^2)=1 ensures uniform integrability and the areas vanish. On the left, area 1 persists on shrinking supports.'",
+  "Minor (not an error): p49 derives ‖X‖_p ≤ ‖X‖_q for bounded X and then approximates; for X ∈ L^q(P) Jensen applies directly since |X|^p ≤ 1 + |X|^q is integrable.",
+  "Notation FYI: Def 4.8 writes \\mathcal L^p for the quotient and L^p for the space of functions (the reverse of the most common convention), then p51 renames the quotient L^p; my summaries follow the notes.",
+  "Index/graph note: Lemma 4.21 has no name in the notes; I indexed it as 'absolute continuity of the integral' (its LaTeX label is lem:lp-absolute-continuity) and labelled the node 'Small events, small integrals'."
+ ]
+}

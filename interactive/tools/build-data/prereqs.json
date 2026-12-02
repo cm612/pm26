@@ -1,0 +1,1704 @@
+{
+  "source": {
+    "url": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf",
+    "title": "Schedules of Lecture Courses and Form of Examinations for the Mathematical Tripos 2026-27",
+    "publisher": "University of Cambridge, Faculty of Mathematics",
+    "year": "2026-27",
+    "revised": "19 August 2026",
+    "fetched": "2026-12-02",
+    "page_offset": 1,
+    "sections_read": "cover (title, TERM COURSES notes); Introduction p.1 (starred-topics rule); Part IA structure p.7; Part IA schedules pp.8-11; Part II dependencies table p.14; Part IB schedules pp.15-19 and 21-22; Part II general arrangements and upcoming changes pp.24-25; Probability and Measure p.36 (printed page numbers). Running headers of all printed pages 1-44 were mapped."
+  },
+  "pm_entry": {
+    "page": 37,
+    "printed_page": 36,
+    "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=37",
+    "header": "PROBABILITY AND MEASURE (D), 24 lectures, Michaelmas Term",
+    "prerequisites": "The entry opens with the single line 'Part IB Analysis II is essential.' It names no other course. The Part II dependencies table on printed p. 14 agrees: the Probability and Measure row carries one 'E' (a good understanding of the Part IB course is essential), for Analysis II, and leaves every other Part IB course blank (not directly relevant). Part IA courses are not covered by that table; the IA links in this file are editorial, based on what the notes use.",
+    "summary": "A 24-lecture Michaelmas D course that builds measure and integration from scratch ($\\sigma$-algebras, $\\pi$-systems, Carathéodory, Lebesgue and Lebesgue–Stieltjes measures, the Lebesgue integral with Fatou, monotone and dominated convergence, Fubini) and uses it to found probability (independence, Borel–Cantelli, Kolmogorov's zero–one law, modes of convergence). It goes on to $L^p$ spaces and inequalities, uniform integrability, $L^2$ geometry with conditional expectation and Gaussian vectors, then measure-preserving maps, Bernoulli shifts and Birkhoff's ergodic theorem leading to the strong law, and ends with characteristic functions, weak convergence, Lévy's theorem and the central limit theorem.",
+    "lecture_blocks": [
+      {
+        "lectures": 6,
+        "topics": "Measure spaces, $\\sigma$-algebras, $\\pi$-systems and uniqueness of extension; statement (proof starred) of Carathéodory's extension theorem; construction of Lebesgue measure on $\\mathbb R$, the Borel $\\sigma$-algebra, existence of non-measurable subsets; Lebesgue–Stieltjes measures and probability distribution functions; independence of events and of $\\sigma$-algebras; Borel–Cantelli lemmas; Kolmogorov's zero–one law.",
+        "chapters": [
+          1,
+          2
+        ]
+      },
+      {
+        "lectures": 6,
+        "topics": "Measurable functions, random variables and their independence; the integral with respect to a measure, integrable functions, expectation; convergence in measure and almost everywhere; Fatou's lemma, monotone and dominated convergence, differentiation under the integral sign; product measure and Fubini's theorem.",
+        "chapters": [
+          2,
+          3
+        ]
+      },
+      {
+        "lectures": 4,
+        "topics": "Chebyshev's inequality and tail estimates; Jensen's inequality; completeness of $L^p$ for $1\\le p\\le\\infty$; Hölder and Minkowski inequalities; uniform integrability.",
+        "chapters": [
+          4
+        ]
+      },
+      {
+        "lectures": 2,
+        "topics": "$L^2$ as a Hilbert space; orthogonal projection and its relation with elementary conditional probability; variance and covariance; Gaussian random variables and the multivariate normal distribution.",
+        "chapters": [
+          4,
+          6
+        ]
+      },
+      {
+        "lectures": 4,
+        "topics": "Strong law of large numbers for independent variables with bounded fourth moments; measure-preserving transformations, Bernoulli shifts; statements (proofs starred) of the maximal ergodic theorem and Birkhoff's almost-everywhere ergodic theorem; proof of the strong law.",
+        "chapters": [
+          6,
+          7
+        ]
+      },
+      {
+        "lectures": 2,
+        "topics": "Fourier transform of a finite measure, characteristic functions, uniqueness and inversion; weak convergence; statement of Lévy's convergence theorem for characteristic functions; the central limit theorem.",
+        "chapters": [
+          5,
+          6
+        ]
+      }
+    ],
+    "starred_convention": "Booklet, printed p. 1: starred topics must be covered by the lecturer, but examiners can only set questions on unstarred topics. In the P&M entry the starred parts are the proofs of Carathéodory's theorem and of the maximal and Birkhoff ergodic theorems.",
+    "books": [
+      "P. Billingsley, Probability and Measure, Wiley 1995",
+      "R.M. Dudley, Real Analysis and Probability, Cambridge University Press 2002",
+      "R.T. Durrett, Probability: Theory and Examples, Wadsworth and Brooks/Cole 1991",
+      "D. Williams, Probability with Martingales, Cambridge University Press 1991"
+    ],
+    "dependency_table": {
+      "page": 15,
+      "printed_page": 14,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=15",
+      "entries": {
+        "Analysis II": "E"
+      },
+      "legend": {
+        "E": "a good understanding of the methods and results of the Part IB course is essential",
+        "D": "knowledge of some of the results of the Part IB course is required",
+        "B": "some knowledge of the Part IB course would provide a useful background",
+        "blank": "the material in the Part IB course is not directly relevant to the Part II course"
+      },
+      "note": "Text extraction loses the table's column positions: the P&M row reads just 'Probability and Measure E'. The single E is attributed to Analysis II because the P&M entry itself says 'Part IB Analysis II is essential'."
+    }
+  },
+  "courses": [
+    {
+      "id": "IA-NS",
+      "part": "IA",
+      "term": "Michaelmas",
+      "title": "Numbers and Sets",
+      "lectures": 24,
+      "page": 10,
+      "printed_page": 9,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=10",
+      "dependency_table": null,
+      "note": "Omitted from Option (b) of Part IA, where it and Dynamics and Relativity are replaced by the Physics course.",
+      "notions": [
+        {
+          "id": "IA-NS-1",
+          "name": "Sets and indicator functions",
+          "schedule": "Union, intersection and equality of sets; indicator (characteristic) functions and their use in establishing set identities.",
+          "chapters": [
+            1,
+            2,
+            3
+          ],
+          "why": "$\\sigma$-algebras are closed under these operations (De Morgan), and indicator functions are the building blocks of measurable and simple functions.",
+          "nodes": [
+            "1.1",
+            "1.3",
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "IA-NS-2",
+          "name": "Functions and equivalence relations",
+          "schedule": "Functions: injections, surjections and bijections; relations and equivalence relations.",
+          "chapters": [
+            1,
+            2,
+            4
+          ],
+          "why": "Preimages under maps define measurability and image measures; equivalence classes give Vitali's non-measurable set and the space $L^p$ of functions identified almost everywhere.",
+          "nodes": [
+            "2.1",
+            "2.5",
+            "1.29",
+            "4.8"
+          ]
+        },
+        {
+          "id": "IA-NS-3",
+          "name": "Least upper bounds, monotone sequences",
+          "schedule": "Least upper bounds and the least upper bound axiom; sequences and series, convergence of bounded monotonic sequences.",
+          "chapters": [
+            2,
+            3,
+            7
+          ],
+          "why": "The integral of a nonnegative function is a supremum over simple functions, and monotone limits, infima, $\\liminf$ and $\\limsup$ drive monotone convergence, Fatou's lemma and the generalised inverse.",
+          "nodes": [
+            "3.2",
+            "3.4",
+            "3.10",
+            "2.7",
+            "7.10"
+          ]
+        },
+        {
+          "id": "IA-NS-4",
+          "name": "Decimal expansions, irrationals",
+          "schedule": "Irrationality of $\\sqrt2$ and $e$; decimal expansions.",
+          "chapters": [
+            2,
+            7
+          ],
+          "why": "Binary expansions of $\\omega\\in(0,1]$ give i.i.d. fair digits and hence independent uniforms, the doubling map $x\\mapsto 2x \\bmod 1$ shifts binary digits, and a circle rotation is ergodic exactly when its angle is irrational.",
+          "nodes": [
+            "2.15",
+            "2.16",
+            "7.8"
+          ]
+        },
+        {
+          "id": "IA-NS-5",
+          "name": "Countable and uncountable sets",
+          "schedule": "Finite, infinite, countable and uncountable sets; a countable union of countable sets is countable; uncountability of $\\mathbb R$.",
+          "chapters": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "why": "Countable additivity, null countable sets (and the uncountable null Cantor set), the countable base of rational intervals, the bijection $\\mathbb N^2\\to\\mathbb N$ that splits binary digits, and the union over rational pairs in Birkhoff's proof all rest on countability.",
+          "nodes": [
+            "1.4",
+            "1.25",
+            "1.24",
+            "2.15",
+            "7.10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IA-GRP",
+      "part": "IA",
+      "term": "Michaelmas",
+      "title": "Groups",
+      "lectures": 24,
+      "page": 9,
+      "printed_page": 8,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=9",
+      "dependency_table": null,
+      "notions": [
+        {
+          "id": "IA-GRP-1",
+          "name": "Groups and homomorphisms",
+          "schedule": "Axioms for groups; permutations on a set and the symmetric group; subgroups and homomorphisms.",
+          "chapters": [
+            1,
+            5
+          ],
+          "why": "Lebesgue measure is invariant under the translation group, and plane waves $x\\mapsto e^{i\\langle u,x\\rangle}$ are the characters (homomorphisms to the unit circle) of $(\\mathbb R^d,+)$, which is why Fourier transforms turn convolutions into products.",
+          "nodes": [
+            "1.26",
+            "5.1",
+            "5.8"
+          ]
+        },
+        {
+          "id": "IA-GRP-2",
+          "name": "Cosets",
+          "schedule": "Cosets; Lagrange's theorem.",
+          "chapters": [
+            1
+          ],
+          "why": "Vitali's non-measurable set picks one point in each coset of the rational subgroup of the circle group $(0,1]$ (addition mod 1); its countably many translates partition $(0,1]$.",
+          "nodes": [
+            "1.29",
+            "1.26"
+          ]
+        },
+        {
+          "id": "IA-GRP-3",
+          "name": "Group actions and orbits",
+          "schedule": "Group actions; orbits and stabilizers; the orbit–stabilizer theorem.",
+          "chapters": [
+            1,
+            7
+          ],
+          "why": "Vitali's equivalence classes are the orbits of the rational translations, and ergodic theory studies orbits $\\{\\theta^n(x)\\}$ of a measure-preserving map, such as a circle rotation, with invariant functions constant along orbits.",
+          "nodes": [
+            "1.29",
+            "7.8",
+            "7.4"
+          ]
+        },
+        {
+          "id": "IA-GRP-4",
+          "name": "Quotient groups",
+          "schedule": "Normal subgroups, quotient groups and the isomorphism theorem.",
+          "chapters": [
+            1,
+            5,
+            7
+          ],
+          "why": "The circle and the torus $\\mathbb R^d/\\mathbb Z^d$, realised as $(0,1]^d$ with addition mod 1, are quotient groups on which translations preserve Lebesgue measure; Fourier series live on $(\\mathbb R/2\\pi\\mathbb Z)^d$, whose characters are indexed by $\\mathbb Z^d$.",
+          "nodes": [
+            "1.26",
+            "7.8",
+            "5.1"
+          ]
+        },
+        {
+          "id": "IA-GRP-5",
+          "name": "Permutations and cycles",
+          "schedule": "Permutations, cycles and transpositions; the sign of a permutation.",
+          "chapters": [
+            7
+          ],
+          "why": "On a finite set with uniform measure the measure-preserving maps are exactly the permutations: their cycles are the invariant sets, ergodic averages converge to cycle means, and the map is ergodic iff it is a single cycle.",
+          "nodes": [
+            "7.3",
+            "7.6",
+            "7.11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IA-VM",
+      "part": "IA",
+      "term": "Michaelmas",
+      "title": "Vectors and Matrices",
+      "lectures": 24,
+      "page": 9,
+      "printed_page": 8,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=9",
+      "dependency_table": null,
+      "notions": [
+        {
+          "id": "IA-VM-1",
+          "name": "Complex numbers and the complex logarithm",
+          "schedule": "Complex numbers: conjugate, inverse, modulus, argument and Argand diagram; informal treatment of the complex logarithm, $n$-th roots and complex powers; de Moivre's theorem.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Fourier transforms and characteristic functions integrate complex exponentials $e^{i\\langle u,x\\rangle}$ of modulus one, and the proof of the central limit theorem uses the complex logarithm near $1$.",
+          "nodes": [
+            "5.1",
+            "5.6",
+            "5.12",
+            "6.9"
+          ]
+        },
+        {
+          "id": "IA-VM-2",
+          "name": "Scalar product, Cauchy–Schwarz",
+          "schedule": "Vectors in $\\mathbb R^n$ and $\\mathbb C^n$: scalar product and the Cauchy–Schwarz inequality; linear span, linear independence, subspaces, basis and dimension.",
+          "chapters": [
+            4,
+            5,
+            6
+          ],
+          "why": "Cauchy–Schwarz is the case $p=q=2$ of Hölder's inequality and drives the geometry of $L^2$; the pairing $\\langle u,x\\rangle$ appears in the Fourier transform on $\\mathbb R^d$ and in the definition of Gaussian vectors.",
+          "nodes": [
+            "4.6",
+            "4.12",
+            "5.1",
+            "6.5"
+          ]
+        },
+        {
+          "id": "IA-VM-3",
+          "name": "Matrices, determinants, inverses",
+          "schedule": "Trace, determinant, non-singular matrices and inverses; matrices as linear transformations; kernel and image, rank–nullity theorem (statement only).",
+          "chapters": [
+            6
+          ],
+          "why": "Affine images $AX+b$ of Gaussian vectors, the factor $(\\det V)^{-1/2}$ and the inverse $V^{-1}$ in the Gaussian density, and the kernel of a singular covariance matrix are all matrix algebra.",
+          "nodes": [
+            "6.6"
+          ]
+        },
+        {
+          "id": "IA-VM-4",
+          "name": "Symmetric/Hermitian matrices, diagonalization",
+          "schedule": "Symmetric, orthogonal, hermitian and unitary matrices; eigenvalues and eigenvectors; eigenvalues of a hermitian matrix are real and distinct eigenvalues give an orthogonal basis of eigenvectors; diagonalization.",
+          "chapters": [
+            6
+          ],
+          "why": "A covariance matrix is real symmetric and nonnegative definite; diagonalising it by an orthogonal matrix gives $V^{1/2}$, so that $X=m+V^{1/2}Z$ with $Z\\sim N(0,I_d)$, and shows when components are independent.",
+          "nodes": [
+            "6.6",
+            "6.10"
+          ]
+        },
+        {
+          "id": "IA-VM-5",
+          "name": "Quadratic forms",
+          "schedule": "Quadratic forms, including change of basis.",
+          "chapters": [
+            6
+          ],
+          "why": "The Gaussian characteristic function $\\exp(i\\langle u,m\\rangle-\\tfrac12\\langle u,Vu\\rangle)$ and density involve the quadratic forms $\\langle u,Vu\\rangle$ and $\\langle x-m,V^{-1}(x-m)\\rangle$; directions with $\\langle u,Vu\\rangle=0$ are degenerate.",
+          "nodes": [
+            "6.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IA-DE",
+      "part": "IA",
+      "term": "Michaelmas",
+      "title": "Differential Equations",
+      "lectures": 24,
+      "page": 10,
+      "printed_page": 9,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=10",
+      "dependency_table": null,
+      "notions": [
+        {
+          "id": "IA-DE-1",
+          "name": "Basic calculus, Taylor series, $O$/$o$ notation",
+          "schedule": "Informal treatment of differentiation as a limit, chain rule, Leibnitz's rule, Taylor series, $O$ and $o$ notation, l'Hôpital's rule; integration as an area, fundamental theorem of calculus, integration by substitution and by parts.",
+          "chapters": [
+            3,
+            5,
+            6
+          ],
+          "why": "Substitution and the fundamental theorem of calculus are re-proved for the Lebesgue integral, the Gaussian characteristic function is computed by integration by parts, and the CLT rests on $\\varphi(u)=1-u^2/2+o(u^2)$.",
+          "nodes": [
+            "3.15",
+            "5.9",
+            "6.9"
+          ]
+        },
+        {
+          "id": "IA-DE-2",
+          "name": "Differentiating an integral w.r.t. a parameter",
+          "schedule": "Partial derivatives (informal), chain rule, implicit differentiation; differentiation of an integral with respect to a parameter.",
+          "chapters": [
+            3,
+            5,
+            6
+          ],
+          "why": "This formal rule becomes a theorem (differentiation under the integral sign, via dominated convergence), used to differentiate the Gaussian characteristic function and to compute $\\varphi'(0)$, $\\varphi''(0)$ in the CLT.",
+          "nodes": [
+            "3.14",
+            "5.9",
+            "6.9"
+          ]
+        },
+        {
+          "id": "IA-DE-3",
+          "name": "First-order linear ODEs, integrating factor",
+          "schedule": "First-order linear equations; equations with non-constant coefficients solved by an integrating factor.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "The standard Gaussian characteristic function solves $\\varphi'(u)=-u\\varphi(u)$; the integrating factor $e^{u^2/2}$ gives $\\varphi(u)=e^{-u^2/2}$, the base case of Fourier inversion.",
+          "nodes": [
+            "5.9",
+            "5.10",
+            "6.6"
+          ]
+        },
+        {
+          "id": "IA-DE-4",
+          "name": "Heaviside step and Dirac delta",
+          "schedule": "Response to step and impulse inputs; introduction to the Heaviside step-function and the Dirac delta-function.",
+          "chapters": [
+            2,
+            5,
+            6
+          ],
+          "why": "The delta function becomes the Dirac measure $\\delta_x$, whose distribution function is the Heaviside step $1_{[x,\\infty)}$; Gaussian densities $g_t$ approximate $\\delta_0$ as $t\\downarrow0$, and $\\delta_0$ shows why measures are tested against continuous functions.",
+          "nodes": [
+            "2.11",
+            "5.11",
+            "6.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IA-AN1",
+      "part": "IA",
+      "term": "Lent",
+      "title": "Analysis I",
+      "lectures": 24,
+      "page": 11,
+      "printed_page": 10,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=11",
+      "dependency_table": null,
+      "notions": [
+        {
+          "id": "IA-AN1-1",
+          "name": "Sequences, series, Cauchy criterion",
+          "schedule": "Sequences and series in $\\mathbb R$ and $\\mathbb C$; absolute convergence implies convergence; the Bolzano–Weierstrass theorem and the General Principle of Convergence; comparison and ratio tests.",
+          "chapters": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "why": "Measures add countable series; Borel–Cantelli arguments use tails of convergent series such as $\\sum 1/k^2$ and $\\sum n^{-\\alpha}$, and completeness of $L^p$ reduces to absolutely convergent series and Cauchy sequences in $\\mathbb R$.",
+          "nodes": [
+            "1.37",
+            "2.22",
+            "2.27",
+            "4.10",
+            "6.8"
+          ]
+        },
+        {
+          "id": "IA-AN1-2",
+          "name": "Continuity",
+          "schedule": "Continuity of real- and complex-valued functions on subsets of $\\mathbb R$ and $\\mathbb C$; the intermediate value theorem; a continuous function on a closed bounded interval is bounded and attains its bounds.",
+          "chapters": [
+            2,
+            4,
+            5
+          ],
+          "why": "Right-continuity of distribution functions and their continuity points, continuity of convex functions on open intervals, and continuity of Fourier transforms are $\\varepsilon$–$\\delta$ arguments of this kind.",
+          "nodes": [
+            "2.7",
+            "2.25",
+            "4.4",
+            "5.2"
+          ]
+        },
+        {
+          "id": "IA-AN1-3",
+          "name": "Mean value theorem, Taylor's theorem",
+          "schedule": "Differentiability of functions $\\mathbb R\\to\\mathbb R$, chain rule; Rolle's theorem and the mean value theorem; Taylor's theorem with Lagrange's form of the remainder.",
+          "chapters": [
+            3,
+            4,
+            6
+          ],
+          "why": "The mean value theorem bounds difference quotients by a dominating derivative when differentiating under the integral sign; Taylor's theorem expands characteristic functions in the CLT; the projection theorem uses that the derivative vanishes at a minimum.",
+          "nodes": [
+            "3.14",
+            "6.9",
+            "4.15"
+          ]
+        },
+        {
+          "id": "IA-AN1-4",
+          "name": "Power series, exponential and trigonometric functions",
+          "schedule": "Complex power series and radius of convergence; exponential, trigonometric and hyperbolic functions and the relations between them.",
+          "chapters": [
+            1,
+            5,
+            6
+          ],
+          "why": "Plane waves $e^{iux}=\\cos ux+i\\sin ux$ define Fourier transforms; the inequality $1-a\\le e^{-a}$ proves the second Borel–Cantelli lemma; $(1+z/n)^n\\to e^{z}$ finishes the CLT.",
+          "nodes": [
+            "1.38",
+            "5.1",
+            "5.12",
+            "6.9"
+          ]
+        },
+        {
+          "id": "IA-AN1-5",
+          "name": "Riemann integral",
+          "schedule": "Definition and basic properties of the Riemann integral; a non-integrable function; integrability of monotonic and piecewise-continuous functions; fundamental theorem of calculus; integration by parts; improper integrals.",
+          "chapters": [
+            3,
+            4
+          ],
+          "why": "The Lebesgue integral cures the defects of the Riemann integral: $1_{\\mathbb Q}$, the classic non-integrable function, is Lebesgue-null, pointwise limits stay integrable, the fundamental theorem of calculus carries over, and the $L^1$-completion of $C[0,1]$ is $L^1$, not the Riemann-integrable functions.",
+          "nodes": [
+            "3.13",
+            "3.15",
+            "3.3",
+            "4.11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IA-PROB",
+      "part": "IA",
+      "term": "Lent",
+      "title": "Probability",
+      "lectures": 24,
+      "page": 11,
+      "printed_page": 10,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=11",
+      "dependency_table": null,
+      "notions": [
+        {
+          "id": "IA-PROB-1",
+          "name": "Axioms and probability spaces",
+          "schedule": "Axioms (countable case); probability spaces; inclusion–exclusion formula; continuity and subadditivity of probability measures.",
+          "chapters": [
+            1,
+            2
+          ],
+          "why": "Kolmogorov's axioms are the measure axioms with total mass one; countable subadditivity and continuity of probability measures prove the Borel–Cantelli lemmas.",
+          "nodes": [
+            "1.32",
+            "1.4",
+            "1.14",
+            "1.37",
+            "1.38"
+          ]
+        },
+        {
+          "id": "IA-PROB-2",
+          "name": "Independence and conditional probability",
+          "schedule": "Independence; binomial, Poisson and geometric distributions; conditional probability and Bayes's formula.",
+          "chapters": [
+            1,
+            2,
+            4
+          ],
+          "why": "Independence of events is extended to $\\sigma$-algebras and random variables, and conditional probabilities given a partition give the elementary formula for conditional expectation.",
+          "nodes": [
+            "1.33",
+            "1.34",
+            "2.13",
+            "4.18"
+          ]
+        },
+        {
+          "id": "IA-PROB-3",
+          "name": "Expectation, variance, covariance",
+          "schedule": "Expectation; functions of a random variable, indicator function, variance, standard deviation; covariance and independence of random variables.",
+          "chapters": [
+            3,
+            4,
+            6
+          ],
+          "why": "Expectation becomes the integral against $\\mathbb P$ (simple functions are discrete random variables), covariance becomes an $L^2$ inner product, and $\\mathbb E[XY]=\\mathbb E X\\,\\mathbb E Y$ for independent variables is the product-measure factorisation.",
+          "nodes": [
+            "3.1",
+            "3.28",
+            "4.16",
+            "6.7"
+          ]
+        },
+        {
+          "id": "IA-PROB-4",
+          "name": "Generating functions and the continuity theorem",
+          "schedule": "Generating functions: sums of independent random variables, moments; moment generating functions and statement (no proof) of the continuity theorem.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Characteristic functions are the Fourier-analytic version of generating functions: they turn sums of independent variables into products, and Lévy's criterion is the proved form of the continuity theorem.",
+          "nodes": [
+            "5.6",
+            "5.8",
+            "6.4",
+            "6.9"
+          ]
+        },
+        {
+          "id": "IA-PROB-5",
+          "name": "Conditional expectation",
+          "schedule": "Conditional expectation (for discrete random variables).",
+          "chapters": [
+            4
+          ],
+          "why": "$\\mathbb E(X\\mid\\mathcal G)$ is defined as an orthogonal projection in $L^2$ and agrees with the discrete formula $\\mathbb E(X1_{G_n})/\\mathbb P(G_n)$ on a countable partition.",
+          "nodes": [
+            "4.17",
+            "4.18",
+            "4.19"
+          ]
+        },
+        {
+          "id": "IA-PROB-6",
+          "name": "Continuous random variables and densities",
+          "schedule": "Distributions and density functions; expectation of a function of a random variable; uniform, normal and exponential random variables; memoryless property of the exponential distribution.",
+          "chapters": [
+            2,
+            3,
+            5
+          ],
+          "why": "Laws and distribution functions become image measures and Lebesgue–Stieltjes measures, densities become measures $\\nu_f$ with $\\mathbb E\\,g(X)=\\int g f\\,\\mathrm dx$, and uniform, exponential and normal laws are the running examples.",
+          "nodes": [
+            "2.12",
+            "2.9",
+            "3.17",
+            "2.27",
+            "5.9"
+          ]
+        },
+        {
+          "id": "IA-PROB-7",
+          "name": "Joint distributions, transformations (Jacobians)",
+          "schedule": "Joint distributions: transformation of random variables (including Jacobians).",
+          "chapters": [
+            3,
+            5,
+            6
+          ],
+          "why": "Independence means the joint law is the product measure (via Fubini), the law of $X+Y$ is a convolution, and the Gaussian density with covariance $V$ follows from a linear change of variables with Jacobian $\\det V^{1/2}$.",
+          "nodes": [
+            "3.28",
+            "5.8",
+            "6.6",
+            "3.15"
+          ]
+        },
+        {
+          "id": "IA-PROB-8",
+          "name": "Simulation by inverse transform",
+          "schedule": "Simulation: generating continuous random variables, Box–Muller transform, rejection sampling.",
+          "chapters": [
+            2
+          ],
+          "why": "The inverse-cdf method is made rigorous by the generalised inverse: every distribution function is the law of $F^{-1}(U)$ with $U$ uniform, which yields independent sequences with prescribed laws and all Lebesgue–Stieltjes measures.",
+          "nodes": [
+            "2.7",
+            "2.9",
+            "2.17"
+          ]
+        },
+        {
+          "id": "IA-PROB-9",
+          "name": "Correlation and bivariate normal",
+          "schedule": "Correlation coefficient; bivariate normal random variables.",
+          "chapters": [
+            4,
+            6
+          ],
+          "why": "The bivariate normal generalises to Gaussian vectors in $\\mathbb R^d$, determined by their mean and covariance, for which uncorrelated blocks are independent.",
+          "nodes": [
+            "4.16",
+            "6.5",
+            "6.6"
+          ]
+        },
+        {
+          "id": "IA-PROB-10",
+          "name": "Markov, Chebyshev, Jensen, WLLN, CLT",
+          "schedule": "Markov's and Chebyshev's inequalities; weak law of large numbers; convexity: Jensen's inequality for general random variables, AM/GM inequality; statement of the central limit theorem and sketch of proof.",
+          "chapters": [
+            4,
+            6,
+            7
+          ],
+          "why": "These inequalities are reproved for general measures, the weak law is reproved and upgraded to the strong law, and the central limit theorem is proved in full via characteristic functions.",
+          "nodes": [
+            "4.2",
+            "4.5",
+            "6.7",
+            "6.9",
+            "7.16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IA-VC",
+      "part": "IA",
+      "term": "Lent",
+      "title": "Vector Calculus",
+      "lectures": 24,
+      "page": 12,
+      "printed_page": 11,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=12",
+      "dependency_table": null,
+      "notions": [
+        {
+          "id": "IA-VC-1",
+          "name": "Multiple (surface and volume) integrals",
+          "schedule": "Integration in $\\mathbb R^2$ and $\\mathbb R^3$: line, surface and volume integrals, with examples in Cartesian, cylindrical and spherical coordinates.",
+          "chapters": [
+            1,
+            3
+          ],
+          "why": "Area and volume become $d$-dimensional Lebesgue measure, and multiple integrals become iterated integrals against product measures, justified by Fubini–Tonelli.",
+          "nodes": [
+            "1.28",
+            "3.23",
+            "3.26",
+            "3.27"
+          ]
+        },
+        {
+          "id": "IA-VC-2",
+          "name": "Change of variables",
+          "schedule": "Change of variables in multiple integrals.",
+          "chapters": [
+            3,
+            5,
+            6
+          ],
+          "why": "The one-dimensional substitution rule is proved for Lebesgue integrals, linear changes of variables give the Gaussian density with covariance $V$, and polar coordinates give $\\int_{\\mathbb R^2}e^{-|x|^2/2}\\,\\mathrm dx=2\\pi$, the Gaussian normalisation.",
+          "nodes": [
+            "3.15",
+            "5.9",
+            "6.6"
+          ]
+        },
+        {
+          "id": "IA-VC-3",
+          "name": "Principal axes and diagonalization",
+          "schedule": "Cartesian tensors: second-rank and symmetric tensors; revision of principal axes and diagonalization.",
+          "chapters": [
+            6
+          ],
+          "why": "Rotating to the principal axes of a covariance matrix decouples a Gaussian vector into independent one-dimensional Gaussians.",
+          "nodes": [
+            "6.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-LA",
+      "part": "IB",
+      "term": "Michaelmas",
+      "title": "Linear Algebra",
+      "lectures": 24,
+      "page": 16,
+      "printed_page": 15,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=16",
+      "dependency_table": "",
+      "notions": [
+        {
+          "id": "IB-LA-1",
+          "name": "Vector spaces, direct sums, quotient spaces",
+          "schedule": "Vector spaces over $\\mathbb R$ or $\\mathbb C$, subspaces, bases and dimension; direct sums and complementary subspaces; quotient spaces.",
+          "chapters": [
+            2,
+            4
+          ],
+          "why": "$L^p$ is the quotient of a space of functions by the subspace of a.e.-zero functions, the projection theorem writes $H=V\\oplus V^\\perp$, and the monotone class theorem is phrased with vector spaces of functions.",
+          "nodes": [
+            "4.1",
+            "4.8",
+            "4.15",
+            "2.4"
+          ]
+        },
+        {
+          "id": "IB-LA-2",
+          "name": "Linear maps, rank–nullity",
+          "schedule": "Linear maps and isomorphisms; the rank–nullity theorem; matrix representation and change of basis.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Linear images $AX+b$ of Gaussian vectors and the kernel of a singular covariance matrix (which confines the law to an affine subspace) are linear-map facts; the normalised Fourier transform extends to a linear isometry of $L^2$.",
+          "nodes": [
+            "6.6",
+            "5.12"
+          ]
+        },
+        {
+          "id": "IB-LA-3",
+          "name": "Determinants",
+          "schedule": "Determinant and trace of a square matrix; determinant of a product and of the inverse; determinant of an endomorphism.",
+          "chapters": [
+            6
+          ],
+          "why": "The density of a non-degenerate Gaussian vector carries the factor $(\\det V)^{-1/2}$, the Jacobian of $x\\mapsto m+V^{1/2}x$.",
+          "nodes": [
+            "6.6"
+          ]
+        },
+        {
+          "id": "IB-LA-4",
+          "name": "Bilinear, quadratic and Hermitian forms",
+          "schedule": "Bilinear forms, matrix representation and change of basis; symmetric and quadratic forms and their diagonalisation; law of inertia (rank and signature); complex Hermitian forms.",
+          "chapters": [
+            4,
+            5,
+            6
+          ],
+          "why": "An inner product is a positive-definite symmetric bilinear form (a Hermitian form on complex $L^2$), and a covariance matrix defines the nonnegative quadratic form $u\\mapsto\\langle u,Vu\\rangle$.",
+          "nodes": [
+            "4.12",
+            "4.13",
+            "5.5",
+            "6.6"
+          ]
+        },
+        {
+          "id": "IB-LA-5",
+          "name": "Inner product spaces, orthogonal projection",
+          "schedule": "Inner product spaces, orthonormal sets, orthogonal projection, $V=W\\oplus W^\\perp$; Gram–Schmidt orthogonalisation.",
+          "chapters": [
+            4,
+            5
+          ],
+          "why": "The finite-dimensional picture is carried over to the Hilbert space $L^2$: projection onto a closed subspace is the best approximation and defines conditional expectation, and Fourier modes form an orthonormal basis.",
+          "nodes": [
+            "4.12",
+            "4.14",
+            "4.15",
+            "4.17",
+            "5.1"
+          ]
+        },
+        {
+          "id": "IB-LA-6",
+          "name": "Adjoints, diagonalisation of Hermitian matrices",
+          "schedule": "Adjoints; diagonalisation of Hermitian matrices; orthogonality of eigenvectors and properties of eigenvalues.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Spectral decomposition of the covariance matrix gives $V^{1/2}$ and independent coordinates for Gaussian vectors; Plancherel's theorem says the normalised Fourier transform is unitary on $L^2$.",
+          "nodes": [
+            "6.6",
+            "5.5",
+            "5.12"
+          ]
+        },
+        {
+          "id": "IB-LA-7",
+          "name": "Dual spaces",
+          "schedule": "Dual of a finite-dimensional vector space, dual bases and dual maps.",
+          "chapters": [
+            6
+          ],
+          "why": "Weak convergence of probability measures is weak-star convergence in the dual of $C_0(\\mathbb R^d)$, an infinite-dimensional analogue of the dual space.",
+          "nodes": [
+            "6.3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-AN2",
+      "part": "IB",
+      "term": "Michaelmas",
+      "title": "Analysis II",
+      "lectures": 24,
+      "page": 17,
+      "printed_page": 16,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=17",
+      "dependency_table": "E",
+      "note": "The only course named in the P&M entry ('Part IB Analysis II is essential') and the only Part IB course marked (E) for P&M in the Part II dependencies table.",
+      "notions": [
+        {
+          "id": "IB-AN2-1",
+          "name": "Uniform convergence, Weierstrass M-test",
+          "schedule": "The general principle of uniform convergence; a uniform limit of continuous functions is continuous; series of functions and the Weierstrass M-test.",
+          "chapters": [
+            2,
+            4
+          ],
+          "why": "Bounded measurable functions are uniform limits of simple functions, the series $Y_n=\\sum_k 2^{-k}Y_{n,k}$ converge by the M-test, and convergence in $L^\\infty$ is uniform convergence off a null set.",
+          "nodes": [
+            "2.4",
+            "2.15",
+            "4.10"
+          ]
+        },
+        {
+          "id": "IB-AN2-2",
+          "name": "Uniform continuity and Riemann integration",
+          "schedule": "Uniform continuity: continuous functions on closed bounded intervals are uniformly continuous; review of Riemann integration; a uniform limit of integrable functions is integrable, with the integral of the limit equal to the limit of the integrals.",
+          "chapters": [
+            3,
+            5
+          ],
+          "why": "Riemann theory passes to the limit only under uniform convergence, which motivates monotone and dominated convergence; uniform continuity of compactly supported continuous functions gives continuity of translations in $L^p$.",
+          "nodes": [
+            "3.13",
+            "3.11",
+            "5.11"
+          ]
+        },
+        {
+          "id": "IB-AN2-3",
+          "name": "Metric spaces: open/closed sets, continuity",
+          "schedule": "Metric spaces (e.g. the Euclidean metric on $\\mathbb R^n$): limits, open and closed sets, continuity; sequential compactness and the Bolzano–Weierstrass theorem.",
+          "chapters": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "why": "Borel sets are generated by open sets, continuous maps are Borel measurable, conditional expectation projects onto a closed subspace, and weak convergence is tested on bounded continuous functions.",
+          "nodes": [
+            "1.22",
+            "2.2",
+            "4.14",
+            "6.2"
+          ]
+        },
+        {
+          "id": "IB-AN2-4",
+          "name": "Norms, Lipschitz equivalence",
+          "schedule": "Definition of a norm, examples including matrix norms; all norms on finite-dimensional vector spaces are (Lipschitz) equivalent.",
+          "chapters": [
+            4,
+            6
+          ],
+          "why": "The $L^p$ norms (after identifying functions equal a.e.) are the main objects of chapter 4, and Lipschitz test functions are used in Lévy's criterion and Slutsky's lemma.",
+          "nodes": [
+            "4.1",
+            "4.8",
+            "6.4",
+            "6.11"
+          ]
+        },
+        {
+          "id": "IB-AN2-5",
+          "name": "Differentiation in several variables",
+          "schedule": "Differentiation from $\\mathbb R^m$ to $\\mathbb R^n$: derivative as a linear map, chain rule, partial derivatives; Hessian and second-order Taylor expansion for $C^2$ functions; the mean-value inequality.",
+          "chapters": [
+            3,
+            4,
+            6
+          ],
+          "why": "The mean-value inequality controls difference quotients when differentiating under the integral sign; first- and second-order expansions give the minimality condition in the projection theorem and $\\varphi(u)=1-u^2/2+o(u^2)$ in the CLT.",
+          "nodes": [
+            "3.14",
+            "4.15",
+            "6.9"
+          ]
+        },
+        {
+          "id": "IB-AN2-6",
+          "name": "Completeness",
+          "schedule": "Completeness, with examples of incomplete spaces; completeness of $\\mathbb R^n$ and of $C([a,b])$ with the uniform norm; a subset of a complete space is complete if and only if it is closed.",
+          "chapters": [
+            4,
+            5
+          ],
+          "why": "Completeness of $L^p$ is the central theorem of chapter 4; $C[0,1]$ is incomplete for the $L^1$ norm and completes to $L^1$; closed subspaces of $L^2$ are complete, as projection and conditional expectation require; density plus completeness extends the Fourier transform to $L^2$.",
+          "nodes": [
+            "4.9",
+            "4.10",
+            "4.11",
+            "4.17",
+            "5.12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-TOP",
+      "part": "IB",
+      "term": "Lent",
+      "title": "Topological Spaces",
+      "lectures": 16,
+      "page": 17,
+      "printed_page": 16,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=17",
+      "dependency_table": "",
+      "note": "Its schedule opens with 'Part IB Analysis II is essential'. The 2026-27 booklet has no course titled 'Analysis and Topology': that material is in Analysis II and Topological Spaces.",
+      "notions": [
+        {
+          "id": "IB-TOP-1",
+          "name": "Topologies, continuity, Hausdorff spaces",
+          "schedule": "Definition of a topology; metric topologies; neighbourhoods, closed sets, convergence and continuity; Hausdorff spaces; homeomorphisms.",
+          "chapters": [
+            1,
+            2
+          ],
+          "why": "The Borel $\\sigma$-algebra of any topological space is generated by its open sets, regularity of Radon measures is discussed on Hausdorff spaces, and continuous maps are Borel measurable.",
+          "nodes": [
+            "1.22",
+            "1.23",
+            "2.1"
+          ]
+        },
+        {
+          "id": "IB-TOP-2",
+          "name": "Product and quotient topologies",
+          "schedule": "Subspace, quotient and product topologies and their universal properties.",
+          "chapters": [
+            3,
+            7
+          ],
+          "why": "For spaces with countable bases the product of Borel $\\sigma$-algebras is the Borel $\\sigma$-algebra of the product topology; on $\\mathbb R^{\\mathbb N}$ the cylinder $\\sigma$-algebra is the Borel $\\sigma$-algebra of the product topology; tori are quotients of $\\mathbb R^d$.",
+          "nodes": [
+            "3.18",
+            "3.19",
+            "7.9",
+            "7.8"
+          ]
+        },
+        {
+          "id": "IB-TOP-3",
+          "name": "Compactness",
+          "schedule": "Compactness via open covers; closed subsets of compact spaces; compact subsets of Hausdorff spaces are closed; the compact subsets of Euclidean space; compactness of metric spaces via sequences.",
+          "chapters": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "why": "Countable additivity of length is proved with a decreasing sequence of nonempty compact sets; Radon measures are finite on compact sets; tightness and compactly supported test functions control weak convergence.",
+          "nodes": [
+            "1.24",
+            "1.23",
+            "2.8",
+            "5.11",
+            "6.3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-CA",
+      "part": "IB",
+      "term": "Lent",
+      "title": "Complex Analysis",
+      "lectures": 16,
+      "page": 18,
+      "printed_page": 17,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=18",
+      "dependency_table": "",
+      "note": "Students take either Complex Analysis or Complex Methods (booklet cover, note 6); the dependency table treats them as alternatives. IB-CA-1/2 duplicate IB-CM-1/2.",
+      "notions": [
+        {
+          "id": "IB-CA-1",
+          "name": "Branches of $\\log z$",
+          "schedule": "Complex differentiation and the Cauchy–Riemann equations; informal discussion of branch points, examples of $\\log z$ and $z^c$.",
+          "chapters": [
+            6
+          ],
+          "why": "The CLT proof takes the principal logarithm of $\\varphi(u/\\sqrt n)$ near $1$ and uses $\\log(1+z)=z+o(|z|)$.",
+          "nodes": [
+            "6.9"
+          ]
+        },
+        {
+          "id": "IB-CA-2",
+          "name": "Cauchy's theorem, contour integration",
+          "schedule": "Contour integration along piecewise continuously differentiable curves; statement and proof of Cauchy's theorem for star domains; Cauchy's integral formula.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Shifting the contour in $\\int e^{iux}e^{-x^2/2}\\,\\mathrm dx$ gives an alternative proof that the standard Gaussian has characteristic function $e^{-u^2/2}$; the notes use an ODE instead.",
+          "nodes": [
+            "5.9",
+            "6.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-CM",
+      "part": "IB",
+      "term": "Lent",
+      "title": "Complex Methods",
+      "lectures": 16,
+      "page": 19,
+      "printed_page": 18,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=19",
+      "dependency_table": "",
+      "note": "Alternative to Complex Analysis (booklet cover, note 6).",
+      "notions": [
+        {
+          "id": "IB-CM-1",
+          "name": "Analytic functions, $\\log z$",
+          "schedule": "Definition of an analytic function; Cauchy–Riemann equations; discussion of $\\log z$ and $z^a$.",
+          "chapters": [
+            6
+          ],
+          "why": "The CLT proof takes the principal logarithm of $\\varphi(u/\\sqrt n)$ near $1$ and uses $\\log(1+z)=z+o(|z|)$.",
+          "nodes": [
+            "6.9"
+          ]
+        },
+        {
+          "id": "IB-CM-2",
+          "name": "Contour integrals, Cauchy's theorem",
+          "schedule": "Contours and contour integrals; Cauchy's theorem and Cauchy's integral formula (proofs not examined in this course); Taylor and Laurent series.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Shifting the contour in $\\int e^{iux}e^{-x^2/2}\\,\\mathrm dx$ gives an alternative proof that the standard Gaussian has characteristic function $e^{-u^2/2}$; the notes use an ODE instead.",
+          "nodes": [
+            "5.9",
+            "6.6"
+          ]
+        },
+        {
+          "id": "IB-CM-3",
+          "name": "Fourier and Laplace transforms",
+          "schedule": "Laplace transform: definition and basic properties, inversion theorem (proof not required), convolution theorem; inversion of Fourier and Laplace transforms by contour integration; applications to differential equations.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Chapter 5 proves for $L^1$ functions and finite measures the inversion and convolution theorems used formally here, and characteristic functions are Fourier transforms of laws.",
+          "nodes": [
+            "5.3",
+            "5.8",
+            "5.10",
+            "6.4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-METH",
+      "part": "IB",
+      "term": "Michaelmas",
+      "title": "Methods",
+      "lectures": 24,
+      "page": 20,
+      "printed_page": 19,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=20",
+      "dependency_table": "",
+      "notions": [
+        {
+          "id": "IB-METH-1",
+          "name": "Fourier series, Parseval",
+          "schedule": "Periodic functions and Fourier series: definition and simple properties; Parseval's theorem.",
+          "chapters": [
+            5
+          ],
+          "why": "Fourier series are the discrete prototype of the Fourier transform ($e^{-ikx}/\\sqrt{2\\pi}$ is an orthonormal basis of $L^2(0,2\\pi)$), and Plancherel's theorem is the continuous analogue of Parseval's.",
+          "nodes": [
+            "5.1",
+            "5.5"
+          ]
+        },
+        {
+          "id": "IB-METH-2",
+          "name": "Eigenfunction expansions, mean-square approximation",
+          "schedule": "Self-adjoint operators and the Sturm–Liouville equation: real eigenvalues, orthogonal eigenfunctions; eigenfunction expansions (Fourier series as prototype), approximation in mean square, statement of completeness.",
+          "chapters": [
+            4,
+            5
+          ],
+          "why": "Mean-square approximation is orthogonal projection in the Hilbert space $L^2$, and completeness of eigenfunction expansions gets a precise meaning once $L^2$ is known to be complete.",
+          "nodes": [
+            "4.13",
+            "4.15",
+            "5.1"
+          ]
+        },
+        {
+          "id": "IB-METH-3",
+          "name": "Dirac delta, Green's functions",
+          "schedule": "Properties of the Dirac delta function; Green's functions for initial value problems and forced problems with two fixed end points.",
+          "chapters": [
+            2,
+            5,
+            6
+          ],
+          "why": "The delta function becomes the Dirac measure $\\delta_x$; convolution with $\\delta_0$ is the identity, approximated by the Gaussian convolutions $f*g_t\\to f$.",
+          "nodes": [
+            "2.11",
+            "5.11",
+            "6.1"
+          ]
+        },
+        {
+          "id": "IB-METH-4",
+          "name": "Fourier transform: inversion and convolution",
+          "schedule": "Fourier transforms: definition and simple properties; inversion and convolution theorems; the discrete Fourier transform.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "Chapter 5 supplies the measure-theoretic proofs: transforms of $L^1$ functions and of measures, convolution becomes multiplication, Fourier inversion via Gaussian smoothing, and a law is determined by its characteristic function.",
+          "nodes": [
+            "5.1",
+            "5.3",
+            "5.8",
+            "5.10",
+            "6.4"
+          ]
+        },
+        {
+          "id": "IB-METH-5",
+          "name": "Diffusion equation: fundamental solution, error function",
+          "schedule": "Green's functions for PDEs, including fundamental solutions of the wave, Laplace and diffusion equations; transient solutions of diffusion problems via the error function.",
+          "chapters": [
+            5,
+            6
+          ],
+          "why": "The Gaussian kernel $g_t$ used for smoothing is the fundamental solution of the diffusion equation $\\partial_t u=\\tfrac12\\Delta u$, so $f*g_t$ is the solution at time $t$ with initial data $f$; the normal distribution function in the CLT is an error function.",
+          "nodes": [
+            "5.9",
+            "5.11",
+            "6.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-MC",
+      "part": "IB",
+      "term": "Michaelmas",
+      "title": "Markov Chains",
+      "lectures": 12,
+      "page": 23,
+      "printed_page": 22,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=23",
+      "dependency_table": "",
+      "notions": [
+        {
+          "id": "IB-MC-1",
+          "name": "Recurrence and transience",
+          "schedule": "Equivalence of transience and summability of $n$-step transition probabilities; equivalence of recurrence and certainty of return.",
+          "chapters": [
+            1,
+            3
+          ],
+          "why": "The expected number of visits to a state is $\\sum_n p_{ii}(n)$ (monotone convergence for series of indicators), and summability forces finitely many visits almost surely, as in the first Borel–Cantelli lemma.",
+          "nodes": [
+            "1.37",
+            "3.5"
+          ]
+        },
+        {
+          "id": "IB-MC-2",
+          "name": "Simple random walks",
+          "schedule": "Simple random walks in dimensions one, two and three.",
+          "chapters": [
+            6,
+            7
+          ],
+          "why": "Random walks are partial sums of i.i.d. steps: the laws of large numbers, the CLT and the law of the iterated logarithm describe $S_n/n$, $S_n/\\sqrt n$ and the almost-sure fluctuations.",
+          "nodes": [
+            "6.7",
+            "6.9",
+            "6.10",
+            "7.16"
+          ]
+        },
+        {
+          "id": "IB-MC-3",
+          "name": "Invariant distributions",
+          "schedule": "Invariant distributions: statement of existence and uniqueness; mean return time, positive recurrence; convergence to equilibrium for irreducible, positive recurrent, aperiodic chains.",
+          "chapters": [
+            7
+          ],
+          "why": "A chain started from its invariant distribution is a stationary sequence, i.e. the shift on path space preserves its law: the Markov analogue of a measure-preserving map and of the Bernoulli shift.",
+          "nodes": [
+            "7.3",
+            "7.9",
+            "7.19"
+          ]
+        },
+        {
+          "id": "IB-MC-4",
+          "name": "Long-run proportion of time (starred)",
+          "schedule": "Long-run proportion of time spent in a given state (starred: lectured but not examined).",
+          "chapters": [
+            7
+          ],
+          "why": "This is an ergodic theorem: time averages along a path converge to averages under the invariant distribution, which Birkhoff's theorem proves for general measure-preserving maps.",
+          "nodes": [
+            "7.10",
+            "7.11",
+            "7.15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-STAT",
+      "part": "IB",
+      "term": "Lent",
+      "title": "Statistics",
+      "lectures": 16,
+      "page": 22,
+      "printed_page": 21,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=22",
+      "dependency_table": "",
+      "notions": [
+        {
+          "id": "IB-STAT-1",
+          "name": "Distribution and density functions",
+          "schedule": "Review of distribution and density functions; parametric families (e.g. binomial, Poisson, gamma).",
+          "chapters": [
+            2,
+            3
+          ],
+          "why": "Every distribution function corresponds to a unique Lebesgue–Stieltjes measure, and densities are measures $\\nu_f$ with $\\mathbb E\\,g(X)=\\int g f\\,\\mathrm d\\mu$.",
+          "nodes": [
+            "2.9",
+            "2.12",
+            "3.17"
+          ]
+        },
+        {
+          "id": "IB-STAT-2",
+          "name": "Sufficiency, Rao–Blackwell",
+          "schedule": "Sufficiency and minimal sufficiency; the Rao–Blackwell theorem.",
+          "chapters": [
+            4
+          ],
+          "why": "Rao–Blackwellisation replaces an estimator by its conditional expectation, an orthogonal projection in $L^2$, which cannot increase mean-square error (Pythagoras, or Jensen).",
+          "nodes": [
+            "4.15",
+            "4.17",
+            "4.5"
+          ]
+        },
+        {
+          "id": "IB-STAT-3",
+          "name": "Maximum likelihood, confidence intervals",
+          "schedule": "Maximum likelihood estimation; confidence intervals.",
+          "chapters": [
+            6,
+            7
+          ],
+          "why": "Approximate confidence intervals rest on the central limit theorem, on Slutsky's lemma to plug in an estimated variance, and on laws of large numbers for consistency.",
+          "nodes": [
+            "6.9",
+            "6.10",
+            "6.11",
+            "7.16"
+          ]
+        },
+        {
+          "id": "IB-STAT-4",
+          "name": "Linear models, least squares",
+          "schedule": "Linear models: derivation and joint distribution of maximum likelihood estimators, least squares, Gauss–Markov theorem; testing hypotheses and its geometric interpretation; simple linear regression and one-way analysis of variance.",
+          "chapters": [
+            4,
+            6
+          ],
+          "why": "Least squares is orthogonal projection onto a subspace, and the joint law of the estimators uses Gaussian vectors: linear images are Gaussian and uncorrelated blocks are independent.",
+          "nodes": [
+            "4.15",
+            "6.5",
+            "6.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IB-OPT",
+      "part": "IB",
+      "term": "Easter",
+      "title": "Optimisation",
+      "lectures": 12,
+      "page": 23,
+      "printed_page": 22,
+      "link": "https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf#page=23",
+      "dependency_table": "",
+      "notions": [
+        {
+          "id": "IB-OPT-1",
+          "name": "Convex functions",
+          "schedule": "Convex sets and functions in $\\mathbb R^n$.",
+          "chapters": [
+            4
+          ],
+          "why": "Convexity through secant slopes gives a supporting affine function, hence Jensen's inequality, which yields Hölder's inequality and the inclusions $L^q\\subseteq L^p$ on probability spaces.",
+          "nodes": [
+            "4.3",
+            "4.4",
+            "4.5",
+            "4.6"
+          ]
+        },
+        {
+          "id": "IB-OPT-2",
+          "name": "Global and constrained optimality",
+          "schedule": "Global and constrained optimality.",
+          "chapters": [
+            4
+          ],
+          "why": "The projection theorem minimises the convex function $g\\mapsto\\|f-g\\|^2$ over a closed subspace and characterises the minimiser by a first-order condition; conditional expectation is the resulting best mean-square predictor.",
+          "nodes": [
+            "4.15",
+            "4.17"
+          ]
+        }
+      ]
+    }
+  ],
+  "chapters": {
+    "1": {
+      "summary": "Chapter 1 recasts the axioms, independence and continuity of probability measures from IA Probability as measure theory. It leans on set operations and countability (Numbers and Sets), on compactness and open sets of $\\mathbb R$ to build Lebesgue measure and the Borel $\\sigma$-algebra (Analysis II, Topological Spaces), and on cosets of $\\mathbb Q$ in the circle group for Vitali's non-measurable set (Groups).",
+      "courses": [
+        "IA-NS",
+        "IA-GRP",
+        "IA-AN1",
+        "IA-PROB",
+        "IA-VC",
+        "IB-AN2",
+        "IB-TOP",
+        "IB-MC"
+      ],
+      "notions": [
+        "IA-NS-1",
+        "IA-NS-2",
+        "IA-NS-5",
+        "IA-GRP-1",
+        "IA-GRP-2",
+        "IA-GRP-3",
+        "IA-GRP-4",
+        "IA-AN1-1",
+        "IA-AN1-4",
+        "IA-PROB-1",
+        "IA-PROB-2",
+        "IA-VC-1",
+        "IB-AN2-3",
+        "IB-TOP-1",
+        "IB-TOP-3",
+        "IB-MC-1"
+      ]
+    },
+    "2": {
+      "summary": "Chapter 2 uses preimages, indicator functions, infima and monotone limits (Numbers and Sets, Analysis I) for measurable functions and the generalised inverse, and binary expansions with a bijection $\\mathbb N^2\\to\\mathbb N$ to build independent uniforms. Distribution functions, simulation by inverse transform and exponential laws come from IA Probability; continuity (Analysis II) gives Borel measurability, and convergent series drive the Borel–Cantelli arguments.",
+      "courses": [
+        "IA-NS",
+        "IA-DE",
+        "IA-AN1",
+        "IA-PROB",
+        "IB-LA",
+        "IB-AN2",
+        "IB-TOP",
+        "IB-METH",
+        "IB-STAT"
+      ],
+      "notions": [
+        "IA-NS-1",
+        "IA-NS-2",
+        "IA-NS-3",
+        "IA-NS-4",
+        "IA-NS-5",
+        "IA-DE-4",
+        "IA-AN1-1",
+        "IA-AN1-2",
+        "IA-PROB-1",
+        "IA-PROB-2",
+        "IA-PROB-6",
+        "IA-PROB-8",
+        "IB-LA-1",
+        "IB-AN2-1",
+        "IB-AN2-3",
+        "IB-TOP-1",
+        "IB-TOP-3",
+        "IB-METH-3",
+        "IB-STAT-1"
+      ]
+    },
+    "3": {
+      "summary": "Chapter 3 replaces the Riemann integral of Analysis I (fundamental theorem of calculus, substitution, the non-integrable $1_{\\mathbb Q}$) and the uniform-convergence limit theorems of Analysis II by monotone and dominated convergence. It uses suprema, $\\liminf$ and the mean value theorem, turns the multiple integrals of Vector Calculus into Fubini–Tonelli, and recovers expectation and independence from IA Probability.",
+      "courses": [
+        "IA-NS",
+        "IA-DE",
+        "IA-AN1",
+        "IA-PROB",
+        "IA-VC",
+        "IB-AN2",
+        "IB-TOP",
+        "IB-MC",
+        "IB-STAT"
+      ],
+      "notions": [
+        "IA-NS-1",
+        "IA-NS-3",
+        "IA-NS-5",
+        "IA-DE-1",
+        "IA-DE-2",
+        "IA-AN1-3",
+        "IA-AN1-5",
+        "IA-PROB-3",
+        "IA-PROB-6",
+        "IA-PROB-7",
+        "IA-VC-1",
+        "IA-VC-2",
+        "IB-AN2-2",
+        "IB-AN2-5",
+        "IB-TOP-2",
+        "IB-MC-1",
+        "IB-STAT-1"
+      ]
+    },
+    "4": {
+      "summary": "Chapter 4 combines norms, Cauchy sequences, completeness and closed subsets (Analysis I and II) with quotient spaces, inner products and orthogonal projection (Vectors and Matrices, Linear Algebra). The Markov, Chebyshev and Jensen inequalities, covariance and discrete conditional expectation come from IA Probability, with convexity also treated in Optimisation.",
+      "courses": [
+        "IA-NS",
+        "IA-VM",
+        "IA-AN1",
+        "IA-PROB",
+        "IB-LA",
+        "IB-AN2",
+        "IB-METH",
+        "IB-STAT",
+        "IB-OPT"
+      ],
+      "notions": [
+        "IA-NS-2",
+        "IA-VM-2",
+        "IA-AN1-1",
+        "IA-AN1-2",
+        "IA-AN1-3",
+        "IA-AN1-5",
+        "IA-PROB-2",
+        "IA-PROB-3",
+        "IA-PROB-5",
+        "IA-PROB-9",
+        "IA-PROB-10",
+        "IB-LA-1",
+        "IB-LA-4",
+        "IB-LA-5",
+        "IB-AN2-1",
+        "IB-AN2-3",
+        "IB-AN2-4",
+        "IB-AN2-5",
+        "IB-AN2-6",
+        "IB-METH-2",
+        "IB-STAT-2",
+        "IB-STAT-4",
+        "IB-OPT-1",
+        "IB-OPT-2"
+      ]
+    },
+    "5": {
+      "summary": "Chapter 5 proves rigorously the Fourier series and Fourier transform results used formally in IB Methods and Complex Methods: Parseval becomes Plancherel, and inversion and convolution theorems hold for $L^1$ functions and measures. It relies on complex exponentials (Vectors and Matrices, Analysis I), differentiation under the integral and an integrating factor for the Gaussian (Differential Equations), with the Dirac delta and the diffusion kernel as intuition.",
+      "courses": [
+        "IA-GRP",
+        "IA-VM",
+        "IA-DE",
+        "IA-AN1",
+        "IA-PROB",
+        "IA-VC",
+        "IB-LA",
+        "IB-AN2",
+        "IB-TOP",
+        "IB-CA",
+        "IB-CM",
+        "IB-METH"
+      ],
+      "notions": [
+        "IA-GRP-1",
+        "IA-GRP-4",
+        "IA-VM-1",
+        "IA-VM-2",
+        "IA-DE-1",
+        "IA-DE-2",
+        "IA-DE-3",
+        "IA-DE-4",
+        "IA-AN1-2",
+        "IA-AN1-4",
+        "IA-PROB-4",
+        "IA-PROB-6",
+        "IA-PROB-7",
+        "IA-VC-2",
+        "IB-LA-2",
+        "IB-LA-4",
+        "IB-LA-5",
+        "IB-LA-6",
+        "IB-AN2-2",
+        "IB-AN2-6",
+        "IB-TOP-3",
+        "IB-CA-2",
+        "IB-CM-2",
+        "IB-CM-3",
+        "IB-METH-1",
+        "IB-METH-2",
+        "IB-METH-3",
+        "IB-METH-4",
+        "IB-METH-5"
+      ]
+    },
+    "6": {
+      "summary": "Chapter 6 proves the limit theorems stated in IA Probability (weak law, central limit theorem, continuity theorem for generating functions) with characteristic functions. It uses Taylor's theorem and the complex logarithm (Analysis I, Complex Analysis/Methods), matrices, determinants and diagonalisation of symmetric matrices for Gaussian vectors (Vectors and Matrices, Linear Algebra), and continuity and Lipschitz estimates (Analysis II); Slutsky's lemma is the tool behind asymptotic confidence intervals in IB Statistics.",
+      "courses": [
+        "IA-VM",
+        "IA-DE",
+        "IA-AN1",
+        "IA-PROB",
+        "IA-VC",
+        "IB-LA",
+        "IB-AN2",
+        "IB-TOP",
+        "IB-CA",
+        "IB-CM",
+        "IB-METH",
+        "IB-MC",
+        "IB-STAT"
+      ],
+      "notions": [
+        "IA-VM-1",
+        "IA-VM-2",
+        "IA-VM-3",
+        "IA-VM-4",
+        "IA-VM-5",
+        "IA-DE-1",
+        "IA-DE-2",
+        "IA-DE-3",
+        "IA-DE-4",
+        "IA-AN1-1",
+        "IA-AN1-3",
+        "IA-AN1-4",
+        "IA-PROB-3",
+        "IA-PROB-4",
+        "IA-PROB-7",
+        "IA-PROB-9",
+        "IA-PROB-10",
+        "IA-VC-2",
+        "IA-VC-3",
+        "IB-LA-2",
+        "IB-LA-3",
+        "IB-LA-4",
+        "IB-LA-6",
+        "IB-LA-7",
+        "IB-AN2-3",
+        "IB-AN2-4",
+        "IB-AN2-5",
+        "IB-TOP-3",
+        "IB-CA-1",
+        "IB-CA-2",
+        "IB-CM-1",
+        "IB-CM-2",
+        "IB-CM-3",
+        "IB-METH-3",
+        "IB-METH-4",
+        "IB-METH-5",
+        "IB-MC-2",
+        "IB-STAT-3",
+        "IB-STAT-4"
+      ]
+    },
+    "7": {
+      "summary": "Chapter 7 uses translations of the circle and torus (quotient groups), permutations and orbits (Groups), irrational rotations and binary expansions (Numbers and Sets), and the product topology on $\\mathbb R^{\\mathbb N}$. Countable unions over rational pairs, series and the second Borel–Cantelli lemma complete the strong law, and invariant distributions and long-run proportions from IB Markov Chains are the discrete prototype of Birkhoff's theorem.",
+      "courses": [
+        "IA-NS",
+        "IA-GRP",
+        "IA-PROB",
+        "IB-TOP",
+        "IB-MC",
+        "IB-STAT"
+      ],
+      "notions": [
+        "IA-NS-3",
+        "IA-NS-4",
+        "IA-NS-5",
+        "IA-GRP-3",
+        "IA-GRP-4",
+        "IA-GRP-5",
+        "IA-PROB-10",
+        "IB-TOP-2",
+        "IB-MC-2",
+        "IB-MC-3",
+        "IB-MC-4",
+        "IB-STAT-3"
+      ]
+    }
+  },
+  "notes": "Booklet access: the shell could not download the PDF (agent proxy answered 403 for www.maths.cam.ac.uk), so the booklet was read through WebFetch's text extraction, in two chunks (characters 0-100000 and 100000-173433). That tool refuses long verbatim quotes, so every 'schedule' field is a close paraphrase assembled from short exact quotes of the schedule.\nPage numbers: 'page' is the PDF page for schedules.pdf#page=N; 'printed_page' is the number printed in the running header. The cover (title, TERM COURSES grid, notes 1-6) carries no number, and the page after it is headed 'INTRODUCTION 1', so page = printed_page + 1. This offset was inferred from the extracted text, not from the PDF itself. Spot-check: #page=37 should open on Differential Geometry followed by Probability and Measure; if it is off by one, shift every page uniformly.\nThe 2026-27 booklet has no course titled 'Analysis and Topology'. The corresponding material is in Part IB Analysis II (Michaelmas, 24 lectures) and Topological Spaces (Lent, 16 lectures, 'Part IB Analysis II is essential'), and both are included.\nOfficial vs editorial links: only Analysis II is an official prerequisite of P&M (the entry's own line and an 'E' in the Part II dependencies table). Every other Part IB course is blank in that table, and Part IA courses are not covered by it. Those links (field dependency_table = '' for IB, null for IA) record where the notes use background material named in the schedules. Linear Algebra, IA Probability, Analysis I, Numbers and Sets and Methods are the strongest; Statistics, Markov Chains, Optimisation and the Complex courses are context or applications.\nComplex Analysis and Complex Methods are alternatives (cover note 6: students take either). Both are listed and their first two notions point to the same items.\nNotion counts: Optimisation (2) and Complex Analysis (2) fall below the 3-10 target because nothing else in those schedules is used by the notes. Courses considered and left out: Dynamics and Relativity, Groups Rings and Modules, Geometry, Variational Principles, Quantum Mechanics, Electromagnetism, Fluid Dynamics, Numerical Analysis, and both Computational Projects courses.\nNode ids are checked against catalog.md. Chapter 7 has no items 7.1 or 7.2 in the catalog. Several links point to an item because its attached lead or after prose holds the passage: 1.29 (Vitali's construction, prose p8), 2.2 (continuous maps are Borel, p13), 3.3 (Riemann versus Lebesgue strips, p26), 3.15 (fundamental theorem of calculus, p36), 4.4 (continuity of convex functions, p47), 5.1 (Fourier series and characters, p63), 5.2 (continuity of the transform, p64), 5.8 (convolution theorem, p69), 5.9 (Gaussian characteristic function via ODE, p70), 6.6 (singular covariance, p75), 7.9 (canonical model and product topology, p86), 7.11 (finite-cycle example, figure F23, p88).\nText format: strings use inline TeX between $...$ with standard KaTeX macros only (no \\R, \\P, \\E or \\1 shortcuts). The derived fields chapters[k].courses and chapters[k].notions are computed from the notions.\nBooklet context: from 2027-28 Part II will be examined by shorter modular papers, one per course (printed p. 25). This does not affect the P&M schedule."
+}

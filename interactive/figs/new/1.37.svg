@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="700" height="400">
+<rect x="0" y="0" width="700" height="400" fill="#ffffff"/>
+<text x="290" y="28" font-size="16" text-anchor="middle" fill="#1d1d1f">Ω = (0,1], <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℙ</tspan> = length, <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℙ</tspan>(<tspan font-style="italic">A</tspan><tspan dy="4.3" font-size="11.5" font-style="italic">m</tspan><tspan dy="-4.3">) = 1/</tspan><tspan font-style="italic">m</tspan><tspan dy="-6.4" font-size="11.5">2</tspan></text>
+<rect x="100" y="61" width="380" height="11" fill="#f4f4f7"/>
+<rect x="100" y="60" width="380" height="13" fill="#6b6b6b"/>
+<text x="90" y="71" font-size="13" text-anchor="end" fill="#6b6b6b"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">1</tspan></text>
+<rect x="100" y="78" width="380" height="11" fill="#f4f4f7"/>
+<rect x="228.93" y="77" width="95" height="13" fill="#6b6b6b"/>
+<text x="90" y="88" font-size="13" text-anchor="end" fill="#6b6b6b"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">2</tspan></text>
+<rect x="100" y="95" width="380" height="11" fill="#f4f4f7"/>
+<rect x="289.08" y="94" width="42.22" height="13" fill="#6b6b6b"/>
+<text x="90" y="105" font-size="13" text-anchor="end" fill="#6b6b6b"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">3</tspan></text>
+<rect x="100" y="112" width="380" height="11" fill="#f4f4f7"/>
+<rect x="429.25" y="111" width="23.75" height="13" fill="#6b6b6b"/>
+<text x="90" y="122" font-size="13" text-anchor="end" fill="#6b6b6b"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">4</tspan></text>
+<rect x="100" y="129" width="380" height="11" fill="#f4f4f7"/>
+<rect x="269.87" y="128" width="15.2" height="13" fill="#c4610f"/>
+<text x="90" y="139" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">5</tspan></text>
+<rect x="100" y="146" width="380" height="11" fill="#f4f4f7"/>
+<rect x="287.62" y="145" width="10.56" height="13" fill="#c4610f"/>
+<text x="90" y="156" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">6</tspan></text>
+<rect x="100" y="163" width="380" height="11" fill="#f4f4f7"/>
+<rect x="318.65" y="162" width="7.76" height="13" fill="#c4610f"/>
+<text x="90" y="173" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">7</tspan></text>
+<rect x="100" y="180" width="380" height="11" fill="#f4f4f7"/>
+<rect x="169.07" y="179" width="5.94" height="13" fill="#c4610f"/>
+<text x="90" y="190" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">8</tspan></text>
+<rect x="100" y="197" width="380" height="11" fill="#f4f4f7"/>
+<rect x="292.12" y="196" width="4.69" height="13" fill="#c4610f"/>
+<text x="90" y="207" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">9</tspan></text>
+<rect x="100" y="214" width="380" height="11" fill="#f4f4f7"/>
+<rect x="336.96" y="213" width="3.8" height="13" fill="#c4610f"/>
+<text x="90" y="224" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">10</tspan></text>
+<rect x="100" y="231" width="380" height="11" fill="#f4f4f7"/>
+<rect x="398.84" y="230" width="3.14" height="13" fill="#c4610f"/>
+<text x="90" y="241" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">11</tspan></text>
+<rect x="100" y="248" width="380" height="11" fill="#f4f4f7"/>
+<rect x="135.52" y="247" width="2.64" height="13" fill="#c4610f"/>
+<text x="90" y="258" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">12</tspan></text>
+<rect x="100" y="265" width="380" height="11" fill="#f4f4f7"/>
+<rect x="214.61" y="264" width="2.25" height="13" fill="#c4610f"/>
+<text x="90" y="275" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">13</tspan></text>
+<rect x="100" y="282" width="380" height="11" fill="#f4f4f7"/>
+<rect x="134.28" y="281" width="1.94" height="13" fill="#c4610f"/>
+<text x="90" y="292" font-size="13" text-anchor="end" fill="#c4610f"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">14</tspan></text>
+<text x="78" y="308" font-size="15" text-anchor="middle" fill="#c4610f"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⋮</tspan></text>
+<rect x="100" y="323" width="380" height="14" fill="#f4f4f7" stroke="#e9e9ee" stroke-width="0.8"/>
+<rect x="134.28" y="323" width="3.88" height="14" fill="#c4610f"/>
+<rect x="169.07" y="323" width="5.94" height="14" fill="#c4610f"/>
+<rect x="214.61" y="323" width="2.25" height="14" fill="#c4610f"/>
+<rect x="269.87" y="323" width="15.2" height="14" fill="#c4610f"/>
+<rect x="287.62" y="323" width="10.56" height="14" fill="#c4610f"/>
+<rect x="318.65" y="323" width="7.76" height="14" fill="#c4610f"/>
+<rect x="336.96" y="323" width="3.8" height="14" fill="#c4610f"/>
+<rect x="398.84" y="323" width="3.14" height="14" fill="#c4610f"/>
+<text x="90" y="335" font-size="14" text-anchor="end" fill="#c4610f"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⋃</tspan><tspan dy="3.8" font-size="10.1" font-style="italic">m</tspan><tspan font-size="10.1"> </tspan><tspan font-size="10.1" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">≥</tspan><tspan font-size="10.1"> 5</tspan><tspan dy="-3.8"> </tspan><tspan font-style="italic">A</tspan><tspan dy="3.8" font-size="10.1" font-style="italic">m</tspan></text>
+<text x="290" y="362" font-size="15" text-anchor="middle" fill="#1d1d1f">its length is at most Σ<tspan dy="4.1" font-size="10.8" font-style="italic">m</tspan><tspan font-size="10.8"> </tspan><tspan font-size="10.8" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">≥</tspan><tspan font-size="10.8"> 5</tspan><tspan dy="-4.1"> 1/</tspan><tspan font-style="italic">m</tspan><tspan dy="-6.0" font-size="10.8">2</tspan><tspan dy="6.0"> </tspan><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">≈</tspan> 0.22</text>
+<text x="290" y="384" font-size="15" text-anchor="middle" fill="#6b6b6b">and {<tspan font-style="italic">A</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1"> i.o.} </tspan><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⊆</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⋃</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">m</tspan><tspan font-size="10.8"> </tspan><tspan font-size="10.8" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">≥</tspan><tspan font-size="10.8"> </tspan><tspan font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1"> </tspan><tspan font-style="italic">A</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">m</tspan><tspan dy="-4.1"> for every </tspan><tspan font-style="italic">n</tspan></text>
+<text x="100" y="310" font-size="12" text-anchor="middle" fill="#6b6b6b">0</text>
+<text x="480" y="310" font-size="12" text-anchor="middle" fill="#6b6b6b">1</text>
+<text x="600" y="60" font-size="15" text-anchor="middle" fill="#7b2d8e">tail of a convergent series</text>
+<text x="544" y="92" font-size="15" text-anchor="middle" fill="#1d1d1f"><tspan font-style="italic">n</tspan></text>
+<text x="634" y="92" font-size="15" text-anchor="middle" fill="#1d1d1f">Σ<tspan dy="4.1" font-size="10.8" font-style="italic">m</tspan><tspan font-size="10.8"> </tspan><tspan font-size="10.8" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">≥</tspan><tspan font-size="10.8"> </tspan><tspan font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1"> </tspan><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℙ</tspan>(<tspan font-style="italic">A</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">m</tspan><tspan dy="-4.1">)</tspan></text>
+<line x1="522" y1="100" x2="686" y2="100" stroke="#6b6b6b" stroke-width="1"/>
+<text x="544" y="124" font-size="15" text-anchor="middle" fill="#1d1d1f">1</text>
+<text x="634" y="124" font-size="15" text-anchor="middle" fill="#1d1d1f">1.645</text>
+<text x="544" y="150" font-size="15" text-anchor="middle" fill="#1d1d1f">5</text>
+<text x="634" y="150" font-size="15" text-anchor="middle" fill="#c4610f">0.221</text>
+<text x="544" y="176" font-size="15" text-anchor="middle" fill="#1d1d1f">10</text>
+<text x="634" y="176" font-size="15" text-anchor="middle" fill="#1d1d1f">0.105</text>
+<text x="544" y="202" font-size="15" text-anchor="middle" fill="#1d1d1f">20</text>
+<text x="634" y="202" font-size="15" text-anchor="middle" fill="#1d1d1f">0.051</text>
+<text x="544" y="228" font-size="15" text-anchor="middle" fill="#1d1d1f">100</text>
+<text x="634" y="228" font-size="15" text-anchor="middle" fill="#1d1d1f">0.010</text>
+<text x="544" y="254" font-size="15" text-anchor="middle" fill="#1d1d1f">1000</text>
+<text x="634" y="254" font-size="15" text-anchor="middle" fill="#1d1d1f">0.001</text>
+<text x="604" y="300" font-size="15" text-anchor="middle" fill="#1d1d1f">→ 0, hence</text>
+<text x="604" y="326" font-size="17" text-anchor="middle" fill="#b3261e"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℙ</tspan>(<tspan font-style="italic">A</tspan><tspan dy="4.6" font-size="12.2" font-style="italic">n</tspan><tspan dy="-4.6"> i.o.) = 0</tspan></text>
+</svg>

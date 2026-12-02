@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 320" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="690" height="320">
+<rect x="0" y="0" width="690" height="320" fill="#ffffff"/>
+<text x="180" y="30" font-size="16" text-anchor="middle" fill="#7b2d8e">subsets of null Borel sets are added</text>
+<rect x="30" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="37.41" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="52.22" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="59.63" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="96.67" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="104.07" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="118.89" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="126.3" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="230" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="237.41" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="252.22" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="259.63" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="296.67" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="304.07" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="318.89" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<rect x="326.3" y="86" width="3.7" height="12" fill="#6b6b6b"/>
+<text x="340" y="97" font-size="16" fill="#6b6b6b"><tspan font-style="italic">C</tspan></text>
+<text x="30" y="76" font-size="14" fill="#6b6b6b">Cantor set: Borel, <tspan font-style="italic">μ</tspan>(<tspan font-style="italic">C</tspan>) = 0</text>
+<line x1="30" y1="150" x2="330" y2="150" stroke="#e9e9ee" stroke-width="1"/>
+<line x1="304.12" y1="143" x2="304.12" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="60.46" y1="143" x2="60.46" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="33.3" y1="143" x2="33.3" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="238.54" y1="143" x2="238.54" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="259.95" y1="143" x2="259.95" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="96.8" y1="143" x2="96.8" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="253.36" y1="143" x2="253.36" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="39.91" y1="143" x2="39.91" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="233.3" y1="143" x2="233.3" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="60.59" y1="143" x2="60.59" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="238.52" y1="143" x2="238.52" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="129.96" y1="143" x2="129.96" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="329.97" y1="143" x2="329.97" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="127.25" y1="143" x2="127.25" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="32.47" y1="143" x2="32.47" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="128.8" y1="143" x2="128.8" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="105.3" y1="143" x2="105.3" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="59.73" y1="143" x2="59.73" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="322.58" y1="143" x2="322.58" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="263.02" y1="143" x2="263.02" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="106.83" y1="143" x2="106.83" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="297.89" y1="143" x2="297.89" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="59.77" y1="143" x2="59.77" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="305.3" y1="143" x2="305.3" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="97.5" y1="143" x2="97.5" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<line x1="30.37" y1="143" x2="30.37" y2="157" stroke="#7b2d8e" stroke-width="1.3"/>
+<text x="340" y="155" font-size="16" fill="#7b2d8e"><tspan font-style="italic">N</tspan></text>
+<text x="30" y="134" font-size="14" fill="#7b2d8e">some points of <tspan font-style="italic">C</tspan>: any <tspan font-style="italic">N</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⊆</tspan> <tspan font-style="italic">C</tspan> (need not be Borel)</text>
+<text x="180" y="200" font-size="16" text-anchor="middle" fill="#7b2d8e"><tspan font-style="italic">N</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℳ</tspan> and <tspan font-style="italic">μ</tspan>(<tspan font-style="italic">N</tspan>) = 0</text>
+<text x="180" y="232" font-size="15" text-anchor="middle" fill="#1d1d1f">Lebesgue-measurable sets:</text>
+<text x="180" y="258" font-size="15" text-anchor="middle" fill="#1d1d1f"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℳ</tspan> = {<tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∪</tspan> <tspan font-style="italic">N</tspan> : <tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℬ</tspan>, <tspan font-style="italic">N</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⊆</tspan> <tspan font-style="italic">B</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℬ</tspan>, <tspan font-style="italic">μ</tspan>(<tspan font-style="italic">B</tspan>) = 0}</text>
+<rect x="400" y="44" width="276" height="236" rx="12" fill="#e9e9ee" stroke="#6b6b6b" stroke-width="1.2" fill-opacity="0.6"/>
+<rect x="420" y="82" width="236" height="178" rx="12" fill="#eddcf2" stroke="#7b2d8e" stroke-width="1.4"/>
+<rect x="442" y="122" width="192" height="118" rx="12" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.4"/>
+<text x="538" y="68" font-size="15" text-anchor="middle" fill="#6b6b6b"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">𝒫</tspan>(<tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℝ</tspan>)</text>
+<text x="538" y="106" font-size="15" text-anchor="middle" fill="#7b2d8e"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℳ</tspan>: depends on <tspan font-style="italic">μ</tspan></text>
+<text x="538" y="172" font-size="15" text-anchor="middle" fill="#1f4fbf"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℬ</tspan>: depends only</text>
+<text x="538" y="194" font-size="15" text-anchor="middle" fill="#1f4fbf">on the topology</text>
+<text x="538" y="300" font-size="14" text-anchor="middle" fill="#6b6b6b">Vitali: <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℳ</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">≠</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">𝒫</tspan>(<tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℝ</tspan>)</text>
+</svg>

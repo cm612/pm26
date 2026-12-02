@@ -424,8 +424,10 @@ chap_layout = []
 byid = {nd['id']: nd for nd in out_nodes}
 for ci, ch in enumerate(chapters):
     x0 = ci * COLW
+    if ci == 0:  # narrow introduction column just left of chapter 1
+        x0 = COLW - (COLS * CELL_W + 20) / 2 - 230
     y = 0
-    chap_layout.append(dict(num=ch['num'], x=x0, y=y, w=COLS * CELL_W + 20,
+    chap_layout.append(dict(num=ch['num'], x=x0, y=y, w=(COLS * CELL_W + 20) if ci else 300,
                             label=('Chapter %d · %s' % (ch['num'], ch['plain'])) if ch['num'] else 'Introduction'))
     y += 64
     if ch['num'] == 0:
@@ -449,9 +451,22 @@ for ci, ch in enumerate(chapters):
         y = top + h + 22
 # small nodes around their parent
 kids = {}
+orphans = {}
 for nd in out_nodes:
     if nd['kind'] in ('remark', 'example', 'exercise'):
+        par = byid.get(nd['parent'])
+        if par is not None and par['chapter'] != nd['chapter']:
+            orphans.setdefault((nd['chapter'], nd['sub']), []).append(nd)
+            continue
         kids.setdefault(nd['parent'], []).append(nd)
+# small items attached to an item of another chapter: top-right corner of their own section band
+for (chn, subn), lst in orphans.items():
+    band = next((b for b in bands if b['id'] == (subn or '%d.0' % chn)), None)
+    if not band:
+        continue
+    for k, nd in enumerate(lst):
+        nd['x'] = band['x'] + band['w'] / 2 - 26 - k * 24
+        nd['y'] = band['y'] - band['h'] / 2 + 24
 for pid, lst in kids.items():
     p = byid.get(pid)
     if not p or 'x' not in p:

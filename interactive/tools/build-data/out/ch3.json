@@ -1,0 +1,1111 @@
+{
+ "chapter": 3,
+ "nodes": {
+  "3.1": {
+   "short": "Simple functions & integral",
+   "summary": "A simple function is a finite combination $f=\\sum_k a_k\\1_{A_k}$ of indicators of measurable sets with $a_k\\ge0$; its integral $\\mu(f)=\\sum_k a_k\\mu(A_k)$ does not depend on the representation.",
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "integrates against a measure: the numbers μ(A_k)"
+    },
+    {
+     "id": "2.1",
+     "why": "indicators of measurable sets are measurable functions"
+    },
+    {
+     "id": "2.18",
+     "why": "attached property: μ(f)=0 iff f=0 almost everywhere"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Lebesgue integral",
+     "sort": "Lebesgue integral"
+    },
+    {
+     "term": "expectation",
+     "sort": "expectation"
+    },
+    {
+     "term": "simple function",
+     "sort": "simple function"
+    },
+    {
+     "term": "integral of a simple function",
+     "sort": "integral of a simple function"
+    }
+   ],
+   "figure": "figs/new/3.1.svg",
+   "figure_caption": "The same simple function written in two ways: as layers on overlapping sets, $\\1_{[0,3)}+2\\cdot\\1_{[1,2)}$ (left), or by its values on disjoint level sets, $\\1_A+3\\cdot\\1_{[1,2)}$ with $A=[0,1)\\cup[2,3)$ (right). Both give $\\mu(f)=5$: the integral does not depend on the representation, and the sets $A_k$ need not be intervals.",
+   "widget": null
+  },
+  "3.2": {
+   "short": "Integral of f ≥ 0",
+   "summary": "For measurable $f\\ge0$, $\\mu(f)$ is the supremum of the integrals of the nonnegative simple functions lying below $f$; it may equal $+\\infty$.",
+   "deps": [
+    {
+     "id": "3.1",
+     "why": "supremum of integrals of simple functions g ≤ f"
+    },
+    {
+     "id": "2.1",
+     "why": "f is a measurable function with values in [0,∞]"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "integral of a nonnegative measurable function",
+     "sort": "integral of a nonnegative measurable function"
+    },
+    {
+     "term": "Riemann vs Lebesgue integration (horizontal scraps)",
+     "sort": "Riemann vs Lebesgue integration"
+    }
+   ],
+   "figure": "figs/new/3.2.svg",
+   "figure_caption": "Lebesgue's horizontal “scraps”: the dyadic approximation $f_2=\\min(\\lfloor 4f\\rfloor/4,2)=\\sum_j\\frac14\\1_{\\{f\\ge j/4\\}}$ stacks a layer of height $\\frac14$ over each level set $\\{f\\ge j/4\\}$, which may be a union of several intervals (orange: $\\{f\\ge1\\}$). Its integral $0.76$ lies below $\\mu(f)\\approx0.88$; the supremum over all simple $g\\le f$ recovers $\\mu(f)$.",
+   "widget": null
+  },
+  "3.3": {
+   "short": "Integrable functions",
+   "summary": "Split $f=f^+-f^-$; $f$ is integrable when $\\mu(|f|)<\\infty$, and then $\\mu(f)=\\mu(f^+)-\\mu(f^-)$, with $|\\mu(f)|\\le\\mu(|f|)$.",
+   "deps": [
+    {
+     "id": "3.2",
+     "why": "μ(f⁺), μ(f⁻), μ(|f|) are integrals of nonnegative functions"
+    },
+    {
+     "id": "2.2",
+     "why": "f⁺ = f∨0, f⁻ and |f| are measurable"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "integrable function",
+     "sort": "integrable function"
+    },
+    {
+     "term": "Lebesgue integrable function",
+     "sort": "Lebesgue integrable function"
+    },
+    {
+     "term": "positive part $f^+$",
+     "sort": "positive part"
+    },
+    {
+     "term": "negative part $f^-$",
+     "sort": "negative part"
+    },
+    {
+     "term": "extended signed integral",
+     "sort": "extended signed integral"
+    }
+   ],
+   "figure": "figs/new/3.3.svg",
+   "figure_caption": "For $f=\\sin$ on $[0,3\\pi/2]$ the positive part has area $\\mu(f^+)=2$ and the negative part $\\mu(f^-)=1$, so $\\mu(|f|)=3<\\infty$: $f$ is integrable and $\\mu(f)=2-1=1$. When both parts have infinite area, $\\mu(f)$ is left undefined.",
+   "widget": null
+  },
+  "3.4": {
+   "short": "Monotone convergence",
+   "summary": "If $0\\le f_n\\uparrow f$ pointwise, then $\\mu(f_n)\\uparrow\\mu(f)$: for increasing nonnegative sequences, limit and integral can be swapped, even when $\\mu(f)=\\infty$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "3.2",
+     "why": "integral of nonnegative measurable functions"
+    },
+    {
+     "id": "2.3",
+     "why": "meaning of f_n ↑ f"
+    },
+    {
+     "id": "3.1",
+     "why": "linearity and monotonicity of the integral of simple functions"
+    },
+    {
+     "id": "1.4",
+     "why": "continuity from below μ(A_k(n)) ↑ μ(A_k), from countable additivity"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "monotone convergence theorem",
+     "sort": "monotone convergence theorem"
+    }
+   ],
+   "figure": "figs/new/3.4.svg",
+   "figure_caption": "Truncations $f_n=\\min(f,n)$ of $f(x)=x^{-1/2}$ on $(0,1]$ increase to $f$, and their integrals $\\mu(f_n)=2-1/n$ increase to $\\mu(f)=2$ (right), although $f$ is unbounded. The widget below does the same with the dyadic simple approximations.",
+   "widget": "widgets/3.4.js"
+  },
+  "3.5": {
+   "short": "Term-by-term integration",
+   "summary": "For nonnegative measurable $g_n$, $\\mu(\\sum_n g_n)=\\sum_n\\mu(g_n)$: a series of nonnegative functions can always be integrated term by term.",
+   "major": false,
+   "deps": [
+    {
+     "id": "3.4",
+     "why": "the partial sums increase to the series"
+    },
+    {
+     "id": "3.7",
+     "why": "additivity of the integral for nonnegative measurable functions (finite sums)",
+     "forward": true
+    },
+    {
+     "id": "3.2",
+     "why": "integrals of nonnegative functions"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "term-by-term integration of series",
+     "sort": "term-by-term integration"
+    }
+   ],
+   "figure": "figs/new/3.5.svg",
+   "figure_caption": "The functions $g_n(x)=x^{n-1}(1-x)$ on $[0,1)$ are stacked as layers whose partial sums $1-x^N$ fill the unit square. Term by term, $\\sum_n\\big(\\frac1n-\\frac1{n+1}\\big)=1=\\mu\\big(\\sum_n g_n\\big)$.",
+   "widget": null
+  },
+  "3.6": {
+   "short": "Variants of monotone conv.",
+   "summary": "Variants: a.e. hypotheses suffice; $\\mu(f)=\\lim_n\\mu(f_n)$ for the dyadic approximations; signed sequences need $\\mu(f_1^-)<\\infty$ (increasing) or $\\mu(f_1^+)<\\infty$ (decreasing).",
+   "deps": [
+    {
+     "id": "3.4",
+     "why": "the theorem being restated and extended"
+    },
+    {
+     "id": "2.18",
+     "why": "almost-everywhere version"
+    },
+    {
+     "id": "2.4",
+     "why": "dyadic approximations (2^{-n}⌊2^n f⌋)∧n from the monotone class theorem"
+    },
+    {
+     "id": "3.3",
+     "why": "extended signed integrals μ(f⁺) − μ(f⁻)"
+    },
+    {
+     "id": "1.24",
+     "why": "Lebesgue measure in the counterexample f_n = −1_(n,∞)"
+    },
+    {
+     "id": "3.7",
+     "why": "changing functions on a null set does not change integrals",
+     "forward": true
+    }
+   ],
+   "parent": "3.4",
+   "index_terms": [
+    {
+     "term": "monotone convergence for decreasing sequences",
+     "sort": "monotone convergence for decreasing sequences"
+    }
+   ],
+   "figure": "figs/new/3.6.svg",
+   "figure_caption": "Why item (4) needs $\\mu(f_1^-)<\\infty$: for Lebesgue measure on $\\R$, $f_n=-\\1_{(n,\\infty)}$ increases to $0$, yet $\\mu(f_n)=-\\infty$ for every $n$ while $\\mu(0)=0$.",
+   "widget": null
+  },
+  "3.7": {
+   "short": "Properties of μ(f), f ≥ 0",
+   "summary": "For measurable $f,g\\ge0$ the integral is additive and positively homogeneous, monotone, and $\\mu(f)=0$ exactly when $f=0$ almost everywhere.",
+   "major": false,
+   "deps": [
+    {
+     "id": "3.4",
+     "why": "monotone convergence carries the properties to the limit"
+    },
+    {
+     "id": "3.1",
+     "why": "the same three properties for simple functions"
+    },
+    {
+     "id": "2.4",
+     "why": "dyadic simple approximations f_n ↑ f, g_n ↑ g"
+    },
+    {
+     "id": "3.2",
+     "why": "monotonicity is immediate from the definition"
+    },
+    {
+     "id": "2.18",
+     "why": "almost everywhere"
+    },
+    {
+     "id": "1.14",
+     "why": "a countable union of null sets is null (countable subadditivity)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "additivity of the integral",
+     "sort": "additivity of the integral"
+    }
+   ],
+   "figure": "figs/new/3.7.svg",
+   "figure_caption": "Left: stacking $g$ on top of $f$ adds the areas, $\\mu(f+g)=\\mu(f)+\\mu(g)$ (and $g\\le f+g$ gives $\\mu(g)\\le\\mu(f+g)$). Right: $\\1_{\\Q\\cap[0,1]}$ is nonzero only on a countable, hence null, set, so its integral is $0$ although the function is not identically $0$.",
+   "widget": null
+  },
+  "3.8": {
+   "short": "Linearity & monotonicity",
+   "summary": "On integrable functions the integral is linear and monotone, and it vanishes on every function that is zero almost everywhere.",
+   "major": false,
+   "deps": [
+    {
+     "id": "3.3",
+     "why": "integrable functions and μ(f) = μ(f⁺) − μ(f⁻)"
+    },
+    {
+     "id": "3.7",
+     "why": "applied to h⁺+f⁻+g⁻ = h⁻+f⁺+g⁺ and to f± = 0 a.e."
+    },
+    {
+     "id": "2.18",
+     "why": "almost everywhere"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "linearity of the integral",
+     "sort": "linearity of the integral"
+    },
+    {
+     "term": "monotonicity of the integral",
+     "sort": "monotonicity of the integral"
+    }
+   ],
+   "figure": "figs/new/3.8.svg",
+   "figure_caption": "For integrable $g\\le f$ (here $f=\\sin x+0.6$ and $g=\\sin x-0.4+0.3\\cos2x$ on $[0,2\\pi]$), linearity turns the comparison into positivity: $\\mu(f)-\\mu(g)=\\mu(f-g)\\ge0$; indeed $1.2\\pi-(-0.8\\pi)=2\\pi$.",
+   "widget": null
+  },
+  "3.9": {
+   "short": "When is f = 0 a.e.?",
+   "summary": "For signed $f$, $\\mu(f)=0$ does not force $f=0$ a.e.; test $\\mu(|f|)=0$ instead, or $\\mu(f\\1_A)=0$ for all $A$ in a generating π-system containing $E$.",
+   "deps": [
+    {
+     "id": "3.8",
+     "why": "the converse of part (3) fails"
+    },
+    {
+     "id": "3.7",
+     "why": "μ(|f|)=0 iff f=0 a.e."
+    },
+    {
+     "id": "1.16",
+     "why": "π-system"
+    },
+    {
+     "id": "1.19",
+     "why": "the finite measures A ↦ μ(f^±1_A) agree on the π-system, hence on ℰ"
+    },
+    {
+     "id": "3.16",
+     "why": "A ↦ μ(f^±1_A) is a measure",
+     "forward": true
+    }
+   ],
+   "parent": "3.8",
+   "index_terms": [
+    {
+     "term": "criterion for $f=0$ almost everywhere",
+     "sort": "criterion for f=0 almost everywhere"
+    }
+   ],
+   "figure": "figs/new/3.9.svg",
+   "figure_caption": "$f=\\sin$ on $[0,2\\pi]$ has $\\mu(f)=2-2=0$ without vanishing a.e. Both tests of the remark detect this: $\\mu(|f|)=4\\ne0$, and $\\mu(f\\1_A)=2\\ne0$ for $A=[0,\\pi]$, a member of the generating π-system $\\{\\varnothing\\}\\cup\\{[0,a]:0\\le a\\le2\\pi\\}$.",
+   "widget": null
+  },
+  "3.10": {
+   "short": "Fatou's lemma",
+   "summary": "For nonnegative measurable $f_n$, $\\mu(\\liminf_n f_n)\\le\\liminf_n\\mu(f_n)$: mass can be lost in the limit, never created.",
+   "major": true,
+   "deps": [
+    {
+     "id": "3.4",
+     "why": "monotone convergence for inf_{m≥n} f_m ↑ liminf f_n"
+    },
+    {
+     "id": "3.2",
+     "why": "monotonicity: μ(inf_{m≥n} f_m) ≤ μ(f_k) for k ≥ n"
+    },
+    {
+     "id": "2.2",
+     "why": "inf and liminf of measurable functions are measurable"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Fatou's lemma",
+     "sort": "Fatou lemma"
+    },
+    {
+     "term": "limit inferior (liminf)",
+     "sort": "liminf"
+    },
+    {
+     "term": "limit superior (limsup)",
+     "sort": "limsup"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "3.11": {
+   "short": "Dominated convergence",
+   "summary": "If $f_n\\to f$ a.e. and $|f_n|\\le g$ a.e. with $g$ integrable, then $f_n$ and $f$ are integrable and $\\mu(f_n)\\to\\mu(f)$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "3.10",
+     "why": "Fatou's lemma applied to g + f_n ≥ 0 and g − f_n ≥ 0"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity: μ(g ± f_n) = μ(g) ± μ(f_n)"
+    },
+    {
+     "id": "3.3",
+     "why": "integrability of f_n and f"
+    },
+    {
+     "id": "3.7",
+     "why": "monotonicity: μ(|f_n|), μ(|f|) ≤ μ(g)"
+    },
+    {
+     "id": "2.19",
+     "why": "convergence almost everywhere"
+    },
+    {
+     "id": "2.18",
+     "why": "the bound |f_n| ≤ g holds almost everywhere"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "dominated convergence theorem",
+     "sort": "dominated convergence theorem"
+    }
+   ],
+   "figure": "figs/new/3.11.svg",
+   "figure_caption": "Left: $f_n(x)=x^n$ on $[0,1]$ stays under the integrable envelope $g=1$ and tends to $0$ off the null set $\\{1\\}$, so $\\mu(f_n)=1/(n+1)\\to0$. Right: $f_n=n\\1_{(0,1/n)}$ also tends to $0$, but its envelope $\\sup_nf_n\\approx1/x$ is not integrable, and $\\mu(f_n)=1$ for all $n$. The widget adds a mass escaping to infinity.",
+   "widget": "widgets/3.11.js"
+  },
+  "3.12": {
+   "short": "Measurability of a.e. limits",
+   "summary": "On a complete measure space a.e. limits of measurable functions are measurable; without completeness they need not be, although everywhere limits always are.",
+   "deps": [
+    {
+     "id": "3.11",
+     "why": "the measurability assumption on f in dominated convergence"
+    },
+    {
+     "id": "2.19",
+     "why": "convergence almost everywhere"
+    },
+    {
+     "id": "2.2",
+     "why": "liminf of measurable functions is measurable"
+    },
+    {
+     "id": "2.1",
+     "why": "measurable functions (f fails to be one in the example)"
+    }
+   ],
+   "parent": "3.11",
+   "index_terms": [
+    {
+     "term": "complete measure space",
+     "sort": "complete measure space"
+    },
+    {
+     "term": "measurability of almost-everywhere limits",
+     "sort": "measurability of almost-everywhere limits"
+    }
+   ],
+   "figure": "figs/new/3.12.svg",
+   "figure_caption": "On $E=\\{a,b,c\\}$ with $\\mathcal E=\\{\\varnothing,\\{a,b\\},\\{c\\},E\\}$ and $\\mu(\\{a,b\\})=0$, measurable functions are constant on the atom $\\{a,b\\}$. The functions $f_n\\equiv0$ converge a.e. to $f$ with $f(a)=1$, $f(b)=2$, $f(c)=0$, but $f^{-1}(\\{1\\})=\\{a\\}\\notin\\mathcal E$: the space is not complete.",
+   "widget": null
+  },
+  "3.13": {
+   "short": "DCT for Riemann integrals",
+   "summary": "A dominated convergence theorem holds for Riemann integrals only if the limit is assumed Riemann integrable: $\\1_{\\{q_1,\\dots,q_n\\}}\\uparrow\\1_{\\Q\\cap[0,1]}$ leaves the Riemann class.",
+   "deps": [
+    {
+     "id": "3.11",
+     "why": "the Lebesgue version, with no assumption on the limit"
+    },
+    {
+     "id": "1.25",
+     "why": "countable sets such as ℚ∩[0,1] are Lebesgue null"
+    },
+    {
+     "id": "3.1",
+     "why": "Lebesgue integral of 1_{ℚ∩[0,1]} is μ(ℚ∩[0,1]) = 0"
+    }
+   ],
+   "parent": "3.11",
+   "index_terms": [
+    {
+     "term": "dominated convergence for Riemann integrals",
+     "sort": "dominated convergence for Riemann integrals"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "3.14": {
+   "short": "Differentiation under ∫",
+   "summary": "If $t\\mapsto f(t,x)$ is differentiable with $|\\dot f(t,x)|\\le g(x)$, $g$ integrable, then $F(t)=\\int_E f(t,x)\\,\\mathrm d\\mu(x)$ is differentiable and $F'(t)=\\int_E\\dot f(t,x)\\,\\mathrm d\\mu(x)$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "3.11",
+     "why": "dominated convergence for difference quotients, bounded by 2g via the mean value theorem"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity: the difference quotient of F is the integral of difference quotients"
+    },
+    {
+     "id": "3.3",
+     "why": "integrable functions in the hypotheses"
+    },
+    {
+     "id": "2.2",
+     "why": "ḟ(t,·) is measurable as a pointwise limit of measurable quotients"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "differentiation under the integral sign",
+     "sort": "differentiation under the integral sign"
+    }
+   ],
+   "figure": "figs/new/3.14.svg",
+   "figure_caption": "$f(t,x)=e^{-tx}$ on $E=(0,\\infty)$, $t\\in U=(1,3)$. Left: the difference quotients at $t=1.5$ increase to $|\\dot f(1.5,x)|=xe^{-1.5x}$ and all lie under the integrable envelope $g(x)=xe^{-x}$. Right: hence the secant slopes of $F(t)=1/t$ converge to $F'(1.5)=-\\int_0^\\infty xe^{-1.5x}\\,\\mathrm dx=-4/9$.",
+   "widget": null
+  },
+  "3.15": {
+   "short": "Substitution",
+   "summary": "For $\\phi$ of class $C^1$ and strictly increasing, $\\int_{\\phi(a)}^{\\phi(b)}g(y)\\,\\mathrm dy=\\int_a^bg(\\phi(x))\\phi'(x)\\,\\mathrm dx$ for every Borel $g\\ge0$.",
+   "major": false,
+   "deps": [
+    {
+     "id": "2.4",
+     "why": "the monotone class theorem extends the identity from interval indicators"
+    },
+    {
+     "id": "3.4",
+     "why": "monotone convergence: closure condition and unbounded g"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity: the good bounded g form a vector space"
+    },
+    {
+     "id": "1.24",
+     "why": "dx, dy are Lebesgue measure: lengths of intervals"
+    },
+    {
+     "id": "1.22",
+     "why": "Borel-measurable g"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "substitution formula",
+     "sort": "substitution formula"
+    },
+    {
+     "term": "change of variables",
+     "sort": "change of variables"
+    },
+    {
+     "term": "fundamental theorem of calculus",
+     "sort": "fundamental theorem of calculus"
+    },
+    {
+     "term": "Lebesgue primitive",
+     "sort": "Lebesgue primitive"
+    },
+    {
+     "term": "Riemann integral",
+     "sort": "Riemann integral"
+    },
+    {
+     "term": "Riemann integrability criterion",
+     "sort": "Riemann integrability criterion"
+    },
+    {
+     "term": "Lebesgue differentiation theorem",
+     "sort": "Lebesgue differentiation theorem"
+    }
+   ],
+   "figure": "figs/new/3.15.svg",
+   "figure_caption": "For $\\phi(x)=x^2$ the interval $(a_i,b_i)=(1,1.5)$ is mapped onto $(\\phi(a_i),\\phi(b_i))=(1,2.25)$, of length $1.25=\\int_1^{1.5}\\phi'(x)\\,\\mathrm dx$. This is the formula for $g=\\1_{(\\phi(a_i),\\phi(b_i))}$, settled by the fundamental theorem of calculus; the monotone class theorem extends it to all Borel $g\\ge0$.",
+   "widget": null
+  },
+  "3.16": {
+   "short": "Densities of measures",
+   "summary": "A measurable $f\\ge0$ defines a measure $\\nu_f(A)=\\mu(f\\1_A)$, and integrals against it insert the weight: $\\int g\\,\\mathrm d\\nu_f=\\int gf\\,\\mathrm d\\mu$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.4",
+     "why": "ν_f is checked to be a measure"
+    },
+    {
+     "id": "3.4",
+     "why": "monotone convergence: f1_{∪_{n≤N}A_n} ↑ f1_{∪A_n}"
+    },
+    {
+     "id": "3.7",
+     "why": "finite additivity of the integral of nonnegative functions"
+    },
+    {
+     "id": "2.5",
+     "why": "lead paragraph: integrals against an image measure, ν(g) = μ(g∘f)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "change of measure",
+     "sort": "change of measure"
+    },
+    {
+     "term": "integral with respect to an image measure",
+     "sort": "image measure, integral with respect to"
+    }
+   ],
+   "figure": "figs/new/3.16.svg",
+   "figure_caption": "With density $f(x)=x$, the measure $\\nu_f(A)=\\mu(f\\1_A)$ is the area under $f$ above $A$. The two pieces of $A=(0.2,0.6]\\cup(1.2,1.6]$ have the same length $0.4$ but $\\nu_f$-masses $0.16$ and $0.56$. Countable additivity of $\\nu_f$ follows from monotone convergence.",
+   "widget": null
+  },
+  "3.17": {
+   "short": "Density / pdf",
+   "summary": "$\\nu_f$ has density $f$ with respect to $\\mu$; when $\\nu_f$ is a probability measure, $f$ is a probability density, the pdf of any random variable with law $\\nu_f$.",
+   "deps": [
+    {
+     "id": "3.16",
+     "why": "the measure ν_f defined by f"
+    },
+    {
+     "id": "1.32",
+     "why": "probability measure: ν_f(E) = ∫ f dμ = 1"
+    },
+    {
+     "id": "2.12",
+     "why": "distribution (law) of a random variable"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "density (of a measure)",
+     "sort": "density of a measure"
+    },
+    {
+     "term": "probability density",
+     "sort": "probability density"
+    },
+    {
+     "term": "probability density function (pdf)",
+     "sort": "probability density function"
+    }
+   ],
+   "figure": "figs/new/3.17.svg",
+   "figure_caption": "Densities with respect to two reference measures. Left: the standard normal pdf, a density w.r.t. Lebesgue measure: $\\P(-1<X\\le0.5)=\\int_{(-1,0.5]}f\\,\\mathrm d\\mu\\approx0.533$. Right: the Poisson(2) mass function, a density w.r.t. counting measure on $\\{0,1,2,\\dots\\}$: $\\P(X\\in\\{1,2\\})\\approx0.541$. Both have total mass $1$.",
+   "widget": null
+  },
+  "3.18": {
+   "short": "Product σ-algebra",
+   "summary": "$\\mathcal E_1\\otimes\\mathcal E_2$ is the σ-algebra generated by the measurable rectangles $A_1\\times A_2$; most of its sets are not rectangles.",
+   "deps": [
+    {
+     "id": "1.7",
+     "why": "σ-algebra generated by the rectangles"
+    },
+    {
+     "id": "1.16",
+     "why": "the measurable rectangles form a π-system"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "measurable rectangle",
+     "sort": "measurable rectangle"
+    },
+    {
+     "term": "product $\\sigma$-algebra",
+     "sort": "product sigma-algebra"
+    }
+   ],
+   "figure": "figs/new/3.18.svg",
+   "figure_caption": "Left: a measurable rectangle $A_1\\times A_2$ (with $A_1$, $A_2$ unions of two intervals it consists of four blocks). Right: the triangle $T=\\{x_2<x_1\\}$ is not a rectangle, but $T=\\bigcup_{q\\in\\Q}(q,1]\\times[0,q)$ is a countable union of rectangles, so $T\\in\\mathcal E_1\\otimes\\mathcal E_2$.",
+   "widget": null
+  },
+  "3.19": {
+   "short": "Borel sets of a product",
+   "summary": "For topological spaces with countable bases, the product of the Borel σ-algebras is the Borel σ-algebra of the product topology.",
+   "deps": [
+    {
+     "id": "3.18",
+     "why": "product of the two Borel σ-algebras"
+    },
+    {
+     "id": "1.22",
+     "why": "Borel σ-algebra of a topological space"
+    }
+   ],
+   "parent": "3.18",
+   "index_terms": [
+    {
+     "term": "Borel $\\sigma$-algebra of a product space",
+     "sort": "Borel sigma-algebra of a product space"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "3.20": {
+   "short": "Measurability of sections",
+   "summary": "Each section $x_2\\mapsto f(x_1,x_2)$ of an $\\mathcal E_1\\otimes\\mathcal E_2$-measurable function is $\\mathcal E_2$-measurable, and symmetrically in the other coordinate.",
+   "major": false,
+   "deps": [
+    {
+     "id": "3.18",
+     "why": "product σ-algebra generated by the π-system of rectangles"
+    },
+    {
+     "id": "2.4",
+     "why": "monotone class theorem, starting from indicators of rectangles"
+    },
+    {
+     "id": "2.2",
+     "why": "pointwise limits of measurable functions are measurable"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "section of a function",
+     "sort": "section of a function"
+    },
+    {
+     "term": "measurability of sections",
+     "sort": "measurability of sections"
+    }
+   ],
+   "figure": "figs/new/3.20.svg",
+   "figure_caption": "Cutting the annulus $A$ along the vertical line through $x_1$ leaves the section $A_{x_1}=\\{x_2:(x_1,x_2)\\in A\\}$, here two intervals, so $x_2\\mapsto\\1_A(x_1,x_2)=\\1_{A_{x_1}}(x_2)$ is $\\mathcal E_2$-measurable. The lemma proves this for every product-measurable $f$ with the monotone class theorem, starting from rectangles.",
+   "widget": null
+  },
+  "3.21": {
+   "short": "Section integrals",
+   "summary": "For $f$ bounded or nonnegative and $\\mu_2$ finite, the section integral $x_1\\mapsto\\int_{E_2}f(x_1,x_2)\\,\\mathrm d\\mu_2(x_2)$ is $\\mathcal E_1$-measurable.",
+   "major": false,
+   "deps": [
+    {
+     "id": "3.20",
+     "why": "sections are measurable, so the section integrals exist"
+    },
+    {
+     "id": "2.4",
+     "why": "monotone class theorem over bounded measurable f"
+    },
+    {
+     "id": "3.4",
+     "why": "monotone convergence: closure condition and f∧n ↑ f"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity makes the good functions a vector space"
+    },
+    {
+     "id": "1.20",
+     "why": "μ₂ finite: bounded sections are integrable"
+    },
+    {
+     "id": "3.18",
+     "why": "product σ-algebra"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "section integral",
+     "sort": "section integral"
+    }
+   ],
+   "figure": "figs/new/3.21.svg",
+   "figure_caption": "For $f=\\1_A$ ($A$ an annulus) the section integral $f_1(x_1)=\\mu_2(A_{x_1})$ is the length of the vertical section through $x_1$ (orange bars, transferred to the graph below). The lemma guarantees that such section integrals are $\\mathcal E_1$-measurable functions of $x_1$, so they can be integrated again.",
+   "widget": null
+  },
+  "3.22": {
+   "short": "Infinite section integrals",
+   "summary": "For nonnegative $f$ the section integral $f_1$ may be infinite, and the set $\\{f_1=\\infty\\}$ belongs to $\\mathcal E_1$.",
+   "deps": [
+    {
+     "id": "3.21",
+     "why": "f₁ is ℰ₁-measurable"
+    },
+    {
+     "id": "2.1",
+     "why": "preimage of {∞} under a measurable map"
+    }
+   ],
+   "parent": "3.21",
+   "index_terms": [],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "3.23": {
+   "short": "Product measure theorem",
+   "summary": "For finite measures there is exactly one measure on $\\mathcal E_1\\otimes\\mathcal E_2$ with $\\mu(A_1\\times A_2)=\\mu_1(A_1)\\mu_2(A_2)$; it is built as an iterated integral.",
+   "major": true,
+   "deps": [
+    {
+     "id": "1.19",
+     "why": "uniqueness of finite measures agreeing on a generating π-system"
+    },
+    {
+     "id": "3.18",
+     "why": "rectangles: a π-system generating ℰ₁⊗ℰ₂"
+    },
+    {
+     "id": "3.20",
+     "why": "sections of 1_A are measurable"
+    },
+    {
+     "id": "3.21",
+     "why": "x₁ ↦ μ₂(A_{x₁}) is measurable, so the iterated integral is defined"
+    },
+    {
+     "id": "3.4",
+     "why": "monotone convergence, inner then outer, for countable additivity"
+    },
+    {
+     "id": "3.7",
+     "why": "linearity gives finite additivity"
+    },
+    {
+     "id": "1.4",
+     "why": "the iterated integral is checked to be a measure"
+    },
+    {
+     "id": "1.20",
+     "why": "μ₁, μ₂ are finite"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "product measure, existence and uniqueness",
+     "sort": "product measure, existence and uniqueness"
+    },
+    {
+     "term": "iterated integral",
+     "sort": "iterated integral"
+    }
+   ],
+   "figure": "figs/new/3.23.svg",
+   "figure_caption": "The product measure is built as an iterated integral, $\\mu(A)=\\int\\mu_2(A_{x_1})\\,\\mu_1(\\mathrm dx_1)$. For a rectangle each section is $A_2$ or $\\varnothing$, so the section function is $\\mu_2(A_2)\\1_{A_1}$ and $\\mu(A_1\\times A_2)=0.4\\times0.5=\\mu_1(A_1)\\mu_2(A_2)$. Uniqueness: rectangles form a π-system generating $\\mathcal E_1\\otimes\\mathcal E_2$.",
+   "widget": null
+  },
+  "3.24": {
+   "short": "Product measure μ₁⊗μ₂",
+   "summary": "The unique measure of the product measure theorem is written $\\mu_1\\otimes\\mu_2$ and called the product measure.",
+   "deps": [
+    {
+     "id": "3.23",
+     "why": "existence and uniqueness of the product measure"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "product measure",
+     "sort": "product measure"
+    }
+   ],
+   "figure": "figs/new/3.24.svg",
+   "figure_caption": "For Lebesgue measure $\\mu$ on $[0,1]$, $\\mu\\otimes\\mu$ is area: the rectangle has measure $0.5\\times0.3=0.15$. The diagonal $\\Delta$ is not a rectangle, but each vertical section of it is a single point, a null set, so $(\\mu\\otimes\\mu)(\\Delta)=0$.",
+   "widget": null
+  },
+  "3.25": {
+   "short": "Symmetry of μ₁⊗μ₂",
+   "summary": "The construction is symmetric: $(\\mu_2\\otimes\\mu_1)(\\bar f)=(\\mu_1\\otimes\\mu_2)(f)$ for $f\\ge0$ and $\\bar f(x_2,x_1)=f(x_1,x_2)$; it also extends to σ-finite measures.",
+   "deps": [
+    {
+     "id": "3.24",
+     "why": "the product measures μ₁⊗μ₂ and μ₂⊗μ₁"
+    },
+    {
+     "id": "1.19",
+     "why": "both agree on rectangles, hence everywhere"
+    },
+    {
+     "id": "3.4",
+     "why": "from indicators to nonnegative f by simple approximation"
+    },
+    {
+     "id": "1.20",
+     "why": "σ-finite measures"
+    }
+   ],
+   "parent": "3.24",
+   "index_terms": [
+    {
+     "term": "symmetry of the product measure",
+     "sort": "symmetry of the product measure"
+    }
+   ],
+   "figure": null,
+   "figure_caption": null,
+   "widget": null
+  },
+  "3.26": {
+   "short": "Fubini–Tonelli",
+   "summary": "On a product of finite measure spaces, integrals are iterated integrals in either order: always for $f\\ge0$ (Tonelli), and for integrable $f$ (Fubini), with sections integrable a.e.",
+   "major": true,
+   "deps": [
+    {
+     "id": "3.24",
+     "why": "the product measure μ₁⊗μ₂"
+    },
+    {
+     "id": "3.23",
+     "why": "built as an iterated integral; uniqueness on rectangles"
+    },
+    {
+     "id": "3.21",
+     "why": "measurability of the section integrals h, u, v"
+    },
+    {
+     "id": "3.22",
+     "why": "A₁ = {h < ∞} is measurable"
+    },
+    {
+     "id": "3.4",
+     "why": "monotone convergence from simple to nonnegative f"
+    },
+    {
+     "id": "2.4",
+     "why": "dyadic simple approximations f_n ↑ f"
+    },
+    {
+     "id": "3.7",
+     "why": "linearity: from indicators to simple functions"
+    },
+    {
+     "id": "3.3",
+     "why": "f = f⁺ − f⁻ for integrable f"
+    },
+    {
+     "id": "3.8",
+     "why": "linearity and null sets: μ₁(u) − μ₁(v) = μ₁(f₁)"
+    },
+    {
+     "id": "1.20",
+     "why": "finite measure spaces"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "Fubini–Tonelli theorem",
+     "sort": "Fubini-Tonelli theorem"
+    },
+    {
+     "term": "Tonelli's theorem",
+     "sort": "Tonelli theorem"
+    },
+    {
+     "term": "Fubini's theorem",
+     "sort": "Fubini theorem"
+    },
+    {
+     "term": "order of integration, interchange",
+     "sort": "order of integration"
+    }
+   ],
+   "figure": "figs/new/3.26.svg",
+   "figure_caption": "Left: for $f=\\1_T$, $T=\\{x_2\\le x_1\\}\\subset[0,1]^2$, integrating vertical slices first gives $\\int_0^1x_1\\,\\mathrm dx_1=\\frac12$, horizontal slices first $\\int_0^1(1-x_2)\\,\\mathrm dx_2=\\frac12$. Right: integrability matters: for $a_{ii}=1$, $a_{i,i+1}=-1$ on $\\N\\times\\N$ with counting measure ($\\sum|a_{ij}|=\\infty$), every row sums to $0$ but the column sums add up to $1$.",
+   "widget": null
+  },
+  "3.27": {
+   "short": "Fubini: σ-finite, n factors",
+   "summary": "Fubini–Tonelli extends to σ-finite (not arbitrary) measures; iterating gives $n$-fold product measures, e.g. Lebesgue measure on $\\R^n$ as $\\mu^{\\otimes n}$, with $n$-fold iterated integrals.",
+   "deps": [
+    {
+     "id": "3.26",
+     "why": "the theorem being extended"
+    },
+    {
+     "id": "1.20",
+     "why": "σ-finite measures"
+    },
+    {
+     "id": "1.18",
+     "why": "Dynkin π-system argument for associativity of ⊗"
+    },
+    {
+     "id": "3.18",
+     "why": "product σ-algebras"
+    },
+    {
+     "id": "3.24",
+     "why": "product measures"
+    },
+    {
+     "id": "1.24",
+     "why": "Lebesgue measure on ℝ"
+    },
+    {
+     "id": "1.28",
+     "why": "Lebesgue measure on ℝⁿ"
+    },
+    {
+     "id": "3.19",
+     "why": "Borel σ-algebra of ℝⁿ is the product of Borel σ-algebras"
+    }
+   ],
+   "parent": "3.26",
+   "index_terms": [
+    {
+     "term": "$n$-dimensional Lebesgue measure",
+     "sort": "n-dimensional Lebesgue measure"
+    },
+    {
+     "term": "product of finitely many measures",
+     "sort": "product of finitely many measures"
+    },
+    {
+     "term": "associativity of product $\\sigma$-algebras",
+     "sort": "associativity of product sigma-algebras"
+    }
+   ],
+   "figure": "figs/new/3.27.svg",
+   "figure_caption": "Item (2): σ-finiteness matters. On $[0,1]^2$ with Lebesgue measure $\\lambda$ in $x_1$ and counting measure $N$ in $x_2$, the diagonal $\\Delta$ has one-point sections: integrating in $x_2$ first gives $\\int N(\\{x_1\\})\\,\\lambda(\\mathrm dx_1)=1$, integrating in $x_1$ first gives $\\sum_{x_2}\\lambda(\\{x_2\\})=0$.",
+   "widget": null
+  },
+  "3.28": {
+   "short": "Independence = product law",
+   "summary": "$X_1,\\dots,X_n$ are independent iff their joint law is the product $\\mu_{X_1}\\otimes\\cdots\\otimes\\mu_{X_n}$, iff $\\E\\prod_i f_i(X_i)=\\prod_i\\E f_i(X_i)$ for bounded measurable $f_i$.",
+   "major": true,
+   "deps": [
+    {
+     "id": "2.13",
+     "why": "independent random variables"
+    },
+    {
+     "id": "2.12",
+     "why": "laws μ_X, μ_{X_i}, and E g(X) = ∫ g dμ_X"
+    },
+    {
+     "id": "2.1",
+     "why": "X is measurable: test it on the generating rectangles"
+    },
+    {
+     "id": "3.18",
+     "why": "product σ-algebra generated by rectangles"
+    },
+    {
+     "id": "3.24",
+     "why": "product measure of the marginal laws"
+    },
+    {
+     "id": "3.27",
+     "why": "n-fold products and iterated integrals"
+    },
+    {
+     "id": "1.19",
+     "why": "uniqueness of finite measures on the π-system of rectangles"
+    },
+    {
+     "id": "3.26",
+     "why": "Fubini for the product of bounded f_i(x_i)"
+    }
+   ],
+   "parent": null,
+   "index_terms": [
+    {
+     "term": "joint distribution",
+     "sort": "joint distribution"
+    },
+    {
+     "term": "independence and product measures",
+     "sort": "independence and product measures"
+    },
+    {
+     "term": "product probability space",
+     "sort": "product probability space"
+    },
+    {
+     "term": "cylinder set",
+     "sort": "cylinder set"
+    },
+    {
+     "term": "infinite product measure",
+     "sort": "infinite product measure"
+    },
+    {
+     "term": "Kolmogorov's extension theorem",
+     "sort": "Kolmogorov extension theorem"
+    },
+    {
+     "term": "coordinate projections",
+     "sort": "coordinate projections"
+    }
+   ],
+   "figure": "figs/new/3.28.svg",
+   "figure_caption": "Two joint laws of $(X,Y)$ with the same marginals $\\mu_X=(0.2,0.5,0.3)$ and $\\mu_Y=(0.6,0.4)$. Left: the product $\\mu_X\\otimes\\mu_Y$, each cell being column total times row total, so $X$ and $Y$ are independent. Right: not a product measure ($\\P(X=0,Y=1)=0\\ne0.08$), so $X$ and $Y$ are dependent.",
+   "widget": null
+  }
+ },
+ "prose": {
+  "p25": "after:3.1",
+  "p26": "after:3.2",
+  "p27": "after:3.3",
+  "p28": "after:3.4",
+  "p30": "after:3.7"
+ },
+ "figures": {
+  "F10": "3.4"
+ },
+ "issues": [
+  "Corollary 3.5 (term-by-term integration) has no proof, and its natural proof needs additivity of the integral for nonnegative measurable (not just simple) functions, which is only proved in Proposition 3.7. Recorded as a forward dependency 3.5 -> 3.7; consider moving 3.5 after 3.7 or adding the two-line proof (monotone convergence on the partial sums + 3.7(1)).",
+  "Proof of Proposition 3.28, (1)=>(2): '\\P(X_i\\in A_i\\text{ for all }k)' should read 'for all i'.",
+  "Proposition 3.28: the statement that X=(X_1,...,X_n) is (E,\\mathcal E)-measurable is not proved (it follows from X^{-1}(\\prod A_i)=\\bigcap X_i^{-1}(A_i) and the generator criterion after Definition 2.1). In (2)=>(3) the first equality E[\\prod f_i(X_i)]=\\int\\prod f_i\\,d\\mu_X is the image-measure (transfer) formula, not Fubini, and the n-fold Fubini step relies on Remark 3.27(3).",
+  "The transfer formula \\nu(g)=\\mu(g\\circ f), E g(X)=\\int g\\,d\\mu_X (prose p37, 'example-sheet exercise') and the fundamental theorem of calculus for the Lebesgue integral (prose p36, used in the proof of 3.15) are used later but are not numbered, so no graph edge can point to them. p37 stays as the lead of 3.16 (deps cite 2.5 there and 2.12 in 3.28); p36 stays as the lead of 3.15. Numbering them would make the graph more faithful.",
+  "Figure F10 illustrates the proof of the monotone convergence theorem but defaulted to Corollary 3.5 through prose p28: reassigned F10 -> 3.4 and p28 -> after:3.4.",
+  "Prose blocks p25 (properties of the simple-function integral), p26 (monotonicity + Riemann/Lebesgue 'horizontal scraps'), p27 (extended signed integral) and p30 (the 1_Q example for 3.7(3)) comment on the preceding item: moved to after:3.1, after:3.2, after:3.3, after:3.7.",
+  "Prose blocks p33 and p34 (around Remark 3.13) are empty: leftovers of the commented-out example in the source.",
+  "Remark 3.22 sits between Lemma 3.21 and its proof in the source; the proof is correctly attached to 3.21.",
+  "Proof of the MCT (3.4): the step mu(g_n) <= mu(f_n) tacitly uses that Definition 3.2 agrees with Definition 3.1 on simple functions (monotonicity of the simple integral). Harmless, but worth one sentence.",
+  "Remark 3.6(2) (a.e. hypotheses suffice) needs that integrals ignore null sets, i.e. Proposition 3.7(3), proved just after (forward dependency). Remark 3.9's pi-system test needs that A -> mu(f^{+/-}1_A) are finite measures (Proposition 3.16, later) plus the uniqueness theorem 1.19 (forward dependency recorded).",
+  "Lemma 3.20 is stated for real-valued f, but 3.21 and 3.23 apply it to [0,infinity]-valued functions (sections of nonnegative f); the extension by truncation is immediate but unstated.",
+  "Proof of Fubini (3.26(2)): 'Also |f_1| <= h on A_1, so f_1 is integrable' comes before measurability of f_1 = (u - v)1_{A_1} is available (u, v are introduced just afterwards; A_1 is measurable by Remark 3.22).",
+  "Proof of 3.15 (substitution): the pi-system for the monotone class theorem should be the open subintervals (phi(a_i),phi(b_i)) together with the whole interval, and the passage from bounded to unbounded g (g wedge n increasing to g, monotone convergence) is implicit in 'approximation by simple functions'.",
+  "Conversion: the heading of Section 3.4 still contains '\\protect\\footnotemark{}' (Fubini footnote) in ch3.md/catalog.md."
+ ]
+}

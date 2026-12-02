@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 416" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="700" height="416">
+<rect x="0" y="0" width="700" height="416" fill="#ffffff"/>
+<text x="350" y="28" font-size="17" text-anchor="middle" fill="#1d1d1f"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℬ</tspan>(<tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℝ</tspan>) = <tspan font-style="italic">σ</tspan>(open sets) goes far beyond the open sets:</text>
+<text x="18" y="81" font-size="15" fill="#7b2d8e">an open interval</text>
+<line x1="172" y1="76" x2="420" y2="76" stroke="#6b6b6b" stroke-width="1"/>
+<text x="442" y="81" font-size="15" fill="#1d1d1f">(0,1): open</text>
+<text x="18" y="141" font-size="15" fill="#7b2d8e">a closed interval</text>
+<line x1="172" y1="136" x2="420" y2="136" stroke="#6b6b6b" stroke-width="1"/>
+<text x="442" y="141" font-size="15" fill="#1d1d1f">[0,1] = ((−∞,0) <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∪</tspan> (1,∞))<tspan dy="-6.0" font-size="10.8" font-style="italic">c</tspan></text>
+<text x="18" y="201" font-size="15" fill="#7b2d8e">a point</text>
+<line x1="172" y1="196" x2="420" y2="196" stroke="#6b6b6b" stroke-width="1"/>
+<text x="442" y="201" font-size="15" fill="#1d1d1f">{<tspan font-style="italic">x</tspan>} = <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⋂</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1"> (</tspan><tspan font-style="italic">x</tspan> − 1/<tspan font-style="italic">n</tspan>, <tspan font-style="italic">x</tspan> + 1/<tspan font-style="italic">n</tspan>)</text>
+<text x="18" y="261" font-size="15" fill="#7b2d8e">the rationals</text>
+<line x1="172" y1="256" x2="420" y2="256" stroke="#6b6b6b" stroke-width="1"/>
+<text x="442" y="261" font-size="15" fill="#1d1d1f"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℚ</tspan> = <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⋃</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">q</tspan><tspan font-size="10.8"> </tspan><tspan font-size="10.8" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan><tspan font-size="10.8"> </tspan><tspan font-size="10.8" font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℚ</tspan><tspan dy="-4.1"> {</tspan><tspan font-style="italic">q</tspan>}: countable union</text>
+<text x="18" y="321" font-size="15" fill="#7b2d8e">the irrationals</text>
+<line x1="172" y1="316" x2="420" y2="316" stroke="#6b6b6b" stroke-width="1"/>
+<text x="442" y="321" font-size="15" fill="#1d1d1f"><tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℝ</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∖</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">ℚ</tspan>: a complement</text>
+<text x="18" y="381" font-size="15" fill="#7b2d8e">the Cantor set</text>
+<line x1="172" y1="376" x2="420" y2="376" stroke="#6b6b6b" stroke-width="1"/>
+<text x="442" y="381" font-size="15" fill="#1d1d1f">closed: <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⋂</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1"> </tspan><tspan font-style="italic">C</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1">, </tspan><tspan font-style="italic">C</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1"> = 2</tspan><tspan dy="-6.0" font-size="10.8" font-style="italic">n</tspan><tspan dy="6.0"> intervals</tspan></text>
+<line x1="196" y1="72" x2="196" y2="80" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="196" y1="132" x2="196" y2="140" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="196" y1="192" x2="196" y2="200" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="196" y1="252" x2="196" y2="260" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="196" y1="312" x2="196" y2="320" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="196" y1="372" x2="196" y2="380" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="396" y1="72" x2="396" y2="80" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="396" y1="132" x2="396" y2="140" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="396" y1="192" x2="396" y2="200" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="396" y1="252" x2="396" y2="260" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="396" y1="312" x2="396" y2="320" stroke="#6b6b6b" stroke-width="1"/>
+<line x1="396" y1="372" x2="396" y2="380" stroke="#6b6b6b" stroke-width="1"/>
+<text x="196" y="98" font-size="12" text-anchor="middle" fill="#6b6b6b">0</text>
+<text x="396" y="98" font-size="12" text-anchor="middle" fill="#6b6b6b">1</text>
+<line x1="196" y1="76" x2="396" y2="76" stroke="#1f4fbf" stroke-width="4"/>
+<circle cx="196" cy="76" r="4.5" fill="#ffffff" stroke="#1f4fbf" stroke-width="1.6"/>
+<circle cx="396" cy="76" r="4.5" fill="#ffffff" stroke="#1f4fbf" stroke-width="1.6"/>
+<line x1="196" y1="136" x2="396" y2="136" stroke="#1f4fbf" stroke-width="4"/>
+<circle cx="196" cy="136" r="4.5" fill="#1f4fbf"/>
+<circle cx="396" cy="136" r="4.5" fill="#1f4fbf"/>
+<line x1="250.55" y1="184" x2="341.45" y2="184" stroke="#1f4fbf" stroke-width="1.5" stroke-opacity="0.4"/>
+<line x1="267.43" y1="190" x2="324.57" y2="190" stroke="#1f4fbf" stroke-width="1.5" stroke-opacity="0.55"/>
+<line x1="279.33" y1="196" x2="312.67" y2="196" stroke="#1f4fbf" stroke-width="1.5" stroke-opacity="0.7"/>
+<line x1="287.67" y1="202" x2="304.33" y2="202" stroke="#1f4fbf" stroke-width="1.5" stroke-opacity="0.85"/>
+<circle cx="296" cy="206" r="4" fill="#1f4fbf"/>
+<line x1="196" y1="247" x2="196" y2="265" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="212.67" y1="253.4" x2="212.67" y2="258.6" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="214.18" y1="253.29" x2="214.18" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="216" y1="253.15" x2="216" y2="258.85" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="218.22" y1="253" x2="218.22" y2="259" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="221" y1="252.82" x2="221" y2="259.18" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="224.57" y1="252.6" x2="224.57" y2="259.4" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="229.33" y1="252.33" x2="229.33" y2="259.67" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="232.36" y1="253.29" x2="232.36" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="236" y1="251.98" x2="236" y2="260.02" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="240.44" y1="253" x2="240.44" y2="259" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="246" y1="251.5" x2="246" y2="260.5" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="250.55" y1="253.29" x2="250.55" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="253.14" y1="252.6" x2="253.14" y2="259.4" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="256" y1="253.15" x2="256" y2="258.85" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="262.67" y1="250.8" x2="262.67" y2="261.2" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="268.73" y1="253.29" x2="268.73" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="271" y1="252.82" x2="271" y2="259.18" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="276" y1="251.98" x2="276" y2="260.02" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="279.33" y1="253.4" x2="279.33" y2="258.6" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="281.71" y1="252.6" x2="281.71" y2="259.4" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="284.89" y1="253" x2="284.89" y2="259" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="286.91" y1="253.29" x2="286.91" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="296" y1="249.64" x2="296" y2="262.36" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="305.09" y1="253.29" x2="305.09" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="307.11" y1="253" x2="307.11" y2="259" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="310.29" y1="252.6" x2="310.29" y2="259.4" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="312.67" y1="253.4" x2="312.67" y2="258.6" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="316" y1="251.98" x2="316" y2="260.02" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="321" y1="252.82" x2="321" y2="259.18" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="323.27" y1="253.29" x2="323.27" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="329.33" y1="250.8" x2="329.33" y2="261.2" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="336" y1="253.15" x2="336" y2="258.85" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="338.86" y1="252.6" x2="338.86" y2="259.4" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="341.45" y1="253.29" x2="341.45" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="346" y1="251.5" x2="346" y2="260.5" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="351.56" y1="253" x2="351.56" y2="259" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="356" y1="251.98" x2="356" y2="260.02" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="359.64" y1="253.29" x2="359.64" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="362.67" y1="252.33" x2="362.67" y2="259.67" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="367.43" y1="252.6" x2="367.43" y2="259.4" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="371" y1="252.82" x2="371" y2="259.18" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="373.78" y1="253" x2="373.78" y2="259" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="376" y1="253.15" x2="376" y2="258.85" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="377.82" y1="253.29" x2="377.82" y2="258.71" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="379.33" y1="253.4" x2="379.33" y2="258.6" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="396" y1="247" x2="396" y2="265" stroke="#1f4fbf" stroke-width="1.3"/>
+<line x1="196" y1="316" x2="396" y2="316" stroke="#1f4fbf" stroke-width="4"/>
+<line x1="196" y1="313" x2="196" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="212.67" y1="313" x2="212.67" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="214.18" y1="313" x2="214.18" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="216" y1="313" x2="216" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="218.22" y1="313" x2="218.22" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="221" y1="313" x2="221" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="224.57" y1="313" x2="224.57" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="229.33" y1="313" x2="229.33" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="232.36" y1="313" x2="232.36" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="236" y1="313" x2="236" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="240.44" y1="313" x2="240.44" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="246" y1="313" x2="246" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="250.55" y1="313" x2="250.55" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="253.14" y1="313" x2="253.14" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="256" y1="313" x2="256" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="262.67" y1="313" x2="262.67" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="268.73" y1="313" x2="268.73" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="271" y1="313" x2="271" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="276" y1="313" x2="276" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="279.33" y1="313" x2="279.33" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="281.71" y1="313" x2="281.71" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="284.89" y1="313" x2="284.89" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="286.91" y1="313" x2="286.91" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="296" y1="313" x2="296" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="305.09" y1="313" x2="305.09" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="307.11" y1="313" x2="307.11" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="310.29" y1="313" x2="310.29" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="312.67" y1="313" x2="312.67" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="316" y1="313" x2="316" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="321" y1="313" x2="321" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="323.27" y1="313" x2="323.27" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="329.33" y1="313" x2="329.33" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="336" y1="313" x2="336" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="338.86" y1="313" x2="338.86" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="341.45" y1="313" x2="341.45" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="346" y1="313" x2="346" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="351.56" y1="313" x2="351.56" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="356" y1="313" x2="356" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="359.64" y1="313" x2="359.64" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="362.67" y1="313" x2="362.67" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="367.43" y1="313" x2="367.43" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="371" y1="313" x2="371" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="373.78" y1="313" x2="373.78" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="376" y1="313" x2="376" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="377.82" y1="313" x2="377.82" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="379.33" y1="313" x2="379.33" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="396" y1="313" x2="396" y2="319" stroke="#ffffff" stroke-width="1.4"/>
+<rect x="196" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="197.65" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="200.94" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="202.58" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="210.81" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="212.46" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="215.75" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="217.4" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="240.44" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="242.09" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="245.38" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="247.03" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="255.26" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="256.91" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="260.2" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="261.84" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="329.33" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="330.98" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="334.27" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="335.92" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="344.15" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="345.79" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="349.09" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="350.73" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="373.78" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="375.42" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="378.72" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="380.36" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="388.59" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="390.24" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="393.53" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+<rect x="395.18" y="371" width="0.82" height="10" fill="#1f4fbf"/>
+</svg>

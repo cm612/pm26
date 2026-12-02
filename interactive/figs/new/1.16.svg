@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" font-family="'Latin Modern Roman','CMU Serif','STIX Two Text','Cambria','Times New Roman',serif" width="700" height="320">
+<rect x="0" y="0" width="700" height="320" fill="#ffffff"/>
+<line x1="262" y1="20" x2="262" y2="270" stroke="#e9e9ee" stroke-width="1.2"/>
+<text x="131" y="32" font-size="16" text-anchor="middle" fill="#7b2d8e"><tspan font-style="italic">π</tspan>-system: closed under <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∩</tspan></text>
+<text x="481" y="32" font-size="16" text-anchor="middle" fill="#7b2d8e"><tspan font-style="italic">d</tspan>-system: three closure rules</text>
+<rect x="43" y="74" width="117" height="12" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.4"/>
+<circle cx="43" cy="80" r="4" fill="#ffffff" stroke="#1f4fbf" stroke-width="1.6"/>
+<circle cx="160" cy="80" r="4" fill="#1f4fbf" stroke="#1f4fbf"/>
+<text x="170" y="85" font-size="15" fill="#1f4fbf">(<tspan font-style="italic">a</tspan>,<tspan font-style="italic">b</tspan>]</text>
+<rect x="108" y="114" width="117" height="12" fill="#fbe5cf" stroke="#c4610f" stroke-width="1.4"/>
+<circle cx="108" cy="120" r="4" fill="#ffffff" stroke="#c4610f" stroke-width="1.6"/>
+<circle cx="225" cy="120" r="4" fill="#c4610f" stroke="#c4610f"/>
+<text x="235" y="125" font-size="15" fill="#c4610f">(<tspan font-style="italic">c</tspan>,<tspan font-style="italic">d</tspan>]</text>
+<rect x="108" y="162" width="52" height="12" fill="#eddcf2" stroke="#7b2d8e" stroke-width="1.4"/>
+<circle cx="108" cy="168" r="4" fill="#ffffff" stroke="#7b2d8e" stroke-width="1.6"/>
+<circle cx="160" cy="168" r="4" fill="#7b2d8e" stroke="#7b2d8e"/>
+<text x="170" y="173" font-size="15" fill="#7b2d8e"></text>
+<line x1="108" y1="64" x2="108" y2="186" stroke="#6b6b6b" stroke-width="0.9" stroke-dasharray="3 3"/>
+<line x1="160" y1="64" x2="160" y2="186" stroke="#6b6b6b" stroke-width="0.9" stroke-dasharray="3 3"/>
+<text x="134" y="204" font-size="15" text-anchor="middle" fill="#7b2d8e">(<tspan font-style="italic">a</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∨</tspan> <tspan font-style="italic">c</tspan>, <tspan font-style="italic">b</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∧</tspan> <tspan font-style="italic">d</tspan>]</text>
+<text x="131" y="236" font-size="14" text-anchor="middle" fill="#6b6b6b">intervals (<tspan font-style="italic">a</tspan>,<tspan font-style="italic">b</tspan>] together with <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∅</tspan></text>
+<text x="131" y="256" font-size="14" text-anchor="middle" fill="#6b6b6b">(also: half-lines (−∞, <tspan font-style="italic">x</tspan>])</text>
+<rect x="280" y="66" width="100" height="120" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.6"/>
+<text x="330" y="132" font-size="20" text-anchor="middle" fill="#1f4fbf"><tspan font-style="italic">E</tspan></text>
+<text x="330" y="214" font-size="15" text-anchor="middle" fill="#1d1d1f"><tspan font-style="italic">E</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">𝒟</tspan></text>
+<ellipse cx="470" cy="126" rx="58" ry="60" fill="#dcefdc" stroke="#2e7d32" stroke-width="1.6"/>
+<ellipse cx="478" cy="132" rx="28" ry="30" fill="#ffffff" stroke="#c4610f" stroke-width="1.6"/>
+<text x="478" y="138" font-size="16" text-anchor="middle" fill="#c4610f"><tspan font-style="italic">A</tspan></text>
+<text x="434" y="92" font-size="16" text-anchor="middle" fill="#2e7d32"><tspan font-style="italic">B</tspan></text>
+<text x="470" y="214" font-size="15" text-anchor="middle" fill="#1d1d1f"><tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⊆</tspan> <tspan font-style="italic">B</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⇒</tspan> <tspan font-style="italic">B</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∖</tspan> <tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">𝒟</tspan></text>
+<ellipse cx="620" cy="126" rx="56" ry="60" fill="#dde6fb" stroke="#1f4fbf" stroke-width="1.6" stroke-dasharray="5 3"/>
+<ellipse cx="616" cy="128" rx="42" ry="46" fill="none" stroke="#1f4fbf" stroke-width="1.4"/>
+<ellipse cx="612" cy="130" rx="30" ry="33" fill="none" stroke="#1f4fbf" stroke-width="1.2"/>
+<ellipse cx="608" cy="132" rx="19" ry="21" fill="none" stroke="#1f4fbf" stroke-width="1"/>
+<text x="604" y="134" font-size="13" text-anchor="middle" fill="#1f4fbf"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">1</tspan></text>
+<text x="616" y="103" font-size="13" text-anchor="middle" fill="#1f4fbf"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">2</tspan></text>
+<text x="638" y="86" font-size="13" text-anchor="middle" fill="#1f4fbf"><tspan font-style="italic">A</tspan><tspan dy="3.5" font-size="9.4">3</tspan></text>
+<text x="664" y="74" font-size="16" text-anchor="middle" fill="#1f4fbf"><tspan font-style="italic">A</tspan></text>
+<text x="620" y="214" font-size="15" text-anchor="middle" fill="#1d1d1f"><tspan font-style="italic">A</tspan><tspan dy="4.1" font-size="10.8" font-style="italic">n</tspan><tspan dy="-4.1"> ↑ </tspan><tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⇒</tspan> <tspan font-style="italic">A</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∈</tspan> <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">𝒟</tspan></text>
+<text x="481" y="248" font-size="14" text-anchor="middle" fill="#6b6b6b">no closure under <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">∩</tspan> is demanded</text>
+<rect x="150" y="276" width="400" height="32" rx="8" fill="#eddcf2" stroke="#7b2d8e" stroke-width="1.2"/>
+<text x="350" y="298" font-size="16" text-anchor="middle" fill="#7b2d8e">both a <tspan font-style="italic">π</tspan>-system and a <tspan font-style="italic">d</tspan>-system  <tspan font-family="'Latin Modern Math','STIX Two Math','Cambria Math','DejaVu Math TeX Gyre',serif">⇔</tspan>  a <tspan font-style="italic">σ</tspan>-algebra</text>
+</svg>
