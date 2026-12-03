@@ -628,12 +628,13 @@
     const cites = X.citations || {};
     $('#peopleList').innerHTML = P.slice().sort((a, b) => (a.birth || 0) - (b.birth || 0)).map(p => `
       <div class="person" id="person-${esc(p.id)}">
-        ${monogram(p)}
+        ${portrait(p)}
         <div><h4><a href="${esc(p.wikipedia)}" target="_blank" rel="noopener">${esc(p.name)}</a></h4>
         <div class="meta">${esc(years(p))}${p.born_in ? ' · b. ' + esc(p.born_in) : ''}${p.worked_in && p.worked_in !== p.born_in ? ' · work: ' + esc(p.worked_in) : ''}</div>
         <div class="kf">${esc(p.known_for || '')}</div>
         <div class="chips">${(cites[p.id] || []).slice(0, 8).map(id => chip(id)).join('')}</div></div>
       </div>`).join('');
+    wirePortraitFallbacks($('#peopleList'));
     $('#peopleZoomIn').onclick = () => { state.peopleScale = Math.min(3, state.peopleScale * 1.25); LS.set('peopleScale', state.peopleScale); drawTimeline(); };
     $('#peopleZoomOut').onclick = () => { state.peopleScale = Math.max(0.5, state.peopleScale / 1.25); LS.set('peopleScale', state.peopleScale); drawTimeline(); };
     $('#peopleFilter').oninput = e => {
@@ -643,12 +644,23 @@
       if (first) first.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
     };
   }
-  // monogram: first and last initials, tinted by century (amber for the 17th century → blue for the 20th)
-  function initials(name) { const w = name.split(/\s+/).filter(x => /^\p{Lu}/u.test(x)); return w.length ? (w[0][0] + (w.length > 1 ? w[w.length - 1][0] : '')) : name.slice(0, 1); }
-  function monogram(p) {
-    const b = p.birth == null ? 1900 : p.birth;
-    const hue = b < 1000 ? 12 : Math.round(32 + 188 * Math.max(0, Math.min(1, (b - 1600) / 340)));
-    return `<div class="ph mono" style="--h:${hue}" aria-hidden="true">${esc(initials(p.name))}</div>`;
+  // Circular Wikipedia/Wikimedia portraits.  If a page has no portrait (or an image fails),
+  // keep the round card but show a neutral silhouette rather than falling back to initials.
+  function portrait(p) {
+    const missing = !p.image;
+    const title = missing ? `${p.name}: no portrait is currently available on Wikipedia` : `${p.name} — portrait from Wikipedia / Wikimedia Commons`;
+    return `<div class="ph portrait${missing ? ' no-portrait' : ''}" title="${esc(title)}">
+      <svg class="portrait-placeholder" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="17" r="9"></circle><path d="M8 43c1.5-10 7.5-15 16-15s14.5 5 16 15"></path></svg>
+      ${missing ? '' : `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" draggable="false">`}
+    </div>`;
+  }
+  function wirePortraitFallbacks(root) {
+    if (!root) return;
+    $$('img', root).forEach(img => img.addEventListener('error', () => {
+      const ph = img.closest('.ph');
+      if (ph) ph.classList.add('no-portrait');
+      img.remove();
+    }, { once: true }));
   }
   // hold the left mouse button and drag to scroll: horizontally inside el, vertically in the page (vScroller)
   function dragScroll(el, vScroller) {
@@ -731,7 +743,7 @@
       if (p.death != null && p.birth >= 1000) h += `<div class="tl-life" style="left:${x}px;top:${axisY}px;width:${Math.max(4, xOf(p.death) - x)}px" title="${esc(years(p))}"></div>`;
       h += `<div class="tl-dot" style="left:${x}px;top:${axisY}px" title="${esc(p.name)} born ${esc(years(p))}"></div>`;
       h += `<div class="tl-card" data-name="${esc(p.name)}" style="left:${x - cardW / 2}px;top:${top}px">
-        ${monogram(p)}
+        ${portrait(p)}
         <a class="nm" href="${esc(p.wikipedia)}" target="_blank" rel="noopener" draggable="false">${esc(p.name)}</a><div class="yr">${esc(years(p))}</div></div>`;
     });
     const w = $('#timelineWrap');
@@ -740,6 +752,7 @@
     tl.style.width = width + 'px'; tl.style.height = height + 'px';
     tl.dataset.y0 = Y0; tl.dataset.left = left; tl.dataset.px = pxY;
     tl.innerHTML = h;
+    wirePortraitFallbacks(tl);
     if (!w.dataset.scrolled) { w.dataset.scrolled = '1'; w.scrollLeft = Math.max(0, xOf(1850) - w.clientWidth / 2); }
     else if (centreYear != null) w.scrollLeft = Math.max(0, xOf(centreYear) - w.clientWidth / 2);
   }
