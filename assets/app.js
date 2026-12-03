@@ -414,6 +414,7 @@
     });
     const cy = cytoscape({ container: $('#cy'), elements: els, style: graphStyle(), layout: { name: 'preset' }, minZoom: 0.05, maxZoom: 3.5, boxSelectionEnabled: false, autoungrabify: false });
     state.cy = cy;
+    touchpadLikeTimeline(cy, $('#cy'));
     state.mapPos = {};
     cy.nodes().forEach(nd => { state.mapPos[nd.id()] = Object.assign({}, nd.position()); });
     cy.on('tap', 'node.main, node.small, node.intro', e => openItem(e.target.id(), { center: false }));
@@ -712,6 +713,31 @@
     el.addEventListener('click', e => { if (performance.now() < suppressUntil) { e.preventDefault(); e.stopPropagation(); } }, true);
     el.addEventListener('dragstart', e => e.preventDefault());
   }
+  // Graphs respond to the touchpad like the timeline: two-finger scrolling moves the view, pinching zooms.
+  // A pinch arrives as a wheel event with ctrlKey (Chrome, Firefox, Edge) and is left to Cytoscape's zoom;
+  // Safari sends gesture events instead.  Ctrl/⌘ + mouse wheel zooms too.
+  function touchpadLikeTimeline(cy, el) {
+    let gesture = false, g0 = 1;
+    // listen on the parent in the capture phase, so this runs before Cytoscape's own wheel listener
+    el.parentElement.addEventListener('wheel', e => {
+      if (!el.contains(e.target)) return;
+      if ((e.ctrlKey || e.metaKey) && !gesture) return;     // pinch → Cytoscape zooms around the pointer
+      e.preventDefault(); e.stopImmediatePropagation();
+      if (gesture) return;                                   // Safari pinch is handled by the gesture events
+      const k = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? el.clientHeight : 1;
+      let dx = e.deltaX * k, dy = e.deltaY * k;
+      if (e.shiftKey && !dx) { dx = dy; dy = 0; }            // Shift + mouse wheel scrolls sideways
+      cy.panBy({ x: -dx, y: -dy });
+    }, { capture: true, passive: false });
+    const at = e => { const r = el.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+    el.addEventListener('gesturestart', e => { e.preventDefault(); gesture = true; g0 = cy.zoom(); });
+    el.addEventListener('gesturechange', e => {
+      e.preventDefault();
+      const z = Math.min(cy.maxZoom(), Math.max(cy.minZoom(), g0 * e.scale));
+      cy.zoom({ level: z, renderedPosition: at(e) });
+    });
+    el.addEventListener('gestureend', e => { e.preventDefault(); setTimeout(() => { gesture = false; }, 60); });
+  }
   // timeline zoom: buttons, touchpad pinch (ctrl+wheel in Chrome/Firefox/Edge, gesture events in Safari), ctrl/⌘ + mouse wheel
   const TL_MIN = 0.35, TL_MAX = 3;
   let tlFrame = 0, tlAnchor = null, tlSave = 0;
@@ -844,6 +870,7 @@
     chs.forEach((c, i) => els.push({ data: { id: 'pm' + c.num, label: `Chapter ${c.num}\n${chapterTitlePlain(c)}`, kind: 'chapter' }, position: { x: PX, y: (i + 0.5) * H / chs.length - CG / 4 }, classes: 'pmch' }));
     const cy = cytoscape({ container: $('#cyPrereq'), elements: els, style: prereqStyle(), layout: { name: 'preset' }, minZoom: 0.1, maxZoom: 3, autoungrabify: true });
     state.cyP = cy;
+    touchpadLikeTimeline(cy, $('#cyPrereq'));
     const compactView = () => cy.batch(() => {
       cy.elements().removeClass('faded hl');
       cy.nodes('.notion').style('display', 'none'); cy.edges('.fine').style('display', 'none'); cy.edges('.agg').style('display', 'element');
