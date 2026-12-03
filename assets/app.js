@@ -635,8 +635,9 @@
         <div class="chips">${(cites[p.id] || []).slice(0, 8).map(id => chip(id)).join('')}</div></div>
       </div>`).join('');
     wirePortraitFallbacks($('#peopleList'));
-    $('#peopleZoomIn').onclick = () => { state.peopleScale = Math.min(3, state.peopleScale * 1.25); LS.set('peopleScale', state.peopleScale); drawTimeline(); };
-    $('#peopleZoomOut').onclick = () => { state.peopleScale = Math.max(0.5, state.peopleScale / 1.25); LS.set('peopleScale', state.peopleScale); drawTimeline(); };
+    $('#peopleZoomIn').onclick = () => zoomTimeline(state.peopleScale * 1.25);
+    $('#peopleZoomOut').onclick = () => zoomTimeline(state.peopleScale / 1.25);
+    pinchZoom($('#timelineWrap'));
     $('#peopleFilter').oninput = e => {
       const q = normalize(e.target.value.trim());
       $$('.tl-card').forEach(c => { const hit = q && normalize(c.dataset.name).includes(q); c.classList.toggle('dim', !!q && !hit); c.classList.toggle('hl', !!hit); });
@@ -693,8 +694,31 @@
     el.addEventListener('click', e => { if (performance.now() < suppressUntil) { e.preventDefault(); e.stopPropagation(); } }, true);
     el.addEventListener('dragstart', e => e.preventDefault());
   }
+  // timeline zoom: buttons, touchpad pinch (ctrl+wheel in Chrome/Firefox/Edge, gesture events in Safari), ctrl/⌘ + mouse wheel
+  const TL_MIN = 0.35, TL_MAX = 3;
+  let tlFrame = 0, tlAnchor = null, tlSave = 0;
+  function zoomTimeline(scale, anchorX) {
+    state.peopleScale = Math.min(TL_MAX, Math.max(TL_MIN, scale));
+    tlAnchor = anchorX == null ? null : anchorX;
+    if (!tlFrame) tlFrame = requestAnimationFrame(() => { tlFrame = 0; drawTimeline(tlAnchor); });
+    clearTimeout(tlSave); tlSave = setTimeout(() => LS.set('peopleScale', state.peopleScale), 300);
+  }
+  function pinchZoom(el) {
+    if (!el || el.dataset.pinch) return; el.dataset.pinch = '1';
+    const ax = e => e.clientX - el.getBoundingClientRect().left;
+    el.addEventListener('wheel', e => {
+      if (!e.ctrlKey && !e.metaKey) return;          // plain scrolling keeps scrolling
+      e.preventDefault();
+      const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
+      zoomTimeline(state.peopleScale * Math.pow(2, -Math.max(-50, Math.min(50, d)) * 0.005), ax(e));
+    }, { passive: false });
+    let g0 = 1;
+    el.addEventListener('gesturestart', e => { e.preventDefault(); g0 = state.peopleScale; });
+    el.addEventListener('gesturechange', e => { e.preventDefault(); zoomTimeline(g0 * e.scale, ax(e)); });
+    el.addEventListener('gestureend', e => e.preventDefault());
+  }
   function years(p) { const b = p.birth < 0 ? `c. ${-p.birth} BCE` : (p.approx ? 'c. ' : '') + p.birth; const d = p.death == null ? '' : (p.death < 0 ? `c. ${-p.death} BCE` : p.death); return p.death == null ? `born ${b}` : `${b}–${d}`; }
-  function drawTimeline() {
+  function drawTimeline(anchorX) {
     const P = (X.people || []).filter(p => p.birth != null).slice().sort((a, b) => a.birth - b.birth);
     const tl = $('#timeline');
     const S = state.peopleScale;
@@ -703,20 +727,21 @@
     const Y0 = 1580, Y1 = 2000, pxY = 13 * S, left = ancient.length ? 190 : 50;
     const xOf = y => y < 1000 ? 70 : left + (y - Y0) * pxY;
     const width = left + (Y1 - Y0) * pxY + 90;
-    const cardW = 112, cardH = 100, laneGap = 8;
+    const k = Math.max(0.72, Math.min(1, S / 0.6));   // cards shrink a little when zoomed far out
+    const cardW = 112 * k, cardH = 100 * k, laneGap = 8 * k;
     const lanes = { up: [], down: [] };
     const placed = [];
     P.forEach((p, i) => {
       const x = xOf(p.birth);
       // choose the side/lane with the lowest index that is free
       let best = null;
-      for (let lane = 0; lane < 14 && !best; lane++) {
+      for (let lane = 0; lane < 40 && !best; lane++) {
         for (const side of (i % 2 ? ['down', 'up'] : ['up', 'down'])) {
           const L = lanes[side][lane] || -1e9;
           if (x - cardW / 2 >= L + 6) { best = { side, lane }; break; }
         }
       }
-      if (!best) best = { side: 'up', lane: 14 };
+      if (!best) best = { side: 'up', lane: 40 };
       lanes[best.side][best.lane] = x + cardW / 2;
       placed.push({ p, x, ...best });
     });
@@ -737,24 +762,25 @@
     placed.forEach(q => {
       const { p, x } = q;
       const top = q.side === 'up' ? axisY - 20 - (q.lane + 1) * (cardH + laneGap) : axisY + 30 + q.lane * (cardH + laneGap);
-      const linkTop = q.side === 'up' ? top + 60 : axisY;
-      const linkH = q.side === 'up' ? axisY - (top + 60) : top - axisY + 2;
+      const linkTop = q.side === 'up' ? top + 60 * k : axisY;
+      const linkH = q.side === 'up' ? axisY - (top + 60 * k) : top - axisY + 2;
       h += `<div class="tl-link" style="left:${x}px;top:${linkTop}px;height:${linkH}px"></div>`;
       if (p.death != null && p.birth >= 1000) h += `<div class="tl-life" style="left:${x}px;top:${axisY}px;width:${Math.max(4, xOf(p.death) - x)}px" title="${esc(years(p))}"></div>`;
       h += `<div class="tl-dot" style="left:${x}px;top:${axisY}px" title="${esc(p.name)} born ${esc(years(p))}"></div>`;
-      h += `<div class="tl-card" data-name="${esc(p.name)}" style="left:${x - cardW / 2}px;top:${top}px">
+      h += `<div class="tl-card" data-name="${esc(p.name)}" style="left:${x - 56}px;top:${top}px${k < 1 ? `;transform:scale(${k.toFixed(3)});transform-origin:50% 0` : ''}">
         ${portrait(p)}
         <a class="nm" href="${esc(p.wikipedia)}" target="_blank" rel="noopener" draggable="false">${esc(p.name)}</a><div class="yr">${esc(years(p))}</div></div>`;
     });
     const w = $('#timelineWrap');
-    // keep the year at the centre of the view when zooming
-    const centreYear = w.dataset.scrolled && tl.dataset.y0 ? (+tl.dataset.y0 + (w.scrollLeft + w.clientWidth / 2 - +tl.dataset.left) / +tl.dataset.px) : null;
+    // keep the year under the pointer (or at the centre of the view) fixed when zooming
+    const ax = anchorX == null ? w.clientWidth / 2 : anchorX;
+    const centreYear = w.dataset.scrolled && tl.dataset.y0 ? (+tl.dataset.y0 + (w.scrollLeft + ax - +tl.dataset.left) / +tl.dataset.px) : null;
     tl.style.width = width + 'px'; tl.style.height = height + 'px';
     tl.dataset.y0 = Y0; tl.dataset.left = left; tl.dataset.px = pxY;
     tl.innerHTML = h;
     wirePortraitFallbacks(tl);
     if (!w.dataset.scrolled) { w.dataset.scrolled = '1'; w.scrollLeft = Math.max(0, xOf(1850) - w.clientWidth / 2); }
-    else if (centreYear != null) w.scrollLeft = Math.max(0, xOf(centreYear) - w.clientWidth / 2);
+    else if (centreYear != null) w.scrollLeft = Math.max(0, xOf(centreYear) - ax);
   }
 
   /* ------------------------------------------------------------ prerequisites */
