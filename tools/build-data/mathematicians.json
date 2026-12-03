@@ -8,8 +8,6 @@
     "approx": true,
     "born_in": "Greece",
     "worked_in": "Italy",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kapitolinischer_Pythagoras_adjusted.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Kapitolinischer_Pythagoras_adjusted.jpg",
     "known_for": "Ancient Greek philosopher whose school is credited with the right-triangle theorem, the prototype of orthogonality in inner-product spaces.",
     "link_tokens": [
       "Pythagoras"
@@ -25,8 +23,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France, Netherlands",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
     "known_for": "French philosopher and mathematician who founded analytic geometry; Cartesian coordinates and Cartesian products are named after him.",
     "link_tokens": [
       "Descartes",
@@ -43,8 +39,6 @@
     "approx": false,
     "born_in": "Switzerland",
     "worked_in": "Switzerland",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob_Bernoulli.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Jakob_Bernoulli.jpg",
     "known_for": "Swiss mathematician who proved the first law of large numbers (Ars Conjectandi, 1713); Bernoulli trials and distributions bear his name.",
     "link_tokens": [
       "Bernoulli"
@@ -60,8 +54,6 @@
     "approx": false,
     "born_in": "England",
     "worked_in": "England",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor_Brook_Goupy_NPG.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Taylor_Brook_Goupy_NPG.jpg",
     "known_for": "English mathematician who introduced Taylor series and the calculus of finite differences.",
     "link_tokens": [
       "Taylor"
@@ -77,8 +69,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France, Egypt",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fourier2.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Fourier2.jpg",
     "known_for": "French mathematician and physicist who expanded functions in trigonometric series to solve the heat equation, founding Fourier analysis.",
     "link_tokens": [
       "Fourier"
@@ -94,8 +84,6 @@
     "approx": false,
     "born_in": "Germany",
     "worked_in": "Germany",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss_1840_by_Jensen.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
     "known_for": "German mathematician of exceptional range; the Gaussian (normal) distribution emerged from his theory of observational errors and least squares.",
     "link_tokens": [
       "Gauss",
@@ -113,8 +101,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France, Italy, Czechia",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustin-Louis_Cauchy_1901.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Augustin-Louis_Cauchy_1901.jpg",
     "known_for": "French analyst who made calculus rigorous (limits, continuity, Cauchy sequences) and founded complex function theory.",
     "link_tokens": [
       "Cauchy"
@@ -130,8 +116,6 @@
     "approx": false,
     "born_in": "British India (now India)",
     "worked_in": "England",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/De_Morgan_Augustus.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:De_Morgan_Augustus.jpg",
     "known_for": "British mathematician and logician, remembered for De Morgan's laws relating complements of unions and intersections.",
     "link_tokens": [
       "De Morgan"
@@ -147,8 +131,6 @@
     "approx": false,
     "born_in": "Russia",
     "worked_in": "Russia",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pafnuty_Lvovich_Chebyshev.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Pafnuty_Lvovich_Chebyshev.jpg",
     "known_for": "Russian mathematician, founder of the St Petersburg school; his inequality gives a short proof of the weak law of large numbers.",
     "link_tokens": [
       "Chebyshev"
@@ -164,8 +146,6 @@
     "approx": false,
     "born_in": "Germany",
     "worked_in": "Germany, Italy",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Georg_Friedrich_Bernhard_Riemann.jpeg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg",
     "known_for": "German mathematician who gave the first rigorous theory of the integral and reshaped geometry, complex analysis and number theory.",
     "link_tokens": [
       "Riemann"
@@ -181,8 +161,6 @@
     "approx": false,
     "born_in": "Prussia (now Russia)",
     "worked_in": "Germany",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RLipschitz.jpeg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:RLipschitz.jpeg",
     "known_for": "German mathematician remembered for the Lipschitz condition, a quantitative continuity bound central to analysis and differential equations.",
     "link_tokens": [
       "Lipschitz"
@@ -198,8 +176,6 @@
     "approx": false,
     "born_in": "Prussia (now Poland)",
     "worked_in": "Germany, Switzerland",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Hermann_Amandus_Schwarz.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Karl_Hermann_Amandus_Schwarz.jpg",
     "known_for": "German analyst known for the Cauchy–Schwarz inequality, the Schwarz lemma, conformal mapping and minimal surfaces.",
     "link_tokens": [
       "Schwarz"
@@ -215,8 +191,6 @@
     "approx": false,
     "born_in": "Austria",
     "worked_in": "Austria, Germany",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Boltzmann2.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Boltzmann2.jpg",
     "known_for": "Austrian physicist who founded statistical mechanics; his ergodic hypothesis motivated the mathematical theory of ergodicity.",
     "link_tokens": [
       "Boltzmann"
@@ -232,8 +206,6 @@
     "approx": false,
     "born_in": "Russia",
     "worked_in": "Germany",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Georg_Cantor3.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Georg_Cantor3.jpg",
     "known_for": "German mathematician who created set theory and transfinite numbers; the Cantor set is the classic uncountable Lebesgue-null set.",
     "link_tokens": [
       "Cantor"
@@ -249,8 +221,6 @@
     "approx": false,
     "born_in": "Russia",
     "worked_in": "Russia",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AAMarkov.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:AAMarkov.jpg",
     "known_for": "Russian probabilist who introduced Markov chains and extended the central limit theorem; Markov's inequality bounds tails by expectations.",
     "link_tokens": [
       "Markov"
@@ -266,8 +236,6 @@
     "approx": false,
     "born_in": "Netherlands",
     "worked_in": "Netherlands, France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Jan_Stieltjes.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Thomas_Jan_Stieltjes.jpg",
     "known_for": "Dutch mathematician who introduced integration against monotone functions (the Stieltjes integral), motivated by continued fractions and moments.",
     "link_tokens": [
       "Stieltjes"
@@ -283,8 +251,6 @@
     "approx": false,
     "born_in": "Denmark",
     "worked_in": "Denmark",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Johan_Ludvig_William_Valdemar_Jensen_by_Vilhelm_Rieger.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Johan_Ludvig_William_Valdemar_Jensen_by_Vilhelm_Rieger.jpg",
     "known_for": "Danish mathematician and telephone engineer, known for Jensen's inequality for convex functions and Jensen's formula in complex analysis.",
     "link_tokens": [
       "Jensen"
@@ -300,8 +266,6 @@
     "approx": false,
     "born_in": "Germany",
     "worked_in": "Germany",
-    "image": null,
-    "image_page": null,
     "known_for": "German mathematician known for Hölder's inequality, Hölder continuity and the Jordan–Hölder theorem in group theory.",
     "link_tokens": [
       "Hölder"
@@ -317,8 +281,6 @@
     "approx": false,
     "born_in": "Prussia (now Russia)",
     "worked_in": "Germany",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilbert.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Hilbert.jpg",
     "known_for": "Leading German mathematician of his era; Hilbert spaces, central to functional analysis and to L² theory, carry his name.",
     "link_tokens": [
       "Hilbert"
@@ -334,8 +296,6 @@
     "approx": false,
     "born_in": "Russian Empire (now Lithuania)",
     "worked_in": "Germany, Switzerland",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann_Minkowski_Portrait.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Hermann_Minkowski_Portrait.jpg",
     "known_for": "German mathematician known for Minkowski's inequality (the triangle inequality for integral norms), geometry of numbers and spacetime geometry.",
     "link_tokens": [
       "Minkowski"
@@ -351,8 +311,6 @@
     "approx": false,
     "born_in": "Prussia (now Poland)",
     "worked_in": "Germany",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hausdorff_1913-1921.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Hausdorff_1913-1921.jpg",
     "known_for": "German mathematician, a founder of set-theoretic topology; Hausdorff spaces, Hausdorff measure and Hausdorff dimension are named after him.",
     "link_tokens": [
       "Hausdorff"
@@ -368,8 +326,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emile_Borel-1932.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Emile_Borel-1932.jpg",
     "known_for": "French pioneer of measure and probability theory: Borel sets, the Borel–Cantelli lemma and the strong law for normal numbers.",
     "link_tokens": [
       "Borel"
@@ -385,8 +341,6 @@
     "approx": false,
     "born_in": "Germany",
     "worked_in": "Germany, Greece",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Caratheodory_Constantin.JPG?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Caratheodory_Constantin.JPG",
     "known_for": "German-born Greek mathematician who developed outer measures and the extension theorem that constructs Lebesgue measure; also calculus of variations.",
     "link_tokens": [
       "Carathéodory"
@@ -402,8 +356,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lebesgue_2.jpeg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Lebesgue_2.jpeg",
     "known_for": "French mathematician who created the Lebesgue measure and integral (1902), the foundation of modern integration and probability theory.",
     "link_tokens": [
       "Lebesgue"
@@ -419,8 +371,6 @@
     "approx": false,
     "born_in": "Italy",
     "worked_in": "Italy",
-    "image": null,
-    "image_page": null,
     "known_for": "Italian mathematician who constructed the first non-measurable set (1905) and proved the Vitali covering and convergence theorems.",
     "link_tokens": [
       "Vitali"
@@ -436,8 +386,6 @@
     "approx": false,
     "born_in": "Italy",
     "worked_in": "Italy",
-    "image": null,
-    "image_page": null,
     "known_for": "Italian probabilist and actuary, known for the Borel–Cantelli lemma, the Glivenko–Cantelli theorem and an early strong law of large numbers.",
     "link_tokens": [
       "Cantelli"
@@ -453,8 +401,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Fatou.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Pierre_Fatou.jpg",
     "known_for": "French mathematician and astronomer, known for Fatou's lemma in integration theory and for founding complex dynamics alongside Julia.",
     "link_tokens": [
       "Fatou"
@@ -470,8 +416,6 @@
     "approx": false,
     "born_in": "Italy",
     "worked_in": "Italy, USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido_Fubini_ad_una_conferenza.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Guido_Fubini_ad_una_conferenza.jpg",
     "known_for": "Italian mathematician known for Fubini's theorem on exchanging the order of integration, and the Fubini–Study metric.",
     "link_tokens": [
       "Fubini"
@@ -487,8 +431,6 @@
     "approx": false,
     "born_in": "Russia",
     "worked_in": "Russia, Ukraine (later USSR)",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%BB%D1%83%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%84%D0%B2%D0%B3%D0%B5%D0%BD.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BB%D1%83%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D0%84%D0%B2%D0%B3%D0%B5%D0%BD.jpg",
     "known_for": "Russian statistician and economist known for Slutsky's lemma on convergence in distribution and the Slutsky equation of consumer theory.",
     "link_tokens": [
       "Slutsky"
@@ -504,8 +446,6 @@
     "approx": false,
     "born_in": "USA",
     "worked_in": "USA",
-    "image": null,
-    "image_page": null,
     "known_for": "American mathematician who proved the pointwise ergodic theorem (1931) and advanced dynamical systems and celestial mechanics.",
     "link_tokens": [
       "Birkhoff"
@@ -521,8 +461,6 @@
     "approx": false,
     "born_in": "Switzerland",
     "worked_in": "Switzerland, Germany, France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michel_Plancherel_(1932).tif?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Michel_Plancherel_(1932).tif",
     "known_for": "Swiss mathematician who proved that the Fourier transform extends to an isometry of L² (Plancherel's theorem).",
     "link_tokens": [
       "Plancherel"
@@ -538,8 +476,6 @@
     "approx": false,
     "born_in": "Italy",
     "worked_in": "Italy",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonida_Tonelli.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Leonida_Tonelli.jpg",
     "known_for": "Italian mathematician known for Tonelli's theorem on iterated integrals of non-negative functions and direct methods in the calculus of variations.",
     "link_tokens": [
       "Tonelli"
@@ -555,8 +491,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Pierre_Levy_1886-1971.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Paul_Pierre_Levy_1886-1971.jpg",
     "known_for": "French probabilist, a founder of modern probability: characteristic functions, Lévy's continuity theorem, Brownian motion and Lévy processes.",
     "link_tokens": [
       "Lévy"
@@ -572,8 +506,6 @@
     "approx": false,
     "born_in": "Austria-Hungary (now Ukraine)",
     "worked_in": "Poland, USA, France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto_Nikodym_Stefan_Banach_Memorial_Bench_Krakow_Poland.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Otto_Nikodym_Stefan_Banach_Memorial_Bench_Krakow_Poland.jpg",
     "known_for": "Polish mathematician who proved the general Radon–Nikodym theorem (1930) on densities of absolutely continuous measures.",
     "link_tokens": [
       "Nikodym"
@@ -589,8 +521,6 @@
     "approx": false,
     "born_in": "Austria-Hungary (now Czechia)",
     "worked_in": "Austria, Germany",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Radon.png?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Johann_Radon.png",
     "known_for": "Austrian mathematician known for Radon measures, the Radon–Nikodym theorem in Euclidean space, and the Radon transform behind tomography.",
     "link_tokens": [
       "Radon"
@@ -606,8 +536,6 @@
     "approx": false,
     "born_in": "Austria-Hungary (now Poland)",
     "worked_in": "Poland",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefana_Banach_-_%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D9%86_%D8%A8%D9%86%D8%A7%D8%AE.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Stefana_Banach_-_%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D9%86_%D8%A8%D9%86%D8%A7%D8%AE.jpg",
     "known_for": "Polish mathematician who founded modern functional analysis; Banach spaces and the Banach–Tarski paradox bear his name.",
     "link_tokens": [
       "Banach"
@@ -623,8 +551,6 @@
     "approx": false,
     "born_in": "Germany",
     "worked_in": "Germany, USA",
-    "image": null,
-    "image_page": null,
     "known_for": "German-American mathematician: Rademacher functions (independent random signs), Rademacher's theorem on Lipschitz functions, and analytic number theory.",
     "link_tokens": [
       "Rademacher"
@@ -640,8 +566,6 @@
     "approx": false,
     "born_in": "Sweden",
     "worked_in": "Sweden",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/HCAR.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:HCAR.jpg",
     "known_for": "Swedish mathematician and actuary, a founder of mathematical statistics: the Cramér–Wold device, large deviations and the Cramér–Rao bound.",
     "link_tokens": [
       "Cramér"
@@ -657,8 +581,6 @@
     "approx": false,
     "born_in": "Russia",
     "worked_in": "USSR",
-    "image": null,
-    "image_page": null,
     "known_for": "Soviet mathematician who proved the law of the iterated logarithm and the weak law of large numbers under a first-moment condition.",
     "link_tokens": [
       "Khinchin"
@@ -674,8 +596,6 @@
     "approx": false,
     "born_in": "Russian Empire (now Poland)",
     "worked_in": "Poland",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazimierz_Kuratowski.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Kazimierz_Kuratowski.jpg",
     "known_for": "Polish topologist; with Banach he showed, under CH, that no diffuse probability measure is defined on all subsets of [0,1].",
     "link_tokens": [
       "Kuratowski"
@@ -691,8 +611,6 @@
     "approx": false,
     "born_in": "Austria-Hungary (now Poland)",
     "worked_in": "Germany, USA",
-    "image": null,
-    "image_page": null,
     "known_for": "Mathematician known for the Bochner integral of vector-valued functions and Bochner's theorem characterising Fourier transforms of positive measures.",
     "link_tokens": [
       "Bochner"
@@ -708,8 +626,6 @@
     "approx": false,
     "born_in": "England",
     "worked_in": "England, USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Dirac,_1933.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Paul_Dirac,_1933.jpg",
     "known_for": "English theoretical physicist and quantum-mechanics pioneer; the Dirac delta, the unit point mass, is named after him.",
     "link_tokens": [
       "Dirac"
@@ -725,8 +641,6 @@
     "approx": false,
     "born_in": "Russia",
     "worked_in": "USSR",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrej_Nikolajewitsch_Kolmogorov.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Andrej_Nikolajewitsch_Kolmogorov.jpg",
     "known_for": "Soviet mathematician who axiomatised probability through measure theory (1933); also the strong law, the Kolmogorov extension theorem and turbulence.",
     "link_tokens": [
       "Kolmogorov"
@@ -742,8 +656,6 @@
     "approx": false,
     "born_in": "Austria-Hungary (now Hungary)",
     "worked_in": "Germany, USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JohnvonNeumann-LosAlamos.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.jpg",
     "known_for": "Hungarian-American polymath who proved the mean ergodic theorem and founded operator algebras, game theory and modern computer architecture.",
     "link_tokens": [
       "von Neumann"
@@ -759,8 +671,6 @@
     "approx": false,
     "born_in": "Norway",
     "worked_in": "Sweden",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Professor_Herman_Wold,_Uppsala,_1969.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Professor_Herman_Wold,_Uppsala,_1969.jpg",
     "known_for": "Norwegian-born Swedish statistician and econometrician, known for the Cramér–Wold device and the Wold decomposition of stationary time series.",
     "link_tokens": [
       "Wold"
@@ -776,8 +686,6 @@
     "approx": false,
     "born_in": "France",
     "worked_in": "France",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LaurentSchwartz.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:LaurentSchwartz.jpg",
     "known_for": "French mathematician who created the theory of distributions (generalised functions), for which he received the 1950 Fields Medal.",
     "link_tokens": [
       "Schwartz"
@@ -793,8 +701,6 @@
     "approx": false,
     "born_in": "USSR (now Russia)",
     "worked_in": "USSR, USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugene_Dynkin.jpg?width=240",
-    "image_page": "https://commons.wikimedia.org/wiki/File:Eugene_Dynkin.jpg",
     "known_for": "Soviet-American mathematician known for Dynkin's π–λ theorem, Dynkin diagrams in Lie theory, and the theory of Markov processes.",
     "link_tokens": [
       "Dynkin"
@@ -810,8 +716,6 @@
     "approx": false,
     "born_in": "Netherlands",
     "worked_in": "Netherlands, Canada, USA",
-    "image": null,
-    "image_page": null,
     "known_for": "Dutch-American mathematician (Caltech) known for Riesz spaces and nonstandard analysis; wrote on Arzelà's dominated convergence theorem for Riemann integrals.",
     "link_tokens": [
       "Luxemburg"
@@ -827,8 +731,6 @@
     "approx": false,
     "born_in": "USSR (now Ukraine)",
     "worked_in": "Ukraine, USA",
-    "image": null,
-    "image_page": null,
     "known_for": "Ukrainian probabilist known for the Skorokhod representation and embedding theorems, the Skorokhod topology, and stochastic analysis.",
     "link_tokens": [
       "Skorokhod"
@@ -844,8 +746,6 @@
     "approx": false,
     "born_in": "USA",
     "worked_in": "USA",
-    "image": null,
-    "image_page": null,
     "known_for": "American probabilist known for empirical process theory, Dudley's entropy integral bound, and the textbook Real Analysis and Probability.",
     "link_tokens": [
       "Dudley"
@@ -861,8 +761,6 @@
     "approx": false,
     "born_in": "USSR (now Russia)",
     "worked_in": "USSR, USA",
-    "image": null,
-    "image_page": null,
     "known_for": "Russian-American mathematician (Penn State); the Wasserstein distance of optimal transport, between probability measures, is named after him.",
     "link_tokens": [
       "Vaserstein",

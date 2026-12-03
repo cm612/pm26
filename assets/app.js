@@ -624,15 +624,15 @@
     const P = (X.people || []).slice();
     if (!P.length) { $('#timeline').innerHTML = '<p style="padding:20px">Data not available.</p>'; return; }
     drawTimeline();
+    dragScroll($('#timelineWrap'), $('#view-people .view-scroll'));
     const cites = X.citations || {};
     $('#peopleList').innerHTML = P.slice().sort((a, b) => (a.birth || 0) - (b.birth || 0)).map(p => `
       <div class="person" id="person-${esc(p.id)}">
-        <div class="ph">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">` : esc(initials(p.name))}</div>
+        ${monogram(p)}
         <div><h4><a href="${esc(p.wikipedia)}" target="_blank" rel="noopener">${esc(p.name)}</a></h4>
         <div class="meta">${esc(years(p))}${p.born_in ? ' · b. ' + esc(p.born_in) : ''}${p.worked_in && p.worked_in !== p.born_in ? ' · work: ' + esc(p.worked_in) : ''}</div>
         <div class="kf">${esc(p.known_for || '')}</div>
-        <div class="chips">${(cites[p.id] || []).slice(0, 8).map(id => chip(id)).join('')}</div>
-        ${p.image_page ? `<div class="note-src"><a href="${esc(p.image_page)}" target="_blank" rel="noopener">portrait: Wikimedia Commons</a></div>` : ''}</div>
+        <div class="chips">${(cites[p.id] || []).slice(0, 8).map(id => chip(id)).join('')}</div></div>
       </div>`).join('');
     $('#peopleZoomIn').onclick = () => { state.peopleScale = Math.min(3, state.peopleScale * 1.25); LS.set('peopleScale', state.peopleScale); drawTimeline(); };
     $('#peopleZoomOut').onclick = () => { state.peopleScale = Math.max(0.5, state.peopleScale / 1.25); LS.set('peopleScale', state.peopleScale); drawTimeline(); };
@@ -643,7 +643,44 @@
       if (first) first.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
     };
   }
-  function initials(name) { return name.split(/\s+/).filter(w => /^[A-ZÉ]/.test(w)).map(w => w[0]).slice(0, 2).join(''); }
+  // monogram: first and last initials, tinted by century (amber for the 17th century → blue for the 20th)
+  function initials(name) { const w = name.split(/\s+/).filter(x => /^\p{Lu}/u.test(x)); return w.length ? (w[0][0] + (w.length > 1 ? w[w.length - 1][0] : '')) : name.slice(0, 1); }
+  function monogram(p) {
+    const b = p.birth == null ? 1900 : p.birth;
+    const hue = b < 1000 ? 12 : Math.round(32 + 188 * Math.max(0, Math.min(1, (b - 1600) / 340)));
+    return `<div class="ph mono" style="--h:${hue}" aria-hidden="true">${esc(initials(p.name))}</div>`;
+  }
+  // hold the left mouse button and drag to scroll: horizontally inside el, vertically in the page (vScroller)
+  function dragScroll(el, vScroller) {
+    if (!el || el.dataset.drag) return; el.dataset.drag = '1';
+    let st = null, moved = false, suppressUntil = 0;
+    el.addEventListener('pointerdown', e => {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      st = { x: e.clientX, y: e.clientY, l: el.scrollLeft, t: vScroller ? vScroller.scrollTop : 0, id: e.pointerId };
+      moved = false;
+    });
+    el.addEventListener('pointermove', e => {
+      if (!st || e.pointerId !== st.id) return;
+      if (!(e.buttons & 1)) { st = null; el.classList.remove('dragging'); return; }
+      const dx = e.clientX - st.x, dy = e.clientY - st.y;
+      if (!moved) {
+        if (Math.abs(dx) < 4 && Math.abs(dy) < 4) return;
+        moved = true; el.classList.add('dragging');
+        try { el.setPointerCapture(e.pointerId); } catch (_) { /* ignore */ }
+      }
+      el.scrollLeft = st.l - dx;
+      if (vScroller) vScroller.scrollTop = st.t - dy;
+    });
+    const end = e => {
+      if (!st || e.pointerId !== st.id) return;
+      if (moved) suppressUntil = performance.now() + 120;   // the click that ends a drag must not open a link
+      st = null; moved = false; el.classList.remove('dragging');
+    };
+    el.addEventListener('pointerup', end);
+    el.addEventListener('pointercancel', end);
+    el.addEventListener('click', e => { if (performance.now() < suppressUntil) { e.preventDefault(); e.stopPropagation(); } }, true);
+    el.addEventListener('dragstart', e => e.preventDefault());
+  }
   function years(p) { const b = p.birth < 0 ? `c. ${-p.birth} BCE` : (p.approx ? 'c. ' : '') + p.birth; const d = p.death == null ? '' : (p.death < 0 ? `c. ${-p.death} BCE` : p.death); return p.death == null ? `born ${b}` : `${b}–${d}`; }
   function drawTimeline() {
     const P = (X.people || []).filter(p => p.birth != null).slice().sort((a, b) => a.birth - b.birth);
@@ -694,15 +731,17 @@
       if (p.death != null && p.birth >= 1000) h += `<div class="tl-life" style="left:${x}px;top:${axisY}px;width:${Math.max(4, xOf(p.death) - x)}px" title="${esc(years(p))}"></div>`;
       h += `<div class="tl-dot" style="left:${x}px;top:${axisY}px" title="${esc(p.name)} born ${esc(years(p))}"></div>`;
       h += `<div class="tl-card" data-name="${esc(p.name)}" style="left:${x - cardW / 2}px;top:${top}px">
-        <div class="ph">${p.image ? `<img src="${esc(p.image)}" alt="Portrait of ${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">` : esc(initials(p.name))}</div>
-        <a class="nm" href="${esc(p.wikipedia)}" target="_blank" rel="noopener">${esc(p.name)}</a><div class="yr">${esc(years(p))}</div></div>`;
+        ${monogram(p)}
+        <a class="nm" href="${esc(p.wikipedia)}" target="_blank" rel="noopener" draggable="false">${esc(p.name)}</a><div class="yr">${esc(years(p))}</div></div>`;
     });
-    tl.style.width = width + 'px'; tl.style.height = height + 'px';
-    tl.innerHTML = h;
-    // missing images fall back to initials
-    $$('.ph img', tl).forEach(img => img.addEventListener('error', () => { const ph = img.parentElement; const nm = ph.parentElement.dataset.name || ''; ph.textContent = initials(nm); }));
     const w = $('#timelineWrap');
+    // keep the year at the centre of the view when zooming
+    const centreYear = w.dataset.scrolled && tl.dataset.y0 ? (+tl.dataset.y0 + (w.scrollLeft + w.clientWidth / 2 - +tl.dataset.left) / +tl.dataset.px) : null;
+    tl.style.width = width + 'px'; tl.style.height = height + 'px';
+    tl.dataset.y0 = Y0; tl.dataset.left = left; tl.dataset.px = pxY;
+    tl.innerHTML = h;
     if (!w.dataset.scrolled) { w.dataset.scrolled = '1'; w.scrollLeft = Math.max(0, xOf(1850) - w.clientWidth / 2); }
+    else if (centreYear != null) w.scrollLeft = Math.max(0, xOf(centreYear) - w.clientWidth / 2);
   }
 
   /* ------------------------------------------------------------ prerequisites */
@@ -838,56 +877,66 @@
 
   /* ------------------------------------------------------------ revisions */
   function renderRevisions() {
-    const R = X.revisions || {}; const S = X.stats;
-    const sheets = (R.example_sheets && R.example_sheets.sheets) || [];
+    const R = X.revisions || {};
+    const ES = R.example_sheets || {};
+    const sheets = ES.sheets || [];
     const exams = R.exams || [];
-    $('#revChapters').innerHTML = D.chapters.filter(c => c.num).map(c => `<a href="#rev-ch${c.num}" data-rev="${c.num}">${c.num} · ${esc(c.short)}</a>`).join('') + (S ? '<a href="#rev-stats" data-rev="stats">Exam statistics</a>' : '');
-    $('#revChapters').addEventListener('click', e => { const a = e.target.closest('[data-rev]'); if (!a) return; e.preventDefault(); const t = document.getElementById(a.dataset.rev === 'stats' ? 'rev-stats' : 'rev-ch' + a.dataset.rev); if (t) t.scrollIntoView({ behavior: 'smooth' }); });
+    const chs = D.chapters.filter(c => c.num);
+    const goTo = key => { const t = document.getElementById(key === 'sheets' ? 'rev-sheets' : 'rev-ch' + key); if (t) t.scrollIntoView({ behavior: 'smooth' }); };
+    $('#revChapters').innerHTML = (sheets.length ? '<a href="#rev-sheets" data-rev="sheets">The four sheets</a>' : '') + chs.map(c => `<a href="#rev-ch${c.num}" data-rev="${c.num}">${c.num} · ${esc(c.short)}</a>`).join('');
+    $('#revChapters').addEventListener('click', e => { const a = e.target.closest('[data-rev]'); if (!a) return; e.preventDefault(); goTo(a.dataset.rev); });
+    const qLabel = q => /^\d/.test(q.q) ? 'Q' + q.q : 'Additional exercise';
+    const sheetLink = (sh, q) => `<a href="${esc(sh.url)}" target="_blank" rel="noopener" title="${esc(sh.title)} (opens the course page)">Sheet ${esc(sh.sheet)} · ${esc(qLabel(q))}</a>`;
+    const chipsFor = (ids, num) => { const ok = (ids || []).filter(id => byId.has(id)); return [...ok.filter(id => byId.get(id).chapter === num), ...ok.filter(id => byId.get(id).chapter !== num)].map(id => chip(id)).join(''); };
     let h = '';
-    if (R.example_sheets) h += `<p class="note-src">Example sheets: the set currently on the <a href="${esc(R.example_sheets.source)}" target="_blank" rel="noopener">DPMMS course page</a>${R.example_sheets.year ? ' (' + esc(R.example_sheets.year) + ')' : ''}; the page has not yet been updated for 2026–27, so a few cross-references in the notes use a different numbering. Tripos papers: <a href="https://www.maths.cam.ac.uk/undergrad/pastpapers/past-ia-ib-and-ii-examination-papers" target="_blank" rel="noopener">Faculty past papers</a>.</p>`;
-    D.chapters.filter(c => c.num).forEach(c => {
-      h += `<section class="rev-chapter" id="rev-ch${c.num}"><h2>Chapter ${c.num} · ${c.title}</h2>`;
-      h += '<h3>Example sheets</h3>';
-      let anyQ = false;
+    if (sheets.length) {
+      h += `<section class="rev-overview" id="rev-sheets"><h2>Example sheets ${esc(ES.year || '')}</h2>
+        <p class="rev-src">${ES.lecturer ? esc(ES.lecturer) + ' · ' : ''}the four sheets are on the <a href="${esc(ES.source)}" target="_blank" rel="noopener">DPMMS course page</a>. ${esc(ES.note || '')} Each question is listed below under every chapter it uses, first under its main chapter.</p><div class="sheet-grid">`;
       sheets.forEach(sh => {
-        const qs = (sh.questions || []).filter(q => (q.chapters || []).map(Number).includes(c.num));
-        if (!qs.length) return; anyQ = true;
-        h += `<div class="rev-sheet"><span class="sheet-name"><a href="${esc(sh.url)}" target="_blank" rel="noopener">Sheet ${esc(sh.sheet)}</a></span>${qs.map(q => `<span class="qchip ${q.starred ? 'star' : ''}" title="${esc(q.topic || '')}"><b>Q${esc(q.q)}</b> ${esc(q.topic || '')}</span>`).join(' ')}</div>`;
+        const qs = sh.questions || [];
+        const nums = qs.filter(q => /^\d/.test(q.q)).map(q => q.q);
+        const extra = qs.length - nums.length;
+        const byCh = {}; qs.forEach(q => { byCh[q.primary_chapter] = (byCh[q.primary_chapter] || 0) + 1; });
+        h += `<div class="sheet-card"><a class="sheet-title" href="${esc(sh.url)}" target="_blank" rel="noopener">${esc(sh.title)} ↗</a>
+          <div class="sheet-range">${qs.length} questions · ${nums.length ? 'Q' + esc(nums[0]) + '–' + esc(nums[nums.length - 1]) : ''}${extra ? ' + an additional exercise' : ''}</div>
+          <div class="sheet-chs">${Object.keys(byCh).map(Number).sort((x, y) => x - y).map(c => `<button type="button" class="chq" data-rev-go="${c}" title="${byCh[c]} question${byCh[c] > 1 ? 's' : ''} mainly on chapter ${c}: ${esc(chapterTitlePlain(chapters.get(c)))}"><span>Ch. ${c}</span><b>${byCh[c]}</b></button>`).join('')}</div></div>`;
       });
-      if (!anyQ) h += '<p class="note-src">No example-sheet question mapped to this chapter.</p>';
+      h += '</div></section>';
+    }
+    chs.forEach(c => {
+      h += `<section class="rev-chapter" id="rev-ch${c.num}"><h2>Chapter ${c.num} · ${c.title}</h2>`;
+      const qs = [];
+      sheets.forEach(sh => (sh.questions || []).forEach(q => { if ((q.chapters || []).map(Number).includes(c.num)) qs.push({ sh, q }); }));
+      const main = qs.filter(x => +x.q.primary_chapter === c.num), also = qs.filter(x => +x.q.primary_chapter !== c.num);
+      h += `<h3>Example sheets ${esc(ES.year ? ES.year.split(' ')[0] : '')} <span class="cnt">· ${main.length} mainly on this chapter${also.length ? `, ${also.length} also using it` : ''}</span></h3>`;
+      if (qs.length) {
+        h += '<table class="exam-table sheet-table"><thead><tr><th>Question</th><th>Topic</th><th>Items of the notes used</th></tr></thead><tbody>';
+        [...main, ...also].forEach(({ sh, q }) => {
+          const isMain = +q.primary_chapter === c.num;
+          h += `<tr class="${isMain ? '' : 'also'}"><td class="yr">${sheetLink(sh, q)}${isMain ? '' : `<div class="prim">mainly ch. ${esc(q.primary_chapter)}</div>`}${q.starred ? `<div class="star-note">★ ${esc(q.star_note || 'starred')}</div>` : ''}</td><td class="topic">${esc(q.topic || '')}</td><td><div class="chips">${chipsFor(q.nodes, c.num)}</div></td></tr>`;
+        });
+        h += '</tbody></table>';
+      } else h += '<p class="note-src">No example-sheet question on this chapter.</p>';
       const ex = exams.filter(e => (e.chapters || []).map(Number).includes(c.num)).sort((a, b) => (b.primary_chapter === c.num) - (a.primary_chapter === c.num) || b.year - a.year || a.paper - b.paper);
-      h += `<h3>Tripos questions 2017–2026 (${ex.length})</h3>`;
+      const exMain = ex.filter(e => e.primary_chapter === c.num).length;
+      h += `<h3>Tripos questions 2017–2026 <span class="cnt">· ${exMain} mainly on this chapter${ex.length - exMain ? `, ${ex.length - exMain} also using it` : ''}</span></h3>`;
       if (ex.length) {
         h += '<table class="exam-table"><thead><tr><th>Paper</th><th>Topic</th><th>Relevant parts</th><th>Items</th></tr></thead><tbody>';
         ex.forEach(e => {
           const parts = (e.parts || []).filter(p => +p.chapter === c.num);
           const nodes = Array.from(new Set(parts.flatMap(p => p.nodes || []))).filter(id => byId.has(id));
-          h += `<tr><td class="yr"><a href="${esc(e.url)}" target="_blank" rel="noopener">${e.year} · Paper ${e.paper} · Q${esc(e.label)}</a>${e.primary_chapter === c.num ? '<div class="prim">MAIN CHAPTER</div>' : ''}</td><td>${esc(e.title || '')}</td><td class="parts">${parts.map(p => `<b>${esc(p.part)}</b> ${esc(p.what || '')}`).join('<br>') || '—'}</td><td><div class="chips">${nodes.slice(0, 6).map(id => chip(id)).join('')}</div></td></tr>`;
+          const isMain = e.primary_chapter === c.num;
+          h += `<tr class="${isMain ? '' : 'also'}"><td class="yr"><a href="${esc(e.url)}" target="_blank" rel="noopener">${e.year} · Paper ${e.paper} · Q${esc(e.label)}</a>${isMain ? '' : `<div class="prim">mainly ch. ${esc(e.primary_chapter)}</div>`}</td><td>${esc(e.title || '')}</td><td class="parts">${parts.map(p => `<b>${esc(p.part)}</b> ${esc(p.what || '')}`).join('<br>') || '—'}</td><td><div class="chips">${nodes.slice(0, 6).map(id => chip(id)).join('')}</div></td></tr>`;
         });
         h += '</tbody></table>';
-      } else h += '<p class="note-src">No Tripos question of 2017–2026 is mainly on this chapter.</p>';
+      } else h += '<p class="note-src">No Tripos question of 2017–2026 uses this chapter.</p>';
       h += '</section>';
     });
-    if (S) h += renderStats(S);
-    $('#revisionsBody').innerHTML = h;
-    typeset($('#revisionsBody'));
-  }
-  function renderStats(S) {
-    let h = `<section class="stats" id="rev-stats"><h2>What the examiners ask — statistics 2017–2026</h2><p>${S.intro || ''}</p>`;
-    if (S.blocks) {
-      const max = Math.max(...S.blocks.map(b => Math.max(b.lecture_share, b.exam_share)));
-      h += `<h3>Share of lectures vs share of exam marks, by block of the schedule</h3><div class="bars-legend"><span style="background:color-mix(in srgb, var(--def) 70%, transparent)"></span>lecture share<span style="background:var(--major)"></span>exam share (40 questions)</div><div class="bars">`;
-      S.blocks.forEach(b => { h += `<div class="bl"><b>${esc(b.code)}</b> ${esc(b.name)}<div class="note-src">${esc(b.chapters_note || '')}</div></div><div class="bt"><div class="lec" style="width:${(100 * b.lecture_share / max).toFixed(1)}%"></div><div class="exa" style="width:${(100 * b.exam_share / max).toFixed(1)}%"></div></div><div class="bv" title="exam share ÷ lecture share">×${b.ratio.toFixed(2)}</div>`; });
-      h += '</div>';
-    }
-    (S.sections || []).forEach(sec => {
-      h += `<h3>${sec.title}</h3>`;
-      if (sec.text) h += `<p>${sec.text}</p>`;
-      if (sec.table) h += `<table class="st-table"><thead><tr>${sec.table.head.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${sec.table.rows.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-      if (sec.list) h += `<ul>${sec.list.map(x => `<li>${x}</li>`).join('')}</ul>`;
-    });
-    if (S.source) h += `<p class="note-src">${S.source}</p>`;
-    return h + '</section>';
+    h += `<p class="note-src rev-foot">Tripos papers: <a href="https://www.maths.cam.ac.uk/undergrad/pastpapers/past-ia-ib-and-ii-examination-papers" target="_blank" rel="noopener">Faculty past papers</a>. Example sheets: <a href="${esc(ES.source || 'https://www.dpmms.cam.ac.uk/study/II/Probability%2BMeasure/')}" target="_blank" rel="noopener">DPMMS course page</a>.</p>`;
+    const body = $('#revisionsBody');
+    body.innerHTML = h;
+    body.addEventListener('click', e => { const b = e.target.closest('[data-rev-go]'); if (b) goTo(b.dataset.revGo); });
+    typeset(body);
   }
 
   /* ------------------------------------------------------------ boot */

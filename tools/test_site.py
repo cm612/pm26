@@ -4,7 +4,7 @@ usage: python3 tools/test_site.py [shots_dir] [--all-nodes] [--node ID ...] [--t
 import sys, os, json, time
 from playwright.sync_api import sync_playwright
 
-SITE = 'file:///home/claude/pm26/interactive/index.html'
+SITE = 'file:///home/claude/pm26/index.html'
 args = sys.argv[1:]
 out = args[0] if args and not args[0].startswith('--') else '/tmp/claude-0/-home-claude/ee7e0f5b-7922-5603-a6fd-57e7e22df24e/scratchpad/shots'
 os.makedirs(out, exist_ok=True)
