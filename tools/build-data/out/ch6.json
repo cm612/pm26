@@ -179,12 +179,16 @@
           "why": "dominated convergence as t ↓ 0 and as n → ∞"
         },
         {
+          "id": "3.4",
+          "why": "monotone convergence with 0 ≤ h_k ↑ 1 gives ∫ f_X = 1"
+        },
+        {
           "id": "6.1",
-          "why": "the integrals μ_X(h), h bounded continuous, determine μ_X"
+          "why": "Exercise 6.1: integrals against test functions determine the law, so μ_X has density f_X"
         },
         {
           "id": "6.3",
-          "why": "compactly supported Lipschitz test functions suffice for weak convergence"
+          "why": "Remark 6.3(1): C_c^∞ tests suffice, hence compactly supported Lipschitz ones"
         },
         {
           "id": "3.26",
@@ -509,6 +513,10 @@
         {
           "id": "2.19",
           "why": "convergence in probability and almost surely, which the CLT does not give"
+        },
+        {
+          "id": "4.2",
+          "why": "Chebyshev’s inequality gives S_n/√(2n log log n) → 0 in probability"
         }
       ],
       "parent": "6.9",
@@ -553,7 +561,7 @@
         },
         {
           "id": "6.3",
-          "why": "bounded Lipschitz test functions suffice"
+          "why": "Remark 6.3(1): C_c^∞ tests suffice, hence bounded Lipschitz ones"
         }
       ],
       "parent": null,

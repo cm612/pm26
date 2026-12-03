@@ -34,7 +34,14 @@
   function plain(html) { const t = document.createElement('div'); t.innerHTML = html || ''; return texPlain(t.textContent.replace(/\s+/g, ' ').trim()); }
   function chapterTitlePlain(c) { return c ? (c.plain || plain(c.title)) : ''; }
   function subOf(n) { const c = chapters.get(n.chapter); return c && n.sub ? c.subsections.find(s => s.num === n.sub) : null; }
-  function pageText(n) { if (!n || !n.page) return ''; return n.pageEnd && n.pageEnd > n.page ? `PDF pp. ${n.page}–${n.pageEnd}` : `PDF p. ${n.page}`; }
+  // pages of an item in the PDF: from its heading to the end of the statement or of the proof that follows it;
+  // a proof printed after other items is given separately.  'of' appends the total number of pages.
+  function pageText(n, of) {
+    if (!n || !n.page) return '';
+    const range = (a, b) => (b && b > a ? `pp. ${a}–${b}` : `p. ${a}`);
+    const proofs = (n.proofPages || []).map(([a, b]) => 'proof ' + range(a, b)).join(', ');
+    return `PDF ${range(n.page, n.pageEnd)}${of ? ` of ${of}` : ''}${proofs ? ' · ' + proofs : ''}`;
+  }
   function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
   let mjReady = null;
   function mathjaxReady() {
@@ -138,12 +145,12 @@
     if (id.startsWith('ch')) {
       const c = chapters.get(+id.slice(2));
       page = c.page; label = c.num ? `Chapter ${c.num} · ${chapterTitlePlain(c)}` : 'Introduction';
-      pageEl.textContent = `PDF p. ${page} of ${D.meta.pages}`;
+      pageEl.textContent = `PDF pp. ${c.page}–${c.pageEnd} of ${D.meta.pages}`;
     } else {
       const n = byId.get(id); const c = chapters.get(n.chapter); const s = subOf(n);
       page = n.page;
       label = n.chapter ? `Ch. ${n.chapter} ${chapterTitlePlain(c)}${s && s.num ? ' › §' + s.num + ' ' + (s.plain || plain(s.title)) : ''}` : 'Introduction';
-      pageEl.textContent = `${nodeTitle(n, false)} · ${pageText(n)} of ${D.meta.pages}`;
+      pageEl.textContent = `${nodeTitle(n, false)} · ${pageText(n, D.meta.pages)}`;
     }
     chapEl.textContent = label;
     $('#whereText').title = label;
@@ -265,7 +272,7 @@
   function renderIntro() {
     const c = chapters.get(0);
     let h = `<div class="node-head"><span class="badge chapter">Introduction</span><h2 class="node-title">Goals and overview of the course</h2></div>`;
-    h += `<div class="chapter-recall"><span class="cr-chap">Probability and Measure</span> · ${esc(D.meta.subtitle)} · <span class="page-tag">PDF pp. 1–2</span></div>`;
+    h += `<div class="chapter-recall"><span class="cr-chap">Probability and Measure</span> · ${esc(D.meta.subtitle)} · <span class="page-tag">PDF pp. ${c.page}–${c.pageEnd}</span></div>`;
     h += proseHtml(c.intro);
     h += `<div class="sec-label">Chapters</div><div class="chips">${D.chapters.filter(x => x.num).map(x => `<button class="chip" type="button" data-chapter="${x.num}"><span class="cid">${x.num}</span>${esc(chapterTitlePlain(x))}</button>`).join('')}</div>`;
     h += pager('intro');

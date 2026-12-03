@@ -52,9 +52,23 @@ def expand_macros(s):
 
 # ------------------------------------------------------------ labels
 def item_label_number(lab):
+    """Number of the enumerate item carrying \\label{lab}: count the items of the enclosing
+    enumerate, ignoring commented-out lines and items of nested lists."""
     i = RAW.find('\\label{%s}' % lab)
-    j = RAW.rfind('\\begin{enumerate}', 0, i)
-    return str(RAW[j:i].count('\\item'))
+    seg = RAW[:i]
+    seg = '\n'.join(re.sub(r'(?<!\\)%.*$', '', l) for l in seg.split('\n'))
+    depth, count = 0, 0
+    for m in reversed(list(re.finditer(r'\\begin\{enumerate\}|\\end\{enumerate\}|\\item\b', seg))):
+        t = m.group(0)
+        if t.startswith('\\end'):
+            depth += 1
+        elif t.startswith('\\begin'):
+            if depth == 0:
+                break
+            depth -= 1
+        elif depth == 0:
+            count += 1
+    return str(count)
 
 
 def resolve_ref(lab):

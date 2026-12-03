@@ -5,7 +5,7 @@ and copies figures into figs/ (site root = repository root)."""
 import json, re, os, shutil, glob, html as htmlmod
 from bs4 import BeautifulSoup, NavigableString
 
-SITE = '/home/claude/pm26'
+SITE = os.environ.get('PM_SITE', '/home/claude/pm26')   # PM_SITE=<dir> writes to a staging copy
 U = json.load(open('units.json'))
 C = json.load(open('content.json'))
 nodes_raw = {n['id']: n for n in U['nodes']}
@@ -52,6 +52,10 @@ _body_plain = _body.replace('\\"o', 'ö').replace("\\'e", 'é').replace("\\'E", 
 _dropped = [p['name'] for p in people if not any(t in _body_plain for t in (p.get('link_tokens') or []) + [p['name'].split()[-1]])]
 people = [p for p in people if p['name'] not in _dropped]
 print('people not in the compiled notes (dropped):', _dropped)
+# exact PDF pages (pdf_spans.py): start/end of every item, proofs printed away from their statement,
+# start/end of every chapter (0 = introduction), number of pages
+SP = json.load(open('item_spans.json'))
+NOTES_PDF = 'https://www.vle.cam.ac.uk/pluginfile.php/29077242/mod_resource/content/1/Notes-2026-complete.pdf'
 prereqs = load_json('agents/prereqs.json', None)
 revisions = load_json('agents/revisions.json', None)
 
@@ -235,10 +239,9 @@ SHORT = {0: 'Introduction', 1: 'Measures', 2: 'Measurable functions', 3: 'Integr
          5: 'Fourier', 6: 'Limit theorems', 7: 'Ergodic theory'}
 for c in C['chapters']:
     num = c['num']
-    nxt = [n for n in nums if n > num]
-    page_end = (chap_pages[nxt[0]] - 0) if nxt else 75
-    if nxt and chap_pages[nxt[0]] and chap_pages[nxt[0]] > (c['page'] or 1):
-        page_end = chap_pages[nxt[0]]
+    cs = SP['chapters'][str(num)]
+    assert cs['start'] == (c['page'] or 1), (num, cs, c['page'])
+    page_end = cs['end']
     ov = overview.get(num, '')
     blurb = ''
     if ov:
@@ -255,7 +258,7 @@ for c in C['chapters']:
     for sub in subs:
         sub['plain'] = plain_title(sub['title'])
     chapters.append(dict(num=num, title=c['title'], plain=plain_title(c['title']) if num else 'Introduction', short=SHORT.get(num, ''), page=c['page'] or 1,
-                         pageEnd=page_end if num else 2, subsections=subs,
+                         pageEnd=page_end, subsections=subs,
                          overview=link_people(ov) if ov else '', blurb='',
                          intro=[prose_ids[bi] for bi in chapter_text.get(num, [])]))
 # short blurbs (first sentence of the overview, without the bold title)
@@ -294,6 +297,11 @@ def fallback_parent(nid):
         if nodes_raw[order[j]]['env'] in MAIN_ENVS:
             return order[j]
     return None
+
+
+def tidy(html):
+    """A \\label alone at the start of a statement becomes an empty paragraph: keep only the anchor."""
+    return re.sub(r'<p>(<span id="[^"]+" label="[^"]+"></span>)</p>\s*', r'\1', html or '')
 
 
 def xref_deps(nid):
@@ -345,11 +353,9 @@ for nid in order:
         dst = SITE + '/widgets/%s.js' % nid
         shutil.copy(a['widget'], dst)
         widget = 'widgets/%s.js' % nid
-    pages_next = None
-    i = order.index(nid)
-    if i + 1 < len(order):
-        pages_next = nodes_raw[order[i + 1]]['page']
-    page_end = pages_next if pages_next and pages_next > n['page'] and (units[nid]['proofs'] or after[nid]) else n['page']
+    sp = SP['items'][nid]
+    assert sp['start'] == n['page'], (nid, sp, n['page'])
+    page_end = sp['end']          # end of the statement, or of a proof that follows it
     name_html = cn['name']
     terms = []
     for t in a.get('index_terms', []) or []:
@@ -366,10 +372,10 @@ for nid in order:
         name=link_people(name_html, nid) if name_html else '',
         short=a.get('short') or (BeautifulSoup(name_html, 'html.parser').get_text() if name_html else ''),
         summary=esc_keep_math(a.get('summary', '')),
-        chapter=n['chapter'], sub=n['sub'], page=n['page'], pageEnd=page_end,
+        chapter=n['chapter'], sub=n['sub'], page=n['page'], pageEnd=page_end, proofPages=sp['proofPages'],
         lead=[prose_ids[bi] for bi in lead[nid]], after=[prose_ids[bi] for bi in after[nid]],
-        statement=link_people(cn['statement'], nid),
-        proofs=[dict(title=p['title'], html=link_people(p['html'], nid)) for p in cn['proofs']],
+        statement=link_people(tidy(cn['statement']), nid),
+        proofs=[dict(title=p['title'], html=link_people(tidy(p['html']), nid)) for p in cn['proofs']],
         figs=figs, widget=widget, deps=deps, parent=parent, nestedIn=n.get('nested_in'),
         terms=terms,
         noproof=('not proved in the notes' if not cn['proofs'] and n['env'] in ('theorem', 'lemma', 'proposition', 'corollary') else '')))
@@ -394,7 +400,7 @@ print('empty prose blocks dropped:', sorted(empty))
 
 # intro node
 intro_node = dict(id='intro', num='', env='intro', label='Introduction', kind='intro', name='',
-                  short='Goals & overview', summary='', chapter=0, sub=None, page=1, pageEnd=2,
+                  short='Goals & overview', summary='', chapter=0, sub=None, page=1, pageEnd=SP['chapters']['0']['end'], proofPages=[],
                   lead=[], after=[], statement='', proofs=[], figs=[], widget=None, deps=[], parent=None,
                   nestedIn=None, terms=[])
 out_nodes.insert(0, intro_node)
@@ -480,7 +486,7 @@ for nd in out_nodes:
         nd['x'], nd['y'] = 0, -200
 
 # ------------------------------------------------------------------ write
-meta = dict(pages=75, vle='https://www.vle.cam.ac.uk/mod/resource/view.php?id=19703659',
+meta = dict(pages=SP['pages'], vle=NOTES_PDF,
             title='Probability and Measure', subtitle='Part II · Michaelmas 2026 · Lecturer: Clément Mouhot')
 data = dict(meta=meta, chapters=chapters, nodes=out_nodes, prose=prose_html,
             order=['intro'] + order, index=index, layout=dict(bands=bands, chapters=chap_layout))

@@ -581,7 +581,7 @@
   },
   "5.12": {
    "short": "Fourier transform on L²",
-   "summary": "By Plancherel and density, $\\mathcal F_0f=(2\\pi)^{-d/2}\\widehat f$ extends from $L^1\\cap L^2$ to an isometry of $L^2$ onto $L^2$; e.g. $\\widehat{\\1_{[a,y]}}\\in L^2\\setminus L^1$ is inverted only in this $L^2$ sense.",
+   "summary": "By Plancherel and density, $\\mathcal F_0f=(2\\pi)^{-d/2}\\widehat f$ extends from $L^1\\cap L^2$ to an isometry of $L^2$ onto $L^2$; e.g. $\\widehat{\\1_{[a,b]}}\\in L^2\\setminus L^1$ is inverted only in this $L^2$ sense.",
    "deps": [
     {
      "id": "5.5",
@@ -589,11 +589,11 @@
     },
     {
      "id": "5.3",
-     "why": "inversion gives surjectivity and the formula for the inverse"
+     "why": "Fourier inversion for the h_t gives F G h_t = h_t, so the range of F is dense"
     },
     {
      "id": "4.10",
-     "why": "completeness of L², for the extension by continuity"
+     "why": "completeness of L²: extension by continuity, and the range of the isometry is closed"
     },
     {
      "id": "4.13",
@@ -601,7 +601,19 @@
     },
     {
      "id": "5.1",
-     "why": "transform of the indicator of [a, y]"
+     "why": "transform of the indicator of [a, b]"
+    },
+    {
+     "id": "4.6",
+     "why": "Cauchy–Schwarz: the restrictions of f ∈ L² to balls lie in L¹ ∩ L²"
+    },
+    {
+     "id": "5.11",
+     "why": "h_t = h ∗ g_t → h in L²"
+    },
+    {
+     "id": "5.10",
+     "why": "inversion holds for the Gaussian convolutions h_t = h ∗ g_t"
     }
    ],
    "parent": "5.5",
@@ -624,7 +636,7 @@
     }
    ],
    "figure": "figs/new/5.12.svg",
-   "figure_caption": "For $[a,y]=[-1,1]$ the transform $2\\sin u/u$ is bounded by $2/|u|$ (dashed): square-integrable but not integrable, so the inversion integral over $\\R$ is not defined. Keeping only $|u|\\le U$ gives integrable data, and $S_U(x)=\\frac1{2\\pi}\\int_{-U}^{U}\\widehat f(u)e^{-iux}\\,\\mathrm du=\\mathcal F^{-1}(\\1_{[-U,U]}\\mathcal Ff)(x)$ converges to the indicator in $L^2$ as $U\\to\\infty$ (right: $U=10,40$), though not uniformly: the overshoot of about $9\\%$ next to the jumps (Gibbs phenomenon) does not shrink.",
+   "figure_caption": "For $[a,b]=[-1,1]$ the transform $2\\sin u/u$ is bounded by $2/|u|$ (dashed): square-integrable but not integrable, so the inversion integral over $\\R$ is not defined. Keeping only $|u|\\le U$ gives integrable data, and $S_U(x)=\\frac1{2\\pi}\\int_{-U}^{U}\\widehat f(u)e^{-iux}\\,\\mathrm du=\\mathcal F^{-1}(\\1_{[-U,U]}\\mathcal Ff)(x)$ converges to the indicator in $L^2$ as $U\\to\\infty$ (right: $U=10,40$), though not uniformly: the overshoot of about $9\\%$ next to the jumps (Gibbs phenomenon) does not shrink.",
    "widget": null
   }
  },
