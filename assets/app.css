@@ -106,6 +106,7 @@ button { font: inherit; color: inherit; }
 }
 .icon-btn { width: 30px; height: 30px; border: 1px solid var(--line); background: var(--card); border-radius: 8px; cursor: pointer; color: var(--ink2); line-height: 1; }
 .icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+.icon-btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
 .progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: transparent; }
 #progressBar { height: 100%; width: 0; background: linear-gradient(90deg, var(--def), var(--major)); transition: width .35s ease; }
 

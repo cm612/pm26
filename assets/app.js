@@ -60,16 +60,27 @@
   function normalize(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[σς]/g, 'sigma').replace(/π/g, 'pi').replace(/λ/g, 'lambda').replace(/μ/g, 'mu'); }
 
   /* ------------------------------------------------------------ theme */
+  // theme: 'light' | 'dark' chosen with the moon button, or null = follow the system setting (half-disc button)
+  const sysDark = matchMedia('(prefers-color-scheme: dark)');
   function applyTheme(t) {
     if (t) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme');
+    const dark = t ? t === 'dark' : sysDark.matches;
+    const auto = $('#themeAutoBtn'), moon = $('#themeBtn');
+    auto.setAttribute('aria-pressed', String(!t));
+    auto.title = t ? 'Follow the system light/dark setting' : `Following the system setting (now ${dark ? 'dark' : 'light'})`;
+    moon.setAttribute('aria-pressed', String(t === 'dark'));
+    moon.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
     if (state.cy) state.cy.style(graphStyle());
     if (state.cyP) state.cyP.style(prereqStyle());
   }
   $('#themeBtn').addEventListener('click', () => {
-    const cur = document.documentElement.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    const cur = document.documentElement.getAttribute('data-theme') || (sysDark.matches ? 'dark' : 'light');
     const nxt = cur === 'dark' ? 'light' : 'dark';
     LS.set('theme', nxt); applyTheme(nxt);
   });
+  $('#themeAutoBtn').addEventListener('click', () => { LS.set('theme', null); applyTheme(null); });
+  const onSystemChange = () => { if (!document.documentElement.getAttribute('data-theme')) applyTheme(null); };
+  if (sysDark.addEventListener) sysDark.addEventListener('change', onSystemChange); else sysDark.addListener(onSystemChange);
   applyTheme(LS.get('theme', null));
 
   /* ------------------------------------------------------------ tabs */
