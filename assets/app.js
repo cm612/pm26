@@ -713,21 +713,63 @@
     el.addEventListener('click', e => { if (performance.now() < suppressUntil) { e.preventDefault(); e.stopPropagation(); } }, true);
     el.addEventListener('dragstart', e => e.preventDefault());
   }
+  // Kinetic glide after a two-finger scroll: when the wheel events stop, keep moving at the speed of the
+  // last ~100 ms and slow down exponentially.  Where the system already sends momentum events (macOS) they
+  // arrive as more wheel events and the glide only starts once they have died down, so it adds next to nothing.
+  // A mouse wheel (steady notches of equal size, or line/page units) gets no glide.  apply(dx, dy) moves the view.
+  function wheelInertia(apply) {
+    let hist = [], timer = 0, raf = 0;
+    const stop = () => { clearTimeout(timer); timer = 0; if (raf) cancelAnimationFrame(raf); raf = 0; };
+    function glide() {
+      timer = 0;
+      const h = hist; hist = [];
+      if (h.length < 3) return;
+      const notch = h.every(x => x[3]) || (h.every(x => x[1] === 0) && h.every(x => Math.abs(x[2]) >= 50 && Math.abs(x[2]) === Math.abs(h[0][2])));
+      if (notch) return;
+      const dt = h[h.length - 1][0] - h[0][0];
+      if (dt <= 0) return;
+      let vx = h.slice(1).reduce((a, x) => a + x[1], 0) / dt, vy = h.slice(1).reduce((a, x) => a + x[2], 0) / dt;   // px per ms
+      const cap = 6, sp = Math.hypot(vx, vy);
+      if (sp > cap) { vx *= cap / sp; vy *= cap / sp; }
+      let last = performance.now();
+      const step = now => {
+        const d = Math.min(now - last, 50); last = now;
+        apply(vx * d, vy * d);
+        const f = Math.exp(-d / 325); vx *= f; vy *= f;
+        raf = Math.hypot(vx, vy) > 0.02 ? requestAnimationFrame(step) : 0;
+      };
+      raf = requestAnimationFrame(step);
+    }
+    return {
+      // a scroll step the view has just taken (dx, dy in px)
+      feed(e, dx, dy) {
+        stop();
+        const t = performance.now();
+        hist = hist.filter(x => t - x[0] < 100);
+        hist.push([t, dx, dy, e.deltaMode !== 0]);
+        timer = setTimeout(glide, 70);
+      },
+      stop() { stop(); hist = []; },
+    };
+  }
   // Graphs respond to the touchpad like the timeline: two-finger scrolling moves the view, pinching zooms.
   // A pinch arrives as a wheel event with ctrlKey (Chrome, Firefox, Edge) and is left to Cytoscape's zoom;
   // Safari sends gesture events instead.  Ctrl/⌘ + mouse wheel zooms too.
   function touchpadLikeTimeline(cy, el) {
     let gesture = false, g0 = 1;
+    const kin = wheelInertia((dx, dy) => cy.panBy({ x: -dx, y: -dy }));
+    ['pointerdown', 'gesturestart'].forEach(t => el.addEventListener(t, () => kin.stop(), true));
     // listen on the parent in the capture phase, so this runs before Cytoscape's own wheel listener
     el.parentElement.addEventListener('wheel', e => {
       if (!el.contains(e.target)) return;
-      if ((e.ctrlKey || e.metaKey) && !gesture) return;     // pinch → Cytoscape zooms around the pointer
+      if ((e.ctrlKey || e.metaKey) && !gesture) { kin.stop(); return; }   // pinch → Cytoscape zooms around the pointer
       e.preventDefault(); e.stopImmediatePropagation();
       if (gesture) return;                                   // Safari pinch is handled by the gesture events
       const k = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? el.clientHeight : 1;
       let dx = e.deltaX * k, dy = e.deltaY * k;
       if (e.shiftKey && !dx) { dx = dy; dy = 0; }            // Shift + mouse wheel scrolls sideways
       cy.panBy({ x: -dx, y: -dy });
+      kin.feed(e, dx, dy);
     }, { capture: true, passive: false });
     const at = e => { const r = el.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
     el.addEventListener('gesturestart', e => { e.preventDefault(); gesture = true; g0 = cy.zoom(); });
@@ -750,8 +792,19 @@
   function pinchZoom(el) {
     if (!el || el.dataset.pinch) return; el.dataset.pinch = '1';
     const ax = e => e.clientX - el.getBoundingClientRect().left;
+    // plain scrolling is the browser's own (sideways in the timeline, up/down in the page); add the glide after it
+    const vs = $('#view-people .view-scroll');
+    const kin = wheelInertia((dx, dy) => { el.scrollLeft += dx; if (vs) vs.scrollTop += dy; });
+    ['pointerdown', 'gesturestart'].forEach(t => el.addEventListener(t, () => kin.stop(), true));
     el.addEventListener('wheel', e => {
-      if (!e.ctrlKey && !e.metaKey) return;          // plain scrolling keeps scrolling
+      if (!e.ctrlKey && !e.metaKey) {
+        const k = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? el.clientHeight : 1;
+        let dx = e.deltaX * k, dy = e.deltaY * k;
+        if (e.shiftKey && !dx) { dx = dy; dy = 0; }
+        kin.feed(e, dx, dy);
+        return;
+      }
+      kin.stop();
       e.preventDefault();
       const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
       zoomTimeline(state.peopleScale * Math.pow(2, -Math.max(-50, Math.min(50, d)) * 0.005), ax(e));
