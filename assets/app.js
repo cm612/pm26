@@ -747,7 +747,7 @@
         const t = performance.now();
         hist = hist.filter(x => t - x[0] < 100);
         hist.push([t, dx, dy, e.deltaMode !== 0]);
-        timer = setTimeout(glide, 70);
+        timer = setTimeout(glide, 45);
       },
       stop() { stop(); hist = []; },
     };
@@ -757,18 +757,33 @@
   // Safari sends gesture events instead.  Ctrl/⌘ + mouse wheel zooms too.
   function touchpadLikeTimeline(cy, el) {
     let gesture = false, g0 = 1;
+    // Scroll steps are applied once per frame and eased over ~25 ms, as the browser does for its own scrolling:
+    // touchpad events do not arrive in step with the screen (two in one frame, none in the next, bursts when a
+    // gesture starts), and moving the graph by each raw step makes the motion judder.
+    const pend = { x: 0, y: 0 }; let loop = 0, lastT = 0;
+    const frame = t => {
+      const dt = Math.min(Math.max(t - lastT, 1), 50); lastT = t;
+      const a = 1 - Math.exp(-dt / 25);
+      let sx = pend.x * a, sy = pend.y * a;
+      if (Math.abs(pend.x - sx) < 0.2 && Math.abs(pend.y - sy) < 0.2) { sx = pend.x; sy = pend.y; }
+      pend.x -= sx; pend.y -= sy;
+      if (sx || sy) cy.panBy({ x: -sx, y: -sy });
+      loop = (pend.x || pend.y) ? requestAnimationFrame(frame) : 0;
+    };
+    const smoothPan = (dx, dy) => { pend.x += dx; pend.y += dy; if (!loop) { lastT = performance.now(); loop = requestAnimationFrame(frame); } };
+    const settle = () => { if (loop) cancelAnimationFrame(loop); loop = 0; if (pend.x || pend.y) cy.panBy({ x: -pend.x, y: -pend.y }); pend.x = pend.y = 0; };
     const kin = wheelInertia((dx, dy) => cy.panBy({ x: -dx, y: -dy }));
-    ['pointerdown', 'gesturestart'].forEach(t => el.addEventListener(t, () => kin.stop(), true));
+    ['pointerdown', 'gesturestart'].forEach(t => el.addEventListener(t, () => { kin.stop(); settle(); }, true));
     // listen on the parent in the capture phase, so this runs before Cytoscape's own wheel listener
     el.parentElement.addEventListener('wheel', e => {
       if (!el.contains(e.target)) return;
-      if ((e.ctrlKey || e.metaKey) && !gesture) { kin.stop(); return; }   // pinch → Cytoscape zooms around the pointer
+      if ((e.ctrlKey || e.metaKey) && !gesture) { kin.stop(); settle(); return; }   // pinch → Cytoscape zooms around the pointer
       e.preventDefault(); e.stopImmediatePropagation();
       if (gesture) return;                                   // Safari pinch is handled by the gesture events
       const k = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? el.clientHeight : 1;
       let dx = e.deltaX * k, dy = e.deltaY * k;
       if (e.shiftKey && !dx) { dx = dy; dy = 0; }            // Shift + mouse wheel scrolls sideways
-      cy.panBy({ x: -dx, y: -dy });
+      smoothPan(dx, dy);
       kin.feed(e, dx, dy);
     }, { capture: true, passive: false });
     const at = e => { const r = el.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
